@@ -577,11 +577,12 @@ footer {
 
   var MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août',
     'septembre', 'octobre', 'novembre', 'décembre'];
-  // « 3 décembre 2026 », « 1er décembre 2026 » ; « 18:05 ».
+  // « 3 décembre 2026 », « 1er décembre 2026 » ; « 18h05 », « 9h05 », « 0h05 »,
+  // l'heure comme les e-mails du contrat (C10, décision du 04/12).
   function texteDate(an, mois, jour) {
     return (jour === 1 ? '1er' : String(jour)) + '\u00a0' + MOIS[mois - 1] + ' ' + an;
   }
-  function texteHeure(heure, minute) { return deux(heure) + ':' + deux(minute); }
+  function texteHeure(heure, minute) { return heure + 'h' + deux(minute); }
 
   // Date et heure de Paris, comme l'accusé de réception envoyé par e-mail.
   function partiesParis(d) {

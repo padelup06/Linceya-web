@@ -426,7 +426,7 @@ footer {
         <div class="card-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
         <h2 class="card-title" tabindex="-1">Cancelación notificada</h2>
       </div>
-      <p class="texte" role="status">Notificada el <strong id="s-date"></strong> a las <strong id="s-heure"></strong>. Referencia: <strong id="s-ref"></strong>.</p>
+      <p class="texte" role="status">Notificada el <strong id="s-date"></strong> <span id="s-preposition">a las</span> <strong id="s-heure"></strong>. Referencia: <strong id="s-ref"></strong>.</p>
       <p class="texte">Te enviamos por correo la confirmación, con la fecha de fin de tu suscripción y lo que cambia. ¿No la ves en unos minutos? Mira en la carpeta de spam o escríbenos a <a href="mailto:contact@linceya.com">contact@linceya.com</a>.</p>
     </section>
 
@@ -541,9 +541,12 @@ footer {
 
   var MOIS = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto',
     'septiembre', 'octubre', 'noviembre', 'diciembre'];
-  // « 3 de diciembre de 2026 » ; « 18:05 ».
+  // « 3 de diciembre de 2026 » ; « 18:05 », « 9:05 », « 0:05 », sans zéro de tête ;
+  // « a la 1:30 » (de 1:00 à 1:59), « a las » sinon : l'heure comme les
+  // e-mails du contrat (C9 et C10, décisions du 04/12).
   function texteDate(an, mois, jour) { return jour + ' de ' + MOIS[mois - 1] + ' de ' + an; }
-  function texteHeure(heure, minute) { return deux(heure) + ':' + deux(minute); }
+  function texteHeure(heure, minute) { return heure + ':' + deux(minute); }
+  function prepositionHeure(heure) { return heure === 1 ? 'a la' : 'a las'; }
 
   // Date et heure de Paris, comme l'accusé de réception envoyé par e-mail.
   function partiesParis(d) {
@@ -605,6 +608,7 @@ footer {
     if (isNaN(d.getTime())) d = new Date();
     var p = partiesParis(d);
     $('s-date').textContent = texteDate(p.an, p.mois, p.jour);
+    $('s-preposition').textContent = prepositionHeure(p.heure);
     $('s-heure').textContent = texteHeure(p.heure, p.minute);
     $('s-ref').textContent = typeof donnees.reference === 'string' && donnees.reference ? donnees.reference : '—';
     allerA('etape-succes');
