@@ -781,7 +781,7 @@ section { padding: 64px 48px; position: relative; }
   color: var(--muted);
   max-width: 480px; line-height: 1.65;
 }
-/* Nappes photo d'ambiance fondues dans le noir (3 sur la page) */
+/* Nappes photo d'ambiance fondues dans le noir (4 sur la page) */
 .section-veil { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
 .section-veil img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; opacity: 0.16; filter: saturate(0.85); }
 .section-veil::after {
@@ -791,7 +791,8 @@ section { padding: 64px 48px; position: relative; }
 .section-veil.veil-ivory { --veil-bg: #16161B; }
 .demo-video > :not(.section-veil),
 .testimonials > :not(.section-veil),
-.pricing-preview > :not(.section-veil) { position: relative; z-index: 1; }
+.pricing-preview > :not(.section-veil),
+.screenshots > :not(.section-veil) { position: relative; z-index: 1; }
 
 /* ============================================================
    FEATURES
@@ -1898,6 +1899,7 @@ document.addEventListener('DOMContentLoaded', function() {
 </section>
 
 <section class="screenshots analysis" id="screenshots">
+  <div class="section-veil" aria-hidden="true"><img src="../img/noir/tripod.jpg" alt="" loading="lazy" decoding="async"></div>
   <div class="screenshots-intro">
     <div>
       <div class="section-tag reveal">AI analysis</div>
