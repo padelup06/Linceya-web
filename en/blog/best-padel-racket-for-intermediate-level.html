@@ -752,6 +752,7 @@ footer {
     <div class="footer-newsletter-title">Stay in the loop</div>
     <div class="footer-newsletter-sub">Get the next padel insights and Linceya updates. No spam, 1-click unsubscribe.</div>
     <form class="footer-newsletter-form" id="footerNewsletterForm" novalidate>
+        <input type="text" name="lc_piege" tabindex="-1" autocomplete="off" aria-hidden="true" value="" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none">
       <input type="email" name="email" placeholder="you@email.com" required autocomplete="email">
       <button type="submit">Subscribe</button>
     </form>
@@ -818,6 +819,7 @@ function toggleMenu() {
       body: JSON.stringify({
         email: email,
         source: 'newsletter-footer',
+        lc_piege: (form.querySelector('[name=lc_piege]') || {}).value || '',
         lang: document.documentElement.lang || 'fr'
       })
     }).then(done).catch(done);

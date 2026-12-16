@@ -739,6 +739,7 @@ footer {
     <div class="footer-newsletter-title">Mantente al día</div>
     <div class="footer-newsletter-sub">Recibe los próximos análisis pádel y novedades Linceya. Sin spam, baja en 1 clic.</div>
     <form class="footer-newsletter-form" id="footerNewsletterForm" novalidate>
+        <input type="text" name="lc_piege" tabindex="-1" autocomplete="off" aria-hidden="true" value="" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none">
       <input type="email" name="email" placeholder="tu@email.com" required autocomplete="email">
       <button type="submit">Suscribirme</button>
     </form>
@@ -805,6 +806,7 @@ function toggleMenu() {
       body: JSON.stringify({
         email: email,
         source: 'newsletter-footer',
+        lc_piege: (form.querySelector('[name=lc_piege]') || {}).value || '',
         lang: document.documentElement.lang || 'fr'
       })
     }).then(done).catch(done);

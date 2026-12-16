@@ -440,6 +440,7 @@ footer {
     <div class="form-card">
       <div class="form-card-label">Recibe el PDF por email</div>
       <form id="leadForm" novalidate>
+        <input type="text" name="lc_piege" tabindex="-1" autocomplete="off" aria-hidden="true" value="" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none">
         <input type="email" name="email" placeholder="tu@email.com" required autocomplete="email">
         <button type="submit">Enviar la guía</button>
         <p class="form-legal">Email usado solo para enviarte esta guía. Sin spam, baja en 1 clic.</p>
@@ -554,6 +555,7 @@ footer {
   <h2>¿Listo para corregir tus errores?</h2>
   <p>10 páginas, ilustrado. Guárdala en tu bolsa, relee antes de cada sesión.</p>
   <form id="leadForm2" novalidate>
+    <input type="text" name="lc_piege" tabindex="-1" autocomplete="off" aria-hidden="true" value="" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none">
     <input type="email" name="email" placeholder="tu@email.com" required autocomplete="email">
     <button type="submit">Enviar la guía</button>
   </form>
@@ -633,7 +635,7 @@ footer {
       fetch('/api/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: email, source: SOURCE, lang: LANG }),
+        body: JSON.stringify({ email: email, source: SOURCE, lang: LANG, lc_piege: (form.querySelector('[name=lc_piege]') || {}).value || '' }),
       }).then(function(r) { done(r.ok); }).catch(function() { done(false); });
     });
   }
