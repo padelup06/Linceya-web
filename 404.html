@@ -95,16 +95,44 @@
   <main>
     <img class="logo" src="/logo.png" alt="Linceya">
     <div class="code">404</div>
-    <h1>Page introuvable</h1>
-    <p class="sub">Cette page n'existe pas ou a été déplacée. Reviens à l'accueil pour analyser tes matchs de padel.</p>
-    <a class="cta" href="/">Retour à l'accueil →</a>
-    <nav class="langs" aria-label="Langues">
+    <h1 id="t-titre">Page introuvable</h1>
+    <p class="sub" id="t-sous">Cette page n'existe pas ou a été déplacée. Reviens à l'accueil pour analyser tes matchs de padel.</p>
+    <a class="cta" id="t-retour" href="/">Retour à l'accueil →</a>
+    <nav class="langs" id="t-langs" aria-label="Langues">
       <a href="/">Français</a>
       <a href="/en/">English</a>
       <a href="/es/">Español</a>
-      <a href="/blog/">Blog</a>
+      <a href="/it/">Italiano</a>
+      <a href="/blog/" id="t-blog">Blog</a>
     </nav>
   </main>
+<script>
+// Langue de la 404 : celle de l'adresse demandée (/en/, /es/, /it/), sinon
+// celle du navigateur, sinon le français (le texte du HTML, lu aussi sans
+// JavaScript). Cloudflare Pages sert cette page sans changer l'adresse.
+(function () {
+  var T = {
+    en: {doc: 'Page not found — Linceya', titre: 'Page not found', sous: "This page doesn't exist or has been moved. Head back to the home page to analyze your padel matches.", retour: 'Back to home →', accueil: '/en/', blog: '/en/blog/', langs: 'Languages'},
+    es: {doc: 'Página no encontrada — Linceya', titre: 'Página no encontrada', sous: 'Esta página no existe o se ha movido. Vuelve al inicio para analizar tus partidos de pádel.', retour: 'Volver al inicio →', accueil: '/es/', blog: '/es/blog/', langs: 'Idiomas'},
+    it: {doc: 'Pagina non trovata — Linceya', titre: 'Pagina non trovata', sous: 'Questa pagina non esiste o è stata spostata. Torna alla home per analizzare le tue partite di padel.', retour: 'Torna alla home →', accueil: '/it/', blog: '/it/blog/', langs: 'Lingue'}
+  };
+  try {
+    var m = /^\/(en|es|it)(\/|$)/.exec(location.pathname);
+    var lg = m ? m[1] : String(navigator.language || '').slice(0, 2).toLowerCase();
+    var t = T[lg];
+    if (!t) return;
+    document.documentElement.lang = lg;
+    document.title = t.doc;
+    document.getElementById('t-titre').textContent = t.titre;
+    document.getElementById('t-sous').textContent = t.sous;
+    var retour = document.getElementById('t-retour');
+    retour.textContent = t.retour;
+    retour.href = t.accueil;
+    document.getElementById('t-blog').href = t.blog;
+    document.getElementById('t-langs').setAttribute('aria-label', t.langs);
+  } catch (e) {}
+})();
+</script>
 <script src="/cookies.js" defer></script>
 <script src="/analytics.js" defer></script>
 </body>

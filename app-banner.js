@@ -80,6 +80,7 @@
     fr: {sous: "Ouvrir dans l'app Linceya", cta: 'Installer', fermer: 'Fermer'},
     en: {sous: 'Open in the Linceya app', cta: 'Install', fermer: 'Close'},
     es: {sous: 'Abrir en la app Linceya', cta: 'Instalar', fermer: 'Cerrar'},
+    it: {sous: "Apri nell'app Linceya", cta: 'Installa', fermer: 'Chiudi'},
   };
 
   // Toutes les pages du site portent un <html lang>. Repli sur le français,

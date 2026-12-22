@@ -127,6 +127,22 @@
       mktDesc: 'Para medir la eficacia de nuestras campañas publicitarias (Meta Pixel, etc.).',
       rejectAll: 'Rechazar todo', save: 'Guardar mis opciones',
       privacyPath: '/es/privacy-policy.html'
+    },
+    it: {
+      cookies: 'COOKIE',
+      banner: 'Usiamo i cookie per migliorare la tua esperienza.',
+      learn: 'Scopri di più',
+      customize: 'Personalizza', reject: 'Rifiuta', accept: 'Accetta',
+      modalTitle: 'Preferenze sui cookie',
+      modalSub: 'Scegli le categorie che autorizzi. Puoi modificare le tue preferenze in qualsiasi momento in fondo alla pagina.',
+      necName: 'Strettamente necessari',
+      necDesc: 'Indispensabili al funzionamento del sito (sicurezza, protezione anti-bot di Cloudflare). Sempre attivi.',
+      anaName: 'Statistiche (misurazione dell\'audience)',
+      anaDesc: 'Ci aiutano a capire come viene usato il sito, per migliorarlo (Google Analytics).',
+      mktName: 'Marketing',
+      mktDesc: 'Per misurare l\'efficacia delle nostre campagne pubblicitarie (Meta Pixel, ecc.).',
+      rejectAll: 'Rifiuta tutto', save: 'Salva le mie scelte',
+      privacyPath: '/it/privacy-policy.html'
     }
   };
   var lang = (document.documentElement.lang || 'fr').slice(0,2).toLowerCase();

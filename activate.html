@@ -246,22 +246,22 @@
 </head>
 <body>
   <div class="card">
-    <div class="eyebrow">// Bienvenue</div>
+    <div class="eyebrow" id="t-eyebrow">// Bienvenue</div>
     <h1>Linceya <span class="gold">Elite</span></h1>
-    <p class="subtitle">Ton abonnement Elite a commencé.<br/>Voici ton code d'activation.</p>
+    <p class="subtitle" id="t-subtitle">Ton abonnement Elite a commencé.<br/>Voici ton code d'activation.</p>
 
     <div id="error-block" class="error" style="display: none;">
       Lien d'activation invalide. Vérifie que tu as bien cliqué le bouton de ton mail.
     </div>
 
     <div class="code-box">
-      <div class="code-label">Code d'activation</div>
+      <div class="code-label" id="t-code">Code d'activation</div>
       <div class="code" id="code-display">—</div>
     </div>
 
     <a href="#" id="open-app" class="btn-primary">Ouvrir dans l'app →</a>
 
-    <p class="help">
+    <p class="help" id="t-aide">
       <strong>L'app ne s'ouvre pas ?</strong><br/>
       Télécharge Linceya, ouvre l'app, tape sur <em>« J'ai un code d'activation »</em> et saisis le code ci-dessus.
     </p>
@@ -279,6 +279,57 @@
       <a href="https://play.google.com/store/apps/details?id=com.padelup.padelup" class="store-link" target="_blank" rel="noopener noreferrer">Play Store</a>
     </div>
   </div>
+
+  <script>
+    // Langue de la page : celle du navigateur (fr, en, es, it), sinon le
+    // français, le texte du HTML (lot IT1, 22/12/2026). L'e-mail qui mène ici
+    // est encore en français seul. Ne touche qu'au texte : le code, le lien
+    // et la mesure restent ceux du script suivant.
+    (function () {
+      var T = {
+        en: {
+          doc: 'Activate your Linceya Elite account',
+          eyebrow: '// Welcome',
+          subtitle: 'Your Elite subscription has started.<br/>Here is your activation code.',
+          erreur: 'Invalid activation link. Make sure you tapped the button in your email.',
+          code: 'Activation code',
+          ouvrir: 'Open in the app →',
+          aide: "<strong>The app doesn't open?</strong><br/>Download Linceya, open the app, tap <em>“I have an activation code”</em> and enter the code above."
+        },
+        es: {
+          doc: 'Activa tu cuenta Linceya Elite',
+          eyebrow: '// Bienvenido',
+          subtitle: 'Tu suscripción Elite ha comenzado.<br/>Aquí tienes tu código de activación.',
+          erreur: 'Enlace de activación no válido. Comprueba que has pulsado el botón de tu correo.',
+          code: 'Código de activación',
+          ouvrir: 'Abrir en la app →',
+          aide: '<strong>¿La app no se abre?</strong><br/>Descarga Linceya, abre la app, toca <em>«Tengo un código de activación»</em> e introduce el código de arriba.'
+        },
+        it: {
+          doc: 'Attiva il tuo account Linceya Elite',
+          eyebrow: '// Ti diamo il benvenuto',
+          subtitle: 'Il tuo abbonamento Elite è iniziato.<br/>Ecco il tuo codice di attivazione.',
+          erreur: 'Link di attivazione non valido. Controlla di aver toccato il pulsante della tua email.',
+          code: 'Codice di attivazione',
+          ouvrir: "Apri nell'app →",
+          aide: "<strong>L'app non si apre?</strong><br/>Scarica Linceya, apri l'app, tocca <em>«I have an activation code»</em> (l'app non è ancora in italiano) e inserisci il codice qui sopra."
+        }
+      };
+      try {
+        var lg = String(navigator.language || '').slice(0, 2).toLowerCase();
+        var t = T[lg];
+        if (!t) return;
+        document.documentElement.lang = lg;
+        document.title = t.doc;
+        document.getElementById('t-eyebrow').textContent = t.eyebrow;
+        document.getElementById('t-subtitle').innerHTML = t.subtitle;
+        document.getElementById('error-block').textContent = t.erreur;
+        document.getElementById('t-code').textContent = t.code;
+        document.getElementById('open-app').textContent = t.ouvrir;
+        document.getElementById('t-aide').innerHTML = t.aide;
+      } catch (e) {}
+    })();
+  </script>
 
   <script>
     (function () {
