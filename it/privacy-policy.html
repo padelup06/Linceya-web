@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta name="robots" content="noindex,follow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-itunes-app" content="app-id=6760952174">
+<script src="/app-banner.js" defer></script>
+<title>Linceya — Informativa sulla privacy</title>
+<meta name="description" content="Informativa sulla privacy di Linceya: dati raccolti, uso, conservazione e i tuoi diritti GDPR.">
+
+<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-title" content="Linceya" />
+<link rel="manifest" href="/site.webmanifest" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@300;400;500;600;700;800&family=Archivo+Black&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://linceya.com/it/privacy-policy.html">
+<link rel="alternate" hreflang="fr" href="https://linceya.com/privacy-policy.html">
+<link rel="alternate" hreflang="en" href="https://linceya.com/en/privacy-policy.html">
+<link rel="alternate" hreflang="es" href="https://linceya.com/es/privacy-policy.html">
+<link rel="alternate" hreflang="it" href="https://linceya.com/it/privacy-policy.html">
+<link rel="alternate" hreflang="x-default" href="https://linceya.com/privacy-policy.html">
+<style>
+/* Linceya v6 "NOIR & OR" — politique de confidentialité (sobriété légale) */
+:root {
+  --cream: #0B0B0D;
+  --ivory: #16161B;
+  --pearl: #FFFFFF;
+  --carbon: #15151A;
+  --carbon-high: #1C1D24;
+  --ink: #F2F3F7;
+  --navy: #1A2B4D;
+  --signal: #1E47F0;
+  --signal-dark: #1436B8;
+  --platinum: #B48A4A;
+  --platinum-light: #D4B87A;
+  --platinum-soft: #D4B07A;
+  --gold: #C9A75A;
+  --gold-light: #F6E5AE;
+  --on-gold: #1E1503;
+  --graphite: #C9CEDA;
+  --stroke: #26272E;
+  --stroke-soft: rgba(255,255,255,0.08);
+  --muted: #8B93A5;
+  --font-display: 'Anton', 'Archivo Black', 'Archivo', sans-serif;
+  --font-anton: 'Anton', sans-serif;
+  --font-body: 'Archivo', -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--cream);
+  color: var(--graphite);
+  font-family: var(--font-body);
+  font-weight: 400;
+  overflow-x: hidden;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  -webkit-font-smoothing: antialiased;
+}
+body::before {
+  content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background-image:
+    radial-gradient(ellipse 700px 400px at 80% 10%, rgba(201,167,90,0.05) 0%, transparent 60%),
+    radial-gradient(ellipse 500px 400px at 10% 95%, rgba(30,71,240,0.04) 0%, transparent 60%);
+}
+
+/* NAV */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 18px 48px;
+  background: rgba(11,11,13,0.92); backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px);
+  border-bottom: 1px solid var(--stroke);
+}
+nav::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, transparent, var(--platinum-light) 28%, var(--platinum) 72%, transparent);
+  opacity: 0.9; pointer-events: none;
+}
+.nav-logo { text-decoration: none; display: flex; align-items: center; gap: 10px; }
+.nav-logo img { height: 34px; width: auto; filter: none; }
+.nav-logo-text { font-family: var(--font-display); font-weight: 400; font-size: 18px; letter-spacing: 0.04em; color: var(--ink); }
+.nav-back { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; text-decoration: none; transition: color 0.2s; font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.06em; }
+.nav-back:hover { color: var(--platinum-light); }
+.nav-right { display: flex; align-items: center; gap: 18px; }
+.nav-lang {
+  display: flex; align-items: center; gap: 1px;
+  padding: 3px; border-radius: 100px;
+  border: 1px solid var(--stroke); background: rgba(255,255,255,0.05);
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em;
+}
+.nav-lang a, .nav-lang span {
+  padding: 4px 9px; border-radius: 100px; line-height: 1;
+  text-decoration: none; color: var(--muted); transition: color 0.2s, background 0.2s;
+}
+.nav-lang a:hover { color: var(--platinum-light); }
+.nav-lang .lang-on { color: var(--on-gold); background: var(--platinum-light); font-weight: 700; }
+
+/* MAIN */
+.wrapper {
+  flex: 1; display: flex; justify-content: center;
+  padding: 140px 24px 80px;
+  position: relative; z-index: 2;
+}
+.container { max-width: 760px; width: 100%; }
+
+.eyebrow {
+  font-family: var(--font-mono); font-size: 11px;
+  letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 16px;
+  display: flex; align-items: center; gap: 10px;
+}
+.eyebrow::before { content: ''; width: 18px; height: 1px; background: var(--gold); display: inline-block; }
+h1 {
+  font-family: var(--font-anton); font-weight: 400; font-size: 48px;
+  line-height: 1.08; letter-spacing: 0.02em;
+  color: var(--pearl); text-transform: uppercase; margin-bottom: 14px;
+}
+.date {
+  font-family: var(--font-mono); font-size: 12px;
+  color: var(--muted); margin-bottom: 40px; letter-spacing: 0.04em;
+}
+
+.content {
+  background: linear-gradient(170deg, var(--carbon-high), var(--carbon)); border: 1px solid var(--stroke);
+  border-radius: 24px; padding: 44px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3), 0 16px 40px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.04);
+}
+
+.content p {
+  font-size: 15px; color: var(--graphite);
+  line-height: 1.8; margin-bottom: 14px;
+}
+h2 {
+  font-family: var(--font-anton); font-weight: 400; font-size: 18px;
+  color: var(--ink); letter-spacing: 0.04em;
+  margin: 32px 0 14px; text-transform: uppercase;
+  display: flex; align-items: center; gap: 12px;
+}
+h2::before {
+  content: attr(data-num);
+  font-family: var(--font-mono); font-size: 11px;
+  color: var(--gold); background: rgba(201,167,90,0.1);
+  border: 1px solid rgba(227,197,122,0.35);
+  padding: 3px 8px; border-radius: 6px;
+  letter-spacing: 0.08em;
+}
+h2:first-of-type { margin-top: 0; }
+
+ul {
+  list-style: none; padding: 0; margin-bottom: 14px;
+}
+ul li {
+  padding: 8px 0 8px 22px;
+  font-size: 14px; color: var(--graphite);
+  line-height: 1.7; position: relative;
+}
+ul li::before {
+  content: ''; position: absolute; left: 0; top: 14px;
+  width: 10px; height: 2px; background: var(--gold);
+}
+ul li strong { color: var(--ink); font-weight: 700; }
+
+a { color: var(--platinum-light); text-decoration: none; font-weight: 500; }
+a:hover { text-decoration: underline; }
+
+/* CONTACT CARD */
+.contact-card {
+  background: rgba(201,167,90,0.05);
+  border: 1px solid rgba(227,197,122,0.3);
+  border-radius: 18px;
+  padding: 28px;
+  margin-top: 18px;
+}
+.contact-card h3 {
+  font-family: var(--font-anton); font-weight: 400; font-size: 15px;
+  color: var(--ink); margin-bottom: 18px;
+  text-transform: uppercase; letter-spacing: 0.04em;
+  display: flex; align-items: center; gap: 10px;
+}
+.contact-card h3::before {
+  content: ''; width: 24px; height: 1.5px;
+  background: var(--gold);
+}
+.form-group { margin-bottom: 14px; }
+.form-group label {
+  display: block; font-family: var(--font-mono);
+  font-size: 10px; font-weight: 600; color: var(--gold);
+  letter-spacing: 0.12em; text-transform: uppercase;
+  margin-bottom: 7px;
+}
+.form-group input, .form-group textarea, .form-group select {
+  width: 100%;
+  background: rgba(255,255,255,0.04);
+  border: 1.5px solid var(--stroke);
+  border-radius: 10px;
+  padding: 11px 14px;
+  color: var(--ink);
+  font-size: 13px;
+  font-family: var(--font-body);
+  outline: none;
+  transition: all 0.2s;
+}
+.form-group input::placeholder, .form-group textarea::placeholder { color: rgba(242,243,247,0.3); }
+.form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+  border-color: var(--gold);
+  background: rgba(255,255,255,0.06);
+  box-shadow: 0 0 0 4px rgba(201,167,90,0.12);
+}
+.form-group select {
+  appearance: none; cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23C9CEDA' d='M6 8L0 0h12z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 14px center;
+  padding-right: 36px;
+}
+.form-group select option { background: var(--carbon-high); color: var(--ink); }
+.form-group textarea { resize: vertical; min-height: 80px; line-height: 1.55; }
+.btn-submit {
+  width: 100%;
+  background: linear-gradient(180deg, #F8E9B6 0%, #DDBC6E 30%, #B58A3C 70%, #8E6825 100%);
+  color: var(--on-gold);
+  border: none;
+  border-radius: 10px;
+  padding: 13px;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-family: var(--font-body);
+  transition: all 0.2s;
+  box-shadow: 0 8px 22px rgba(201,167,90,0.3), inset 0 1px 0 rgba(255,255,255,0.75);
+}
+.btn-submit:hover { filter: brightness(1.05); transform: translateY(-1px); }
+.success-msg {
+  display: none;
+  background: rgba(201,167,90,0.1);
+  border: 1px solid rgba(227,197,122,0.4);
+  border-radius: 10px;
+  padding: 12px;
+  color: #F0DCA0;
+  font-size: 12px;
+  text-align: center;
+  margin-top: 12px;
+  font-weight: 500;
+}
+
+/* SOUS-PARTIE « Miglioramento dei nostri modelli » */
+.content h3.sous-titre {
+  font-family: var(--font-anton); font-weight: 400; font-size: 16px;
+  color: var(--ink); letter-spacing: 0.04em; text-transform: uppercase;
+  margin: 28px 0 12px; scroll-margin-top: 110px;
+}
+.content ol.points { list-style: none; padding: 0; margin-bottom: 14px; counter-reset: point; }
+.content ol.points > li {
+  counter-increment: point; position: relative;
+  padding: 6px 0 6px 30px;
+  font-size: 15px; color: var(--graphite); line-height: 1.8;
+}
+.content ol.points > li + li { margin-top: 8px; }
+.content ol.points > li::before {
+  content: counter(point) "."; position: absolute; left: 0; top: 6px;
+  font-family: var(--font-mono); font-size: 12px; line-height: 27px; color: var(--gold);
+}
+.content ol.points > li.encadre {
+  background: rgba(201,167,90,0.05);
+  border: 1px solid rgba(227,197,122,0.3);
+  border-radius: 18px;
+  padding: 22px 22px 22px 52px;
+  margin-top: 18px; scroll-margin-top: 110px;
+}
+.content ol.points > li.encadre::before { left: 22px; top: 22px; }
+.content ol.points strong { color: var(--ink); font-weight: 700; }
+@media (max-width: 720px) {
+  .content ol.points > li.encadre { padding: 18px 16px 18px 42px; }
+  .content ol.points > li.encadre::before { left: 16px; top: 18px; }
+}
+
+.footer-note {
+  margin-top: 32px; font-family: var(--font-mono); font-size: 11px;
+  color: var(--muted); text-align: center; line-height: 2;
+  letter-spacing: 0.04em;
+  border-top: 1px solid var(--stroke-soft); padding-top: 24px;
+}
+.footer-note a { color: var(--muted); }
+.footer-note a:hover { color: var(--platinum-light); }
+
+/* MAIN FOOTER */
+footer {
+  background: #08080A; color: rgba(255,255,255,0.55);
+  padding: 40px 24px 26px; display: flex; flex-direction: column;
+  align-items: center; gap: 22px;
+  position: relative; z-index: 2;
+  border-top: 1px solid rgba(201,167,90,0.22);
+}
+.footer-copy {
+  font-family: var(--font-mono); font-size: 11px; color: rgba(255,255,255,0.35); letter-spacing: 0.06em;
+  text-align: center;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  width: 100%; max-width: 720px;
+}
+.footer-links { display: flex; gap: 28px; flex-wrap: wrap; justify-content: center; }
+.footer-links a { font-size: 13px; color: rgba(255,255,255,0.65); text-decoration: none; transition: color 0.2s; }
+.footer-links a:hover { color: var(--platinum-light); }
+.footer-socials { display: flex; gap: 12px; align-items: center; justify-content: center; }
+.footer-socials a {
+  width: 34px; height: 34px;
+  display: inline-flex; align-items: center; justify-content: center;
+  color: rgba(255,255,255,0.55);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 50%;
+  transition: color 0.2s, border-color 0.2s, background 0.2s;
+}
+.footer-socials a:hover {
+  color: var(--platinum-light);
+  border-color: rgba(180,138,74,0.4);
+  background: rgba(180,138,74,0.06);
+}
+.footer-socials svg { width: 15px; height: 15px; }
+
+@media (max-width: 720px) {
+  nav { padding: 14px 20px; }
+  .wrapper { padding: 110px 16px 60px; }
+  h1 { font-size: 36px; }
+  .content { padding: 28px 22px; }
+  h2 { font-size: 16px; flex-wrap: wrap; }
+  footer { padding: 32px 20px 22px; gap: 18px; }
+  .footer-links { gap: 14px 24px; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="https://linceya.com" class="nav-logo">
+    <img src="https://linceya.com/logo.png?v=2" alt="Linceya">
+  </a>
+  <div class="nav-right">
+    <div class="nav-lang" role="group" aria-label="Scegli la lingua">
+      <a href="/privacy-policy.html" hreflang="fr">FR</a>
+      <a href="/en/privacy-policy.html" hreflang="en">EN</a>
+      <a href="/es/privacy-policy.html" hreflang="es">ES</a>
+      <span class="lang-on" aria-current="true">IT</span>
+    </div>
+    <a href="/it/index.html" class="nav-back">← Home</a>
+  </div>
+</nav>
+
+<div class="wrapper">
+  <div class="container">
+    <div class="eyebrow">Informazioni legali</div>
+    <h1>Informativa<br>sulla privacy</h1>
+    <div class="date">Ultimo aggiornamento: 10 dicembre 2026</div>
+
+    <div class="content">
+      <p>Linceya («noi», «nostro») si impegna a proteggere i tuoi dati personali. Questa informativa spiega quali dati raccogliamo, come li usiamo e quali sono i tuoi diritti.</p>
+      <p>Il presente documento è una traduzione: in caso di discordanza prevale la versione in lingua francese.</p>
+      <p>Finché l'app non è disponibile in italiano, i testi dell'app citati in questa informativa compaiono nella lingua in cui usi l'app, per esempio in inglese: «Profile &gt; Help Linceya get better», «Not this video», «Which one is you?».</p>
+
+      <h2 data-num="01">Titolare del trattamento</h2>
+      <p><strong>Linceya</strong><br>
+      Contatto: <a href="mailto:contact@linceya.com">contact@linceya.com</a></p>
+
+      <h2 data-num="02">Dati raccolti</h2>
+      <ul>
+        <li><strong>Account:</strong> indirizzo email, nome utente, foto del profilo</li>
+        <li><strong>Profilo sportivo:</strong> livello di gioco, città/regione, posizione in campo</li>
+        <li><strong>Partite:</strong> punteggi, risultati, storico delle partite</li>
+        <li><strong>Video:</strong> video delle partite (immagini e audio) caricati per l'analisi IA e il replay della partita (analisi Elite); se lo accetti, una copia dei momenti di gioco, senza audio, per addestrare i nostri modelli</li>
+        <li><strong>La tua scelta sull'addestramento dei nostri modelli:</strong> la tua risposta, la sua data, la lingua e la versione del testo che hai visto, dove hai risposto (schermata dell'app o messaggio), la data in cui hai chiuso la domanda senza rispondere e, se il tuo account viene eliminato quando la tua risposta era ancora «Sì», la data della sua eliminazione</li>
+        <li><strong>Analisi IA:</strong> punteggi, metriche, coaching personalizzato</li>
+        <li><strong>Abbonamento:</strong> stato del tuo abbonamento Elite (gestito da RevenueCat)</li>
+        <li><strong>Mese gratuito e primo pagamento:</strong> la data del tuo primo pagamento del piano Elite (su linceya.com, sull'App Store o su Google Play), con o senza mese gratuito; se il tuo abbonamento Elite inizia con un mese gratuito, le sue date (inizio, fine e, se l'App Store o Google Play non riesce a incassare il tuo primo pagamento, la fine del periodo che ti concede per saldarlo) e, per un abbonamento trasferito da un altro account Linceya, il numero di analisi di quel mese gratuito già usate. Dopo un mese gratuito, le tue 4 analisi al mese partono dalla data del primo pagamento; queste informazioni servono anche a non dare il mese gratuito di linceya.com a un account che ha già avuto un mese gratuito o ha già pagato il piano Elite. Sono conservate separatamente dal tuo profilo: solo tu e i nostri servizi vi avete accesso, e l'app degli altri utenti non può leggerle. Dal 10 dicembre 2026 non vengono più copiate sul telefono di un altro utente, amici e coach compresi; una copia fatta prima di questa data su un telefono che da allora non si è più riconnesso può restarvi fino alla sua prossima connessione. Lo stato del tuo abbonamento, invece, resta visibile come il resto del tuo profilo.</li>
+        <li><strong>Identificativi tecnici:</strong> token delle notifiche push (Firebase Cloud Messaging), identificativo di installazione, identificativo pubblicitario Android</li>
+        <li><strong>Geolocalizzazione:</strong> città/regione approssimativa per suggerirti i circoli vicini (solo con il tuo consenso esplicito)</li>
+        <li><strong>Dati di diagnostica:</strong> rapporti di errore anonimizzati tramite Sentry (stack trace, versione del sistema operativo, contesto tecnico, nessun contenuto personale)</li>
+        <li><strong>Dati di utilizzo:</strong> eventi di navigazione nell'app (schermate consultate, offerta di abbonamento mostrata, piano selezionato, acquisto completato o abbandonato) ed eventi di abbonamento (sottoscrizione, inizio e fine del mese gratuito, rinnovo, disdetta, rimborso); gli eventi del mese gratuito riportano la sua data di fine, e quelli di un abbonamento sottoscritto su linceya.com senza account Linceya sono collegati, dal 26 novembre 2026, a un'impronta del tuo indirizzo email (un codice ricavato dall'indirizzo): l'indirizzo stesso non viene più inviato al nostro strumento di misurazione dell'audience (PostHog)</li>
+      </ul>
+
+      <h2 data-num="03">Uso dei dati</h2>
+      <ul>
+        <li>Calcolare e mostrare il tuo ELO certificato</li>
+        <li>Generare le analisi IA delle tue partite: l'analisi Elite, su macchine gestite da Linceya (l'analisi classica tramite Gemini, di Google, non è più offerta; le vecchie analisi classiche restano consultabili)</li>
+        <li>Creare il replay delle tue partite Elite e, quando la condivisione è disponibile, i video che puoi scegliere di condividere</li>
+        <li>Personalizzare il tuo programma di allenamento</li>
+        <li>Mostrare la classifica regionale e nazionale</li>
+        <li>Gestire il tuo abbonamento Elite</li>
+        <li>Inviarti notifiche push sulle tue partite e analisi</li>
+        <li>Rilevare e correggere i bug (diagnostica Sentry)</li>
+        <li>Addestrare i nostri modelli con i video delle tue partite, solo se lo hai accettato</li>
+        <li>Migliorare l'app</li>
+      </ul>
+
+      <h2 data-num="04">Condivisione dei dati</h2>
+      <p>I tuoi dati non vengono mai venduti. Possono essere condivisi con i seguenti responsabili del trattamento:</p>
+      <ul>
+        <li><strong>Supabase</strong>: archiviazione e autenticazione (server in Svizzera, a Zurigo; la Commissione europea riconosce che la Svizzera offre un livello di protezione adeguato. Il contratto è firmato con Supabase Pte. Ltd, a Singapore: un accesso da un altro paese, per esempio per l'assistenza tecnica, è disciplinato dalle clausole contrattuali tipo della Commissione europea)</li>
+        <li><strong>PowerSync</strong>: sincronizzazione dei tuoi dati (partite, profilo, analisi) tra i nostri server e l'app sul tuo telefono (server UE)</li>
+        <li><strong>Google Gemini</strong>: testi di coaching e programmi di allenamento, scritti a partire da misure numeriche delle tue partite, senza alcuna immagine (server negli Stati Uniti, trasferimento disciplinato dalle clausole contrattuali tipo della Commissione europea)</li>
+        <li><strong>Anthropic</strong>: aiuta, con la sua IA Claude, ad analizzare i video conservati per addestrare i nostri modelli (etichettatura, controllo dei dataset), solo se chi li ha inviati lo ha accettato (Anthropic Ireland, Limited, in Irlanda, con un trattamento negli Stati Uniti da parte di Anthropic, PBC; trasferimento disciplinato dalle clausole contrattuali tipo della Commissione europea, previste dall'accordo sul trattamento dei dati di Anthropic)</li>
+        <li><strong>Firebase (Google)</strong>: notifiche push e misurazione dell'audience, attribuzione delle installazioni, server UE/USA</li>
+        <li><strong>Sentry</strong>: monitoraggio degli errori (server UE)</li>
+        <li><strong>PostHog</strong>: misurazione dell'audience del prodotto, cioè percorso di abbonamento e statistiche di utilizzo, collegati all'identificativo del tuo account o, per un abbonamento sottoscritto su linceya.com senza account Linceya, a un'impronta del tuo indirizzo email; dal 26 novembre 2026 l'indirizzo stesso non gli viene più inviato, e gli eventi più vecchi restano collegati all'indirizzo fino alla loro eliminazione (server UE)</li>
+        <li><strong>RevenueCat</strong>: gestione degli abbonamenti sottoscritti sull'App Store e su Google Play</li>
+        <li><strong>Stripe</strong>: pagamento degli abbonamenti sottoscritti su linceya.com (Stripe Payments Europe, Limited, in Irlanda)</li>
+        <li><strong>Cloudflare</strong>: hosting del sito, invio dei moduli e ricezione delle email inviate a contact@linceya.com (rete mondiale; Cloudflare, Inc. è una società statunitense: trasferimento disciplinato dal Data Privacy Framework UE-USA e dalle clausole contrattuali tipo della Commissione europea)</li>
+        <li><strong>Resend</strong>: invio delle email (moduli, email dell'app e di un abbonamento sottoscritto su linceya.com) (invio dall'Unione europea, in Irlanda; Resend, cioè Plus Five Five, Inc., è una società statunitense: trasferimento disciplinato dal Data Privacy Framework UE-USA e dalle clausole contrattuali tipo della Commissione europea)</li>
+      </ul>
+      <p>Puoi ottenere una copia delle clausole contrattuali tipo citate sopra scrivendoci a <a href="mailto:contact@linceya.com">contact@linceya.com</a>.</p>
+      <p>Dopo la ricezione da parte di Cloudflare, le email inviate a <a href="mailto:contact@linceya.com">contact@linceya.com</a> arrivano in una casella di posta Gmail. Nello Spazio economico europeo e in Svizzera, Gmail è fornito da Google Ireland Limited (Irlanda). Google può trattare questi messaggi sui suoi server in tutto il mondo, anche negli Stati Uniti da parte di Google LLC, certificata nell'ambito del Data Privacy Framework UE-USA.</p>
+
+      <p><strong>Solo sul sito linceya.com</strong> (questi strumenti
+      <strong>non sono presenti nell'app mobile</strong>):</p>
+      <ul>
+        <li><strong>Google Analytics</strong>: misurazione dell'audience del sito, con anonimizzazione dell'indirizzo IP. Finché non hai accettato, non viene installato alcun cookie e vengono trasmesse solo misurazioni anonime.</li>
+        <li><strong>Meta</strong> (Facebook, Instagram): misurazione dell'efficacia delle campagne pubblicitarie</li>
+        <li><strong>TikTok</strong>: misurazione dell'efficacia delle campagne pubblicitarie</li>
+        <li><strong>X</strong>: misurazione dell'efficacia delle campagne pubblicitarie</li>
+        <li><strong>Snapchat</strong>: misurazione dell'efficacia delle campagne pubblicitarie</li>
+      </ul>
+      <p>I quattro strumenti pubblicitari <strong>non vengono caricati affatto</strong> finché non hai accettato la categoria «marketing» nel banner del consenso. Puoi cambiare questa scelta in qualsiasi momento tramite il link «Cookie» in fondo alla pagina. Sono inoltre disattivati di proposito sulle pagine di attivazione dell'abbonamento, il cui indirizzo contiene informazioni personali.</p>
+
+      <h2 data-num="05">Video delle partite</h2>
+      <p>I video caricati vengono usati per l'analisi IA e, nell'analisi Elite, per il replay della partita e per i video brevi da condividere (quando la condivisione è disponibile) descritti qui sotto. Servono ad addestrare i nostri modelli solo se lo hai accettato (vedi <a href="#modelli">«Miglioramento dei nostri modelli»</a> qui sotto). Nessun video viene inviato a Google: l'analisi classica, che li trasmetteva all'API Google Gemini, non è più offerta. L'analisi Elite viene calcolata su macchine gestite da Linceya: il video vi viene trasferito dal nostro spazio di archiviazione per l'analisi. Google Gemini riceve solo misure numeriche della tua partita (numero e tipi di colpi, distanza, velocità, tempo a rete e a fondo campo, durata analizzata), senza alcuna immagine, per scrivere i tuoi testi di coaching e il tuo programma di allenamento. Con ogni analisi Elite, Linceya conserva anche una piccola immagine (larga 192 pixel) di ogni giocatore della partita, quattro al massimo, ritagliata dal video nel momento in cui è più visibile: può mostrare il suo volto e il suo abbigliamento. Queste immagini ti permettono, nell'app, di riconoscerti e di indicare chi sono gli altri giocatori. Sono salvate con l'analisi nel nostro database (Supabase, server in Svizzera), conservate finché la partita esiste nel tuo account e cancellate da questo database insieme alla partita o al tuo account. Se hai collegato un coach al tuo account, anche il coach vede le tue analisi, comprese queste immagini. Non condividiamo i tuoi video con altri utenti.</p>
+      <p><strong>L'audio dei tuoi video.</strong> I video girati con l'app contengono anche l'audio registrato dal microfono del telefono, che può captare voci e conversazioni intorno al campo; un video scelto dalla tua galleria mantiene l'audio che contiene. Questo audio viene inviato e conservato con il video e con le sue copie di lavoro, mai separatamente, ed eliminato insieme a loro. Una partita filmata con l'app viene anche copiata, audio compreso, nella galleria del tuo telefono. Su Android, dalla versione 10, la copia avviene senza chiederti l'autorizzazione. Su iPhone, su iPad e sulle versioni meno recenti di Android, avviene solo con la tua autorizzazione, che il dispositivo ti chiede e che puoi cambiare nelle sue impostazioni. Questa copia diventa un video come gli altri della tua galleria. La gestisci solo tu, può essere salvata online con la tua galleria se lo hai scelto (per esempio con iCloud o Google Foto), e l'eliminazione della partita o del tuo account non la cancella. L'analisi Elite non usa l'audio, e i video ricavati dalla tua partita per il replay (estratti degli scambi mostrati nell'app, video da condividere) non lo includono. Un video inviato per far valutare il tuo livello viene guardato e ascoltato da un maestro di Linceya, che convalida questo livello.</p>
+      <p><strong>Replay della partita (analisi Elite).</strong> Dopo un'analisi Elite, Linceya può conservare un riepilogo animato di alcuni scambi della partita: il tuo spostamento in campo (traiettoria, distanza, velocità) e gli altri giocatori, ridotti a semplici posizioni, senza immagini né identità. Questo riepilogo è conservato finché la partita esiste nel tuo account, e cancellato dopo l'eliminazione della partita o del tuo account. Quando la condivisione è disponibile, Linceya crea anche, a partire dal video della tua partita, brevi video verticali di questi scambi e le loro immagini di anteprima. Sono archiviati in uno spazio privato riservato al tuo account: solo tu puoi scaricarli, dall'app. Vengono eliminati dopo 30 giorni, o prima se la partita viene eliminata. <strong>Questi video possono mostrare gli altri giocatori presenti in campo: prima di pubblicarli, chiedi il loro consenso.</strong> Linceya non pubblica mai questi video al posto tuo: nulla viene condiviso se non sei tu a deciderlo.</p>
+      <p><strong>Estratti degli scambi (analisi Elite).</strong> Quando questa funzione è disponibile, il replay mostra anche, nell'app, il video di ciascuno dei suoi scambi (tre al massimo), ritagliato dal video della tua partita, senza audio. A differenza del riepilogo animato, questi estratti sono vere immagini della partita. Mostrano il campo, e quindi anche gli altri giocatori e le persone intorno al campo, che possono esservi riconoscibili. Come i video da condividere, sono archiviati nello spazio privato riservato al tuo account. Solo tu puoi guardarli, dall'app. Vengono eliminati da questo spazio dopo 30 giorni, o prima se la partita o il tuo account viene eliminato. Per riprodurli, anche senza connessione, l'app ne scarica una copia sul tuo telefono, nel proprio spazio e non nella tua galleria. Quando apri un replay, l'app cancella da sola le copie che non sono state usate da 7 giorni. L'eliminazione della partita o del tuo account non le cancella subito. Vengono cancellate da questa pulizia, o insieme all'app quando la disinstalli. Linceya non pubblica mai questi estratti, e l'app non permette di condividerli. Solo i video da condividere descritti sopra, che riprendono questi stessi scambi, possono essere condivisi, e solo se lo scegli tu.</p>
+
+      <h3 class="sous-titre" id="modelli">Miglioramento dei nostri modelli (solo con il tuo consenso)</h3>
+      <ol class="points">
+        <li>Quando questa funzione è disponibile, l'app ti fa la domanda una sola volta: la prima volta che apri un'analisi Elite con una versione dell'app che offre questa funzione, e di nuovo se questo testo cambia. La domanda è: «Accetti che Linceya conservi i tuoi prossimi video delle partite, senza audio, per addestrare i suoi modelli?» Le due risposte, «Sì» e «No grazie», sono presentate allo stesso modo, e nessuna delle due è preselezionata. La tua analisi è la stessa in entrambi i casi. Registriamo la tua risposta con la sua data, la lingua e la versione del testo che hai visto. Puoi vederla e cambiarla in qualsiasi momento in Profilo &gt; Aiuta Linceya a migliorare. Rispondendo «Sì», confermi di avere almeno 16 anni.</li>
+        <li>Se hai risposto «Sì», Linceya conserva, per ogni video inviato dopo la tua risposta e elaborato dall'analisi Elite: i momenti di gioco del video (i tempi morti vengono tolti), senza audio; le posizioni della palla e dei giocatori, con i punti chiave del corpo, calcolate durante l'analisi; i colpi rilevati; e se l'analisi è andata a buon fine o no. Non vengono mai conservati: l'audio, le informazioni sul luogo registrate nel file video e le descrizioni dell'abbigliamento dei giocatori. Un video inviato prima del tuo «Sì», o mentre la tua risposta era «No», non viene mai conservato, anche se poi dici «Sì». Un video inviato da una versione dell'app che non offre ancora questa funzione viene conservato allo stesso modo se la tua risposta era già «Sì» prima del suo arrivo sui nostri server; questa versione non mostra né l'informazione della schermata di invio né «Non questo video». Un video viene conservato solo se hai indicato nell'app quale dei giocatori sei. Nella schermata di invio, «Non questo video» rifiuta un video: non viene conservato, e la tua risposta resta «Sì» per i successivi. Toccalo per una partita in cui non giochi, o con un giocatore che ha meno di 16 anni. Se filmi spesso partite in cui non giochi, rispondi piuttosto «No». Un video non viene mai conservato per una partita creata da una partita pubblica Linceya.</li>
+        <li>Scopo: insegnare ai nostri modelli a individuare meglio la palla, i giocatori e i colpi. Questi video non servono mai a riconoscere una persona, né a sapere chi è, né a ritrovarla da una partita all'altra. Non servono nemmeno a insegnare a seguire o a distinguere un giocatore in base al suo aspetto o al suo abbigliamento. Non servono ai modelli installati nell'app sul tuo telefono.</li>
+        <li>La copia è conservata in uno spazio di archiviazione privato di Linceya, presso Supabase, su server in Svizzera (Zurigo). Nessun utente vi ha accesso. Per annotare i video e addestrare i modelli, chi gestisce Linceya ne scarica delle copie su un computer di Linceya. Le guarda e le annota: indica, a mano o con i suoi strumenti, dove sono la palla e i giocatori e quali colpi vengono giocati. Per questo lavoro, può farsi aiutare da Claude, l'IA di Anthropic: Claude può vedere immagini tratte da questi video, e i dati calcolati con esse, per aiutare a etichettarli e a controllare i dataset. Anthropic agisce allora come responsabile del trattamento per conto di Linceya (Stati Uniti, vedi la sezione 04), in base alle condizioni commerciali di Anthropic, che comprendono il suo accordo sul trattamento dei dati. Non usa queste immagini né questi dati per addestrare i propri modelli. Li cancella dai suoi server al più tardi 30 giorni dopo l'invio. Un'eccezione: se i suoi filtri di sicurezza automatici segnalano un invio, Anthropic può conservarlo fino a 2 anni, insieme alla risposta di Claude, e l'esito di questo controllo fino a 7 anni, per far rispettare le sue regole di utilizzo. Questi video non vengono mai pubblicati, venduti, noleggiati, usati per la pubblicità o mostrati ad altri utenti. Non vengono mai ceduti né trasmessi a un'altra azienda per un suo uso proprio (Supabase li archivia e Anthropic aiuta ad analizzarli, esclusivamente per nostro conto, salvo l'eccezione di sicurezza qui sopra), né ad alcun altro servizio di IA esterno, Google Gemini compreso. Prima che intervenga qualsiasi altra persona o azienda (annotatore, fornitore di potenza di calcolo), questa informativa verrà aggiornata.</li>
+        <li>Nei 7 giorni successivi alla copia, questa non viene usata: puoi cambiare idea. Entra in un dataset quando immagini o posizioni che ne derivano servono ad addestrare o a valutare un modello. Se non entra in alcun dataset, viene cancellata 6 mesi dopo la partita. Altrimenti, viene cancellata al più tardi 2 anni dopo la partita. Le copie, le immagini e le annotazioni che ne derivano vengono cancellate entro i 30 giorni successivi, salvo l'eccezione di Anthropic del punto 4.</li>
+        <li>Puoi rispondere «No» in qualsiasi momento, con un solo tocco, in Profilo &gt; Aiuta Linceya a migliorare. Puoi anche scrivercelo (<a href="/it/contact.html">modulo di contatto</a> o <a href="mailto:contact@linceya.com">contact@linceya.com</a>). Da quel momento nessun video viene più conservato, e quelli già conservati vengono cancellati entro 30 giorni, con tutto ciò che ne deriva, salvo l'eccezione di Anthropic del punto 4. I modelli che hanno già imparato con essi vengono riaddestrati senza di essi entro 12 mesi; fino ad allora, non servono a nessun nuovo addestramento. Il tuo «No» non incide su quanto è stato fatto prima. Se la partita o il tuo account viene eliminato, anche questi video e ciò che ne deriva vengono cancellati entro 30 giorni, con la stessa eccezione, e i nostri modelli vengono riaddestrati senza di essi entro 12 mesi.</li>
+        <li>Un video di una partita mostra anche gli altri giocatori, e a volte persone intorno al campo. Per loro, Linceya si basa sul suo legittimo interesse a migliorare i propri modelli (GDPR, articolo 6, paragrafo 1, lettera f), con queste garanzie: niente audio, solo i momenti di gioco, mai pubblicato, accesso riservato a chi gestisce Linceya e a Claude di Anthropic, che lo aiuta come responsabile del trattamento (salvo l'eccezione di Anthropic del punto 4), conservazione limitata nel tempo, nessun riconoscimento delle persone.</li>
+        <li class="encadre" id="sei-in-un-video"><strong>Sei in un video e non vuoi che venga conservato?</strong> Questi video ci vengono inviati, dall'app, da un giocatore della tua partita. Puoi opporti alla loro conservazione, con o senza account Linceya, senza doverne spiegare il motivo. Un genitore può fare la richiesta per il proprio figlio o la propria figlia. Usa il <a href="/it/contact.html?oggetto=video">modulo di contatto</a> (oggetto «Sono in un video») o scrivi a <a href="mailto:contact@linceya.com">contact@linceya.com</a>. Indica la data e l'ora della partita, il circolo, la città e il campo, e cosa indossavi. Cerchiamo il video. Se lo troviamo, lo cancelliamo entro 30 giorni con tutto ciò che ne deriva (salvo l'eccezione di Anthropic del punto 4), e i nostri modelli vengono riaddestrati senza di esso entro 12 mesi. Se non lo troviamo, te lo diciamo. La tua opposizione vale per il video trovato. Se giochi spesso con la stessa persona, diccelo: per 2 anni non conserveremo più alcun video inviato dal suo account. Puoi anche chiederci se è conservato un video in cui compari, chiederne la cancellazione, e proporre reclamo alla CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>) o all'autorità di controllo del tuo paese (in Italia, il <a href="https://www.garanteprivacy.it" target="_blank" rel="noopener">Garante per la protezione dei dati personali</a>). Per questa ricerca non creiamo alcun archivio di volti e non usiamo alcun riconoscimento facciale.</li>
+      </ol>
+
+      <h2 data-num="06">Base giuridica del trattamento</h2>
+      <p>In conformità al GDPR (articolo 6), trattiamo i tuoi dati sulle seguenti basi giuridiche:</p>
+      <ul>
+        <li><strong>Esecuzione del contratto</strong>: per fornire il servizio Linceya (analisi IA, ELO, classifica, gestione dell'abbonamento)</li>
+        <li><strong>Consenso</strong>: per la geolocalizzazione, le notifiche push e, se lo accetti, la conservazione dei video delle tue partite per addestrare i nostri modelli (puoi revocare il tuo consenso in qualsiasi momento nell'app)</li>
+        <li><strong>Legittimo interesse</strong>: per migliorare l'app (video esclusi) e prevenire le frodi, e, per le altre persone visibili in un video conservato con il consenso di chi lo ha inviato, per migliorare i nostri modelli (vedi <a href="#modelli">«Miglioramento dei nostri modelli»</a>)</li>
+        <li><strong>Obbligo legale</strong>: per conservare i dati di fatturazione e la prova della tua scelta sull'addestramento dei nostri modelli (GDPR, articolo 7)</li>
+      </ul>
+
+      <h2 data-num="07">Conservazione dei dati</h2>
+      <p>I tuoi dati sono conservati finché il tuo account è attivo. In caso di eliminazione dell'account, tutti i tuoi dati personali vengono eliminati entro 8 giorni, con quattro eccezioni: i dati di un abbonamento sottoscritto su linceya.com (contratto, richieste di recesso e di disdetta, copie delle email che li riguardano), conservati per adempiere ai nostri obblighi legali e come prova del contratto (vedi sotto); i video conservati per addestrare i nostri modelli, e ciò che ne deriva, cancellati entro 30 giorni (salvo l'eccezione di Anthropic, vedi sotto); lo storico delle tue scelte su questo utilizzo (risposta, data, lingua, versione del testo, dove hai risposto, data in cui hai chiuso la domanda senza rispondere e, se il tuo account viene eliminato quando la tua risposta era ancora «Sì», data della sua eliminazione), conservato per 5 anni dalla tua ultima scelta come prova del tuo consenso, con l'identificativo tecnico del tuo account ma senza il tuo nome né il tuo indirizzo email; e i messaggi che ci hai inviato via email o tramite i moduli del sito, conservati per 12 mesi dalla nostra ultima risposta o, se non rispondiamo, dalla loro ricezione, salvo le richieste e le email legate a un abbonamento sottoscritto su linceya.com, conservate per 5 anni (vedi sotto). Finché il tuo account esiste e la tua risposta è «Sì», questo storico non viene mai cancellato. Se il tuo account viene eliminato, questo storico è conservato per 5 anni dall'eliminazione se la tua risposta era ancora «Sì», e cancellato se non hai mai risposto «Sì».</p>
+      <p>Se avevi sottoscritto l'abbonamento su linceya.com senza account Linceya, anche il codice di attivazione ricevuto via email fa parte dei dati dell'abbonamento conservati dopo l'eliminazione dell'account, con il tuo indirizzo email: viene cancellato 3 anni dopo il suo uso, o 3 anni dopo la sua data di scadenza se non è stato usato; un codice non usato può essere cancellato prima (vedi sotto).</p>
+      <p>I messaggi inviati a <a href="mailto:contact@linceya.com">contact@linceya.com</a> o tramite i moduli del sito sono conservati per 12 mesi dalla nostra ultima risposta o, se non rispondiamo, dalla loro ricezione, poi cancellati, con o senza account. Eccezione: le richieste e le email legate a un abbonamento sottoscritto su linceya.com (recesso, disdetta e copie delle email che li riguardano) sono conservate per 5 anni, vedi sotto.</p>
+      <p><strong>Abbonamento sottoscritto su linceya.com.</strong> Questi dati sono conservati per adempiere ai nostri obblighi legali e come prova del contratto, che il tuo account venga eliminato o no:</p>
+      <ul>
+        <li>il contratto (piano, prezzo, date, versione delle condizioni di vendita accettata, richiesta di accesso immediato, identificativi Stripe) è conservato per 10 anni dalla sua cessazione, sia per il piano mensile sia per quello annuale. Non contiene il tuo indirizzo email, solo la sua impronta: un codice ricavato dall'indirizzo, che permette di ritrovare il tuo contratto senza conservare l'indirizzo in chiaro;</li>
+        <li>per dare il mese gratuito una sola volta a persona, il contratto conserva anche un codice ricavato da una forma ridotta del tuo indirizzo email (senza ciò che segue un «+», per esempio). Se il tuo abbonamento inizia con un mese gratuito, conserva in più le date di questo mese gratuito e un codice ricavato dalla tua carta di pagamento, mai il suo numero. Questi codici e queste date vengono cancellati con il contratto, 10 anni dopo la sua fine;</li>
+        <li>se ti abboni senza account Linceya, il codice di attivazione che ricevi via email è conservato con il tuo indirizzo email. Se il tuo abbonamento inizia con un mese gratuito, le date di questo mese gratuito sono conservate con questo codice finché non vengono copiate nel tuo account Linceya, poi cancellate dal codice. Se non vengono copiate, sono cancellate con il codice, o prima. Ogni codice di attivazione viene cancellato 3 anni dopo il suo uso, o 3 anni dopo la sua data di scadenza se non è stato usato; un codice non usato può essere cancellato prima;</li>
+        <li>le richieste di recesso e di disdetta fatte online sono conservate per 5 anni dalla loro ricezione, senza il tuo nome, il tuo indirizzo email né il tuo messaggio (l'indirizzo email è conservato solo per il tempo necessario a inviare l'avviso di ricevimento, 48 ore al massimo); anche una richiesta inviata via email è conservata per 5 anni;</li>
+        <li>le email sul tuo abbonamento vengono inviate tramite Resend, il nostro fornitore di invio email. Gli avvisi di ricevimento, le email di rimborso, le conferme di disdetta o di fine dell'abbonamento e l'annullamento di un recesso arrivano anche, in copia, nella nostra casella contact@linceya.com: queste copie, che riportano il tuo nome, il tuo indirizzo email e il contenuto delle tue richieste, sono conservate per 5 anni;</li>
+        <li>le fatture e i dati di pagamento (nome, indirizzo email e indirizzo di fatturazione forniti al momento del pagamento, importi, mezzo di pagamento) sono presso Stripe, il nostro fornitore di pagamento: li conserviamo per 10 anni, come la legge richiede per i documenti contabili. Eliminare il tuo account Linceya non li elimina.</li>
+      </ul>
+      <p><strong>Data del primo pagamento e date del mese gratuito.</strong> La data del tuo primo pagamento e quelle del tuo mese gratuito (vedi «Mese gratuito e primo pagamento» più sopra) sono conservate con il tuo account Linceya finché esiste, ed eliminate con esso. Eccezione: le date di un mese gratuito attivato su linceya.com e annullato perché il suo mezzo di pagamento non era una carta che potessimo verificare vengono tolte dal tuo account dopo questo annullamento; il contratto le conserva (vedi sopra).</p>
+      <p><strong>File di lavoro dell'analisi Elite.</strong> Sulle macchine di Linceya che calcolano l'analisi Elite, i file di lavoro, in particolare le posizioni dei giocatori calcolate durante l'analisi, sono conservati per permetterti, se necessario, di indicare quale dei giocatori sei («Chi sei?») o chi è chi tra due giocatori con maglie identiche. Questi file, così come le copie di lavoro del tuo video, vengono eliminati al più tardi 30 giorni dopo il loro ultimo utilizzo (per esempio un'analisi o una correzione), anche se l'analisi non è andata a buon fine, e prima se la partita viene eliminata.</p>
+      <p><strong>Copie conservate per addestrare i nostri modelli.</strong> Una copia viene conservata solo se hai accettato di aiutare ad addestrare i nostri modelli: 6 mesi dopo la partita se non entra in alcun dataset, al massimo 2 anni altrimenti (vedi <a href="#modelli">«Miglioramento dei nostri modelli»</a>). Le immagini e i dati inviati a Claude, l'IA di Anthropic, per analizzarle vengono cancellati da Anthropic al più tardi 30 giorni dopo l'invio. Eccezione: un invio segnalato dai suoi filtri di sicurezza automatici può essere conservato fino a 2 anni, insieme alla risposta di Claude, e l'esito di questo controllo fino a 7 anni, per far rispettare le sue regole di utilizzo.</p>
+      <p><strong>Analisi video avviate.</strong> Per contare le analisi video del tuo abbonamento Elite, conserviamo l'elenco delle analisi che avvii: per ognuna, il tuo account, la partita e l'ora di avvio. Un'analisi resta in questo elenco anche se la partita viene eliminata in seguito, salvo che sia stata annullata, o che la sua partita sia stata eliminata, prima dell'inizio della sua elaborazione: in quel caso viene tolta subito. La prenotazione di una macchina per questa analisi fa parte della sua elaborazione. Ogni analisi viene cancellata da questo elenco 13 mesi dopo il suo avvio, o prima se il tuo account viene eliminato.</p>
+
+      <h2 data-num="08">I tuoi diritti</h2>
+      <ul>
+        <li>Accedere ai tuoi dati</li>
+        <li>Correggere i tuoi dati</li>
+        <li>Eliminare il tuo account e i tuoi dati</li>
+        <li>Esportare i tuoi dati (portabilità)</li>
+        <li>Opporti al trattamento o chiederne la limitazione</li>
+        <li>Presentare un reclamo alla tua autorità di controllo (in Italia, il <a href="https://www.garanteprivacy.it" target="_blank" rel="noopener">Garante per la protezione dei dati personali</a>) se ritieni che i tuoi diritti non siano rispettati</li>
+      </ul>
+      <p>Per esercitare i tuoi diritti, usa il modulo qui sotto:</p>
+
+      <div class="contact-card">
+        <h3>Esercitare i miei diritti GDPR</h3>
+        <form id="contactForm">
+          <div class="form-group">
+            <label>La tua email *</label>
+            <input type="email" id="email" placeholder="tu@email.com" required>
+          </div>
+          <div class="form-group">
+            <label>Diritto da esercitare *</label>
+            <select id="requestType" required>
+              <option value="" disabled selected>Scegli…</option>
+              <option value="Accesso ai miei dati">Accesso ai miei dati</option>
+              <option value="Correzione dei miei dati">Correzione dei miei dati</option>
+              <option value="Eliminazione del mio account">Eliminazione del mio account</option>
+              <option value="Esportazione dei miei dati">Esportazione dei miei dati</option>
+              <option value="Sono in un video">Sono in un video</option>
+              <option value="Altra richiesta">Altra richiesta</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Messaggio (facoltativo)</label>
+            <textarea id="message" placeholder="Specifica la tua richiesta…"></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Invia la mia richiesta</button>
+        </form>
+        <div class="success-msg" id="successMsg">
+          Si aprirà il tuo programma di posta con la tua richiesta. Inviala perché ci arrivi. Altrimenti, scrivi a <a href="mailto:contact@linceya.com">contact@linceya.com</a>.
+        </div>
+      </div>
+
+      <h2 data-num="09">Sicurezza</h2>
+      <p>Tutti i dati sono cifrati in transito (HTTPS). Usiamo Supabase con politiche di sicurezza Row Level Security (RLS) per proteggere i tuoi dati.</p>
+
+      <h2 data-num="10">Minori</h2>
+      <p>Linceya non è destinata ai minori di 13 anni. Non raccogliamo consapevolmente dati di minori di 13 anni.</p>
+      <p>Per aiutare ad addestrare i nostri modelli, bisogna avere almeno 16 anni. Per una partita con un giocatore che ha meno di 16 anni, tocca «Non questo video» nella schermata di invio: questo video non viene mai conservato. Puoi anche rispondere «No» in Profilo &gt; Aiuta Linceya a migliorare prima di inviare il video: un video inviato mentre la tua risposta è «No» non viene mai conservato, anche se poi rispondi di nuovo «Sì», e i tuoi video già conservati vengono cancellati. Se nella tua app non trovi questa voce: scrivici (sezione 08), e cancelleremo il video. Se ci accorgiamo, guardando un video, che un giocatore ha chiaramente meno di 16 anni, o che la persona che lo ha inviato non gioca, lo cancelliamo.</p>
+
+      <h2 data-num="11">Contatti</h2>
+      <p>Per qualsiasi domanda su questa informativa, usa il modulo qui sopra o visita <a href="/it/delete-account.html">la nostra pagina di eliminazione dell'account</a>.</p>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <div class="footer-socials">
+    <a href="https://www.instagram.com/linceya.app/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+    </a>
+    <a href="https://www.tiktok.com/@linceya.app" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5.8 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.84-.1z"/></svg>
+    </a>
+    <a href="https://x.com/linceyapp" target="_blank" rel="noopener noreferrer" aria-label="X">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+    </a>
+    <a href="https://www.snapchat.com/add/Linceyapp" target="_blank" rel="noopener noreferrer" aria-label="Snapchat">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.166 2.001c1.466.024 4.298.404 5.667 3.515.464 1.054.348 2.85.255 4.292l-.004.066c-.014.219-.027.43-.036.625.007.005.026.013.063.016.198-.012.418-.075.65-.181.073-.038.247-.117.448-.117.119 0 .238.026.347.075.323.119.523.354.527.622.005.357-.302.667-.913.92-.06.025-.137.05-.219.078-.291.094-.731.236-.85.515-.061.144-.039.328.066.55l.006.013c.044.103.991 2.292 3.193 2.654.099.016.171.103.165.203a.55.55 0 0 1-.044.179c-.139.323-.7.518-1.713.595-.046.005-.064.054-.105.21-.018.062-.038.131-.062.205l-.014.046c-.046.156-.099.317-.245.317-.013 0-.027 0-.041-.003a.745.745 0 0 1-.17-.038 4.05 4.05 0 0 0-1.121-.155 4.94 4.94 0 0 0-.792.064c-.502.087-.939.388-1.442.737-.731.508-1.561 1.082-2.853 1.082-.058 0-.115-.003-.171-.005a3.27 3.27 0 0 1-.143.005c-1.293 0-2.122-.574-2.853-1.082-.502-.349-.939-.65-1.441-.737a4.91 4.91 0 0 0-.792-.064c-.566 0-.992.131-1.121.155a.95.95 0 0 1-.17.038c-.158 0-.205-.144-.245-.317l-.013-.046a3.4 3.4 0 0 1-.063-.205c-.041-.156-.06-.205-.105-.21-1.012-.077-1.574-.272-1.713-.595a.55.55 0 0 1-.044-.179c-.005-.099.066-.187.165-.203 2.202-.362 3.149-2.551 3.193-2.654l.006-.013c.105-.219.127-.405.066-.55-.119-.279-.559-.421-.85-.515a3.5 3.5 0 0 1-.219-.078c-.612-.255-.918-.563-.913-.92.005-.268.205-.503.527-.622a1.07 1.07 0 0 1 .347-.075c.201 0 .375.079.448.117.232.106.452.169.65.181.04-.003.057-.011.063-.016a17.24 17.24 0 0 0-.036-.625l-.004-.066c-.094-1.443-.21-3.236.255-4.292 1.369-3.111 4.201-3.491 5.667-3.515h.061Z"/></svg>
+    </a>
+  </div>
+  <div class="footer-links">
+    <a href="/it/contact.html">Contatti</a>
+    <a href="/it/pricing.html">Prezzi</a>
+    <a href="/it/index.html">Home</a>
+    <a href="/it/terms-of-sale.html">Condizioni di vendita</a>
+    <a href="/it/legal-notice.html">Note legali</a>
+    <a href="/it/cancel-subscription.html">Disdici il tuo contratto</a>
+    <a href="/it/withdraw.html">Recedere dal contratto qui</a>
+    <a href="#" data-cookies-settings>Cookie</a>
+  </div>
+  <div class="footer-lang" style="display:flex;gap:18px;justify-content:center;align-items:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-top:8px;"><a href="/privacy-policy.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">FR</a> <a href="/en/privacy-policy.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">EN</a> <a href="/es/privacy-policy.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">ES</a> <span style="color:var(--platinum-light);">IT</span></div>
+  <div class="footer-copy">© 2026 LINCEYA — TUTTI I DIRITTI RISERVATI</div>
+</footer>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  var email = document.getElementById('email').value;
+  var type = document.getElementById('requestType').value;
+  var message = document.getElementById('message').value;
+  var subject = encodeURIComponent('Demande RGPD - ' + type);
+  var body = encodeURIComponent(
+    'Demande : ' + type + '\n' +
+    'Email : ' + email + '\n' +
+    (message ? '\nMessage : ' + message : '')
+  );
+  window.location.href = 'mailto:contact@linceya.com?subject=' + subject + '&body=' + body;
+  document.getElementById('successMsg').style.display = 'block';
+  this.reset();
+});
+</script>
+<script src="/cookies.js" defer></script>
+<script src="/analytics.js" defer></script>
+</body>
+</html>

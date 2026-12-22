@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-itunes-app" content="app-id=6760952174">
+<script src="/app-banner.js" defer></script>
+<title>Linceya — Contatti | Parla con noi</title>
+<meta name="description" content="Una domanda, un bug, un suggerimento? Il team di Linceya risponde entro 48 ore lavorative. Contattaci.">
+
+<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-title" content="Linceya" />
+<link rel="manifest" href="/site.webmanifest" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@300;400;500;600;700;800&family=Archivo+Black&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://linceya.com/it/contact.html">
+<link rel="alternate" hreflang="fr" href="https://linceya.com/contact.html">
+<link rel="alternate" hreflang="en" href="https://linceya.com/en/contact.html">
+<link rel="alternate" hreflang="es" href="https://linceya.com/es/contact.html">
+<link rel="alternate" hreflang="it" href="https://linceya.com/it/contact.html">
+<link rel="alternate" hreflang="x-default" href="https://linceya.com/contact.html">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://linceya.com/it/contact.html">
+<meta property="og:title" content="Linceya — Contatti | Parla con noi">
+<meta property="og:description" content="Una domanda, un bug, un suggerimento? Il team di Linceya risponde entro 48 ore lavorative. Contattaci.">
+<meta property="og:image" content="https://linceya.com/og-image-it.jpg">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Linceya">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Linceya — Contatti | Parla con noi">
+<meta name="twitter:description" content="Una domanda, un bug, un suggerimento? Il team di Linceya risponde entro 48 ore lavorative. Contattaci.">
+<meta name="twitter:image" content="https://linceya.com/og-image-it.jpg">
+<style>
+/* ============================================================
+   Linceya — Design System v6 "NOIR & OR" (contact)
+   ============================================================ */
+:root {
+  --cream: #0B0B0D;
+  --ivory: #16161B;
+  --pearl: #FFFFFF;
+  --carbon: #15151A;
+  --carbon-high: #1C1D24;
+  --ink: #F2F3F7;
+  --navy: #1A2B4D;
+  --signal: #1E47F0;
+  --signal-dark: #1436B8;
+  --platinum: #B48A4A;
+  --platinum-light: #D4B87A;
+  --platinum-soft: #D4B07A;
+  --gold: #C9A75A;
+  --gold-light: #F6E5AE;
+  --gold-deep: #8E6825;
+  --on-gold: #1E1503;
+  --graphite: #C9CEDA;
+  --stroke: #26272E;
+  --stroke-soft: rgba(255,255,255,0.08);
+  --muted: #8B93A5;
+  --font-display: 'Anton', 'Archivo Black', 'Archivo', sans-serif;
+  --font-anton: 'Anton', sans-serif;
+  --font-body: 'Archivo', -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+@keyframes liquid { 0%, 100% { background-position: 0% 0; } 50% { background-position: 100% 0; } }
+@keyframes sweep { 0% { left: -70%; } 55% { left: 145%; } 100% { left: 145%; } }
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-weight: 400;
+  overflow-x: hidden;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  -webkit-font-smoothing: antialiased;
+  position: relative;
+}
+/* Nappe photo login_bg — bokehs discrets fondus dans le noir */
+body::before {
+  content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background: url('../img/noir/login_bg.jpg') center 30% / cover no-repeat;
+  opacity: 0.16; filter: saturate(0.85);
+}
+body::after {
+  content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background: linear-gradient(180deg, rgba(11,11,13,0.8) 0%, rgba(11,11,13,0.5) 40%, rgba(11,11,13,0.85) 100%);
+}
+
+/* NAV */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 18px 48px;
+  background: rgba(11,11,13,0.92); backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px);
+  border-bottom: 1px solid var(--stroke);
+}
+nav::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, transparent, var(--platinum-light) 28%, var(--platinum) 72%, transparent);
+  opacity: 0.9; pointer-events: none;
+}
+.nav-logo { text-decoration: none; display: flex; align-items: center; gap: 10px; }
+.nav-logo img { height: 34px; width: auto; filter: none; }
+.nav-logo-text { font-family: var(--font-display); font-weight: 400; font-size: 18px; letter-spacing: 0.04em; color: var(--ink); }
+.nav-back { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; text-decoration: none; transition: color 0.2s; font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.06em; }
+.nav-back:hover { color: var(--platinum-light); }
+.nav-right { display: flex; align-items: center; gap: 18px; }
+.nav-lang {
+  display: flex; align-items: center; gap: 1px;
+  padding: 3px; border-radius: 100px;
+  border: 1px solid var(--stroke); background: rgba(255,255,255,0.05);
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em;
+}
+.nav-lang a, .nav-lang span {
+  padding: 4px 9px; border-radius: 100px; line-height: 1;
+  text-decoration: none; color: var(--muted); transition: color 0.2s, background 0.2s;
+}
+.nav-lang a:hover { color: var(--platinum-light); }
+.nav-lang .lang-on { color: var(--on-gold); background: var(--platinum-light); font-weight: 700; }
+
+/* MAIN */
+.wrapper {
+  flex: 1; display: flex; justify-content: center;
+  padding: 140px 24px 80px;
+  position: relative; z-index: 2;
+}
+.container { max-width: 640px; width: 100%; }
+
+.eyebrow {
+  font-family: var(--font-mono); font-size: 11px;
+  letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 16px;
+  display: flex; align-items: center; gap: 10px;
+}
+.eyebrow::before { content: ''; width: 18px; height: 1px; background: var(--gold); display: inline-block; }
+h1 {
+  font-family: var(--font-anton); font-weight: 400; font-size: 52px;
+  line-height: 1.08; letter-spacing: 0.02em;
+  color: var(--pearl); text-transform: uppercase; margin-bottom: 18px;
+  filter: drop-shadow(0 6px 24px rgba(0,0,0,0.6));
+}
+h1 .title-over {
+  display: block;
+  font-family: var(--font-body); font-weight: 500;
+  font-size: clamp(13px, 1.5vw, 16px);
+  letter-spacing: 0.5em;
+  color: var(--graphite);
+  margin-bottom: 12px;
+  filter: none;
+}
+h1 .accent {
+  background: linear-gradient(115deg, #F7E9B8 0%, #E3C57A 20%, #96742E 42%, #F4E3AC 58%, #C9A75A 78%, #96742E 100%);
+  background-size: 230% 100%;
+  -webkit-background-clip: text; background-clip: text;
+  color: transparent; -webkit-text-fill-color: transparent;
+  animation: liquid 6s ease-in-out infinite;
+}
+.lead {
+  font-size: 17px; color: var(--muted); line-height: 1.65;
+  max-width: 480px; margin-bottom: 44px;
+}
+
+/* INFO CARDS */
+.info-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 32px; }
+.info-card {
+  background: var(--carbon); border: 1px solid var(--stroke);
+  border-radius: 16px; padding: 20px 16px; text-align: center;
+  transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  position: relative; overflow: hidden;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.04);
+}
+.info-card::before {
+  content: ''; position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+  width: 40px; height: 2px; background: linear-gradient(90deg, var(--gold-light), var(--gold-deep));
+  opacity: 0; transition: opacity 0.3s;
+}
+.info-card:hover { transform: translateY(-3px); border-color: rgba(227,197,122,0.5); box-shadow: 0 12px 28px rgba(0,0,0,0.4); }
+.info-card:hover::before { opacity: 1; }
+.info-card .icon {
+  width: 38px; height: 38px; border-radius: 10px;
+  background: rgba(201,167,90,0.12);
+  border: 1px solid rgba(227,197,122,0.35);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 12px; color: #E3C57A;
+}
+.info-card .icon svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.info-card .label {
+  font-family: var(--font-mono); font-size: 9px;
+  color: var(--muted); text-transform: uppercase;
+  letter-spacing: 0.12em; margin-bottom: 4px;
+}
+.info-card .value { font-size: 13px; color: var(--ink); font-weight: 600; }
+
+/* FORM CARD */
+.card {
+  background: linear-gradient(170deg, var(--carbon-high), var(--carbon)); border: 1px solid var(--stroke);
+  border-radius: 24px; padding: 36px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3), 0 16px 40px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.05);
+  margin-bottom: 20px;
+}
+
+.form-group { margin-bottom: 22px; }
+.form-group label {
+  display: block;
+  font-family: var(--font-mono); font-size: 10px;
+  font-weight: 600; color: var(--gold);
+  letter-spacing: 0.14em; text-transform: uppercase;
+  margin-bottom: 9px;
+}
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  background: rgba(255,255,255,0.04);
+  border: 1.5px solid var(--stroke);
+  border-radius: 12px;
+  padding: 14px 16px;
+  color: var(--ink);
+  font-size: 14px;
+  font-family: var(--font-body);
+  outline: none;
+  transition: all 0.2s;
+}
+.form-group input::placeholder,
+.form-group textarea::placeholder { color: rgba(242,243,247,0.3); }
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: var(--gold);
+  background: rgba(255,255,255,0.06);
+  box-shadow: 0 0 0 4px rgba(201,167,90,0.12);
+}
+.form-group select {
+  appearance: none; cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23C9CEDA' d='M6 8L0 0h12z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  padding-right: 40px;
+}
+.form-group select option { background: var(--carbon-high); color: var(--ink); }
+.form-group textarea { resize: vertical; min-height: 130px; line-height: 1.55; }
+/* Aide de l'objet « Sono in un video », visible seulement quand il est choisi */
+.form-hint { margin-top: 10px; font-size: 13px; color: var(--muted); line-height: 1.6; }
+.form-hint[hidden] { display: none; }
+.form-hint p + p { margin-top: 6px; }
+
+.row { display: flex; gap: 14px; }
+.row .form-group { flex: 1; }
+
+.btn-submit {
+  width: 100%;
+  background: linear-gradient(180deg, #F8E9B6 0%, #DDBC6E 30%, #B58A3C 70%, #8E6825 100%);
+  color: var(--on-gold);
+  border: none;
+  border-radius: 14px;
+  padding: 16px;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  letter-spacing: 0.02em;
+  font-family: var(--font-body);
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.2s, box-shadow 0.2s;
+  margin-top: 6px; position: relative; overflow: hidden;
+  box-shadow: 0 12px 34px rgba(201,167,90,0.35), inset 0 2px 0 rgba(255,255,255,0.85), inset 0 -3px 6px rgba(90,60,10,0.5);
+}
+.btn-submit::before {
+  content: ''; position: absolute; top: 0; left: -70%; width: 36%; height: 100%;
+  background: linear-gradient(115deg, transparent, rgba(255,255,255,0.7), transparent);
+  transform: skewX(-22deg); animation: sweep 4s ease-in-out infinite;
+}
+.btn-submit span { position: relative; z-index: 2; }
+.btn-submit:hover { transform: translateY(-2px); filter: brightness(1.05); }
+.btn-submit:active { transform: translateY(0); }
+
+.success-card {
+  display: none;
+  background: linear-gradient(170deg, var(--carbon-high), var(--carbon));
+  border: 1px solid rgba(227,197,122,0.45);
+  border-radius: 24px;
+  padding: 44px 32px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3), 0 16px 40px rgba(201,167,90,0.1), inset 0 1px 0 rgba(255,255,255,0.05);
+}
+.success-icon {
+  width: 72px; height: 72px; border-radius: 50%;
+  background: linear-gradient(160deg, #F6E5AE, #C9A75A 55%, #8E6825);
+  color: var(--on-gold); font-size: 32px; font-weight: 700;
+  margin: 0 auto 22px; display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 16px 40px rgba(201,167,90,0.35), inset 0 1px 0 rgba(255,255,255,0.7);
+}
+.success-title { font-family: var(--font-anton); font-weight: 400; font-size: 26px; letter-spacing: 0.03em; color: var(--ink); margin-bottom: 10px; text-transform: uppercase; }
+.success-text { font-size: 14px; color: var(--muted); line-height: 1.65; max-width: 360px; margin: 0 auto; }
+
+/* FOOTER */
+.footer-note {
+  margin-top: 32px;
+  font-family: var(--font-mono); font-size: 11px;
+  color: var(--muted); text-align: center; line-height: 2;
+  letter-spacing: 0.04em;
+  border-top: 1px solid var(--stroke-soft); padding-top: 24px;
+}
+.footer-note a { color: var(--muted); text-decoration: none; transition: color 0.2s; }
+.footer-note a:hover { color: var(--platinum-light); }
+
+/* MAIN FOOTER */
+footer {
+  background: #08080A; color: rgba(255,255,255,0.55);
+  padding: 40px 24px 26px; display: flex; flex-direction: column;
+  align-items: center; gap: 22px;
+  position: relative; z-index: 2;
+  border-top: 1px solid rgba(201,167,90,0.22);
+}
+.footer-copy {
+  font-family: var(--font-mono); font-size: 11px; color: rgba(255,255,255,0.35); letter-spacing: 0.06em;
+  text-align: center;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  width: 100%; max-width: 720px;
+}
+.footer-links { display: flex; gap: 28px; flex-wrap: wrap; justify-content: center; }
+.footer-links a { font-size: 13px; color: rgba(255,255,255,0.65); text-decoration: none; transition: color 0.2s; }
+.footer-links a:hover { color: var(--platinum-light); }
+.footer-socials { display: flex; gap: 12px; align-items: center; justify-content: center; }
+.footer-socials a {
+  width: 34px; height: 34px;
+  display: inline-flex; align-items: center; justify-content: center;
+  color: rgba(255,255,255,0.55);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 50%;
+  transition: color 0.2s, border-color 0.2s, background 0.2s;
+}
+.footer-socials a:hover {
+  color: var(--platinum-light);
+  border-color: rgba(180,138,74,0.4);
+  background: rgba(180,138,74,0.06);
+}
+.footer-socials svg { width: 15px; height: 15px; }
+
+@media (max-width: 720px) {
+  nav { padding: 14px 20px; }
+  .wrapper { padding: 110px 16px 60px; }
+  h1 { font-size: 40px; }
+  h1 .title-over { letter-spacing: 0.32em; margin-bottom: 10px; }
+  .lead { font-size: 15px; }
+  .info-cards { grid-template-columns: 1fr; }
+  .card { padding: 28px 22px; }
+  .row { flex-direction: column; gap: 0; }
+  footer { padding: 32px 20px 22px; gap: 18px; }
+  .footer-links { gap: 14px 24px; }
+  body::before { opacity: 0.12; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn-submit::before { animation: none; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="https://linceya.com" class="nav-logo">
+    <img src="https://linceya.com/logo.png?v=2" alt="Linceya">
+  </a>
+  <div class="nav-right">
+    <div class="nav-lang" role="group" aria-label="Scegli la lingua">
+      <a href="/contact.html" hreflang="fr">FR</a>
+      <a href="/en/contact.html" hreflang="en">EN</a>
+      <a href="/es/contact.html" hreflang="es">ES</a>
+      <span class="lang-on" aria-current="true">IT</span>
+    </div>
+    <a href="/it/index.html" class="nav-back">← Home</a>
+  </div>
+</nav>
+
+<div class="wrapper">
+  <div class="container">
+    <div class="eyebrow">Assistenza e contatti</div>
+    <h1><span class="title-over">PARLIAMO DI</span><span class="accent">PADEL</span></h1>
+    <p class="lead">Una domanda, un bug, un suggerimento? Il team risponde entro 48 ore lavorative.</p>
+
+    <div class="info-cards">
+      <div class="info-card">
+        <div class="icon">
+          <svg viewBox="0 0 24 24"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
+        <div class="label">Tempo di risposta</div>
+        <div class="value">48 ore lavorative</div>
+      </div>
+      <div class="info-card">
+        <div class="icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></svg>
+        </div>
+        <div class="label">Assistenza</div>
+        <div class="value">7 giorni su 7</div>
+      </div>
+      <div class="info-card">
+        <div class="icon">
+          <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <div class="label">Eliminazione</div>
+        <div class="value">7 giorni</div>
+      </div>
+    </div>
+
+    <div class="card" id="formCard">
+      <form id="contactForm">
+        <div class="row">
+          <div class="form-group">
+            <label>Nome *</label>
+            <input type="text" id="firstname" name="firstname" placeholder="Marco" required>
+          </div>
+          <div class="form-group">
+            <label>Cognome *</label>
+            <input type="text" id="lastname" name="lastname" placeholder="Rossi" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email *</label>
+          <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+        </div>
+        <div class="form-group">
+          <label>Oggetto *</label>
+          <select id="subject" name="subject" required>
+            <option value="" disabled selected>Scegli un oggetto…</option>
+            <option value="Bug / Problema tecnico">Bug / Problema tecnico</option>
+            <option value="Domanda sull'analisi IA">Domanda sull'analisi IA</option>
+            <option value="Abbonamento">Abbonamento</option>
+            <option value="Eliminazione dell'account">Eliminazione dell'account</option>
+            <option value="Suggerimento di miglioramento">Suggerimento di miglioramento</option>
+            <option value="Partnership / Circolo">Partnership / Circolo</option>
+            <option value="Sono in un video (opposizione)">Sono in un video (opposizione)</option>
+            <option value="Altro">Altro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Messaggio *</label>
+          <textarea id="message" name="message" placeholder="Descrivi la tua richiesta nel dettaglio…" required></textarea>
+          <div class="form-hint" id="aideVideo" hidden>
+            <p>Data e ora della partita, circolo, città e campo, e cosa indossavi (colori). Dicci se hai un account Linceya e se scrivi per tuo figlio o tua figlia.</p>
+            <p>Niente foto, per favore: non ci servono per trovare il video.</p>
+          </div>
+        </div>
+        <!-- Honeypot anti-bot — caché aux humains, rempli par les bots -->
+        <input type="text" name="website" id="website" tabindex="-1" autocomplete="off" style="position:absolute; left:-9999px; opacity:0; pointer-events:none;">
+        <div id="formError" style="display:none; padding:12px 16px; margin-bottom:16px; background:rgba(224,58,90,0.1); color:#FF9DB0; border:1px solid rgba(224,58,90,0.35); border-radius:8px; font-size:14px;"></div>
+        <button type="submit" class="btn-submit" id="submitBtn"><span>Invia il messaggio →</span></button>
+      </form>
+    </div>
+
+    <div class="success-card" id="successCard">
+      <div class="success-icon">✓</div>
+      <div class="success-title">Messaggio inviato</div>
+      <div class="success-text">Grazie per il tuo messaggio. Ti risponderemo entro 48 ore lavorative.</div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <div class="footer-socials">
+    <a href="https://www.instagram.com/linceya.app/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+    </a>
+    <a href="https://www.tiktok.com/@linceya.app" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5.8 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.84-.1z"/></svg>
+    </a>
+    <a href="https://x.com/linceyapp" target="_blank" rel="noopener noreferrer" aria-label="X">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+    </a>
+    <a href="https://www.snapchat.com/add/Linceyapp" target="_blank" rel="noopener noreferrer" aria-label="Snapchat">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.166 2.001c1.466.024 4.298.404 5.667 3.515.464 1.054.348 2.85.255 4.292l-.004.066c-.014.219-.027.43-.036.625.007.005.026.013.063.016.198-.012.418-.075.65-.181.073-.038.247-.117.448-.117.119 0 .238.026.347.075.323.119.523.354.527.622.005.357-.302.667-.913.92-.06.025-.137.05-.219.078-.291.094-.731.236-.85.515-.061.144-.039.328.066.55l.006.013c.044.103.991 2.292 3.193 2.654.099.016.171.103.165.203a.55.55 0 0 1-.044.179c-.139.323-.7.518-1.713.595-.046.005-.064.054-.105.21-.018.062-.038.131-.062.205l-.014.046c-.046.156-.099.317-.245.317-.013 0-.027 0-.041-.003a.745.745 0 0 1-.17-.038 4.05 4.05 0 0 0-1.121-.155 4.94 4.94 0 0 0-.792.064c-.502.087-.939.388-1.442.737-.731.508-1.561 1.082-2.853 1.082-.058 0-.115-.003-.171-.005a3.27 3.27 0 0 1-.143.005c-1.293 0-2.122-.574-2.853-1.082-.502-.349-.939-.65-1.441-.737a4.91 4.91 0 0 0-.792-.064c-.566 0-.992.131-1.121.155a.95.95 0 0 1-.17.038c-.158 0-.205-.144-.245-.317l-.013-.046a3.4 3.4 0 0 1-.063-.205c-.041-.156-.06-.205-.105-.21-1.012-.077-1.574-.272-1.713-.595a.55.55 0 0 1-.044-.179c-.005-.099.066-.187.165-.203 2.202-.362 3.149-2.551 3.193-2.654l.006-.013c.105-.219.127-.405.066-.55-.119-.279-.559-.421-.85-.515a3.5 3.5 0 0 1-.219-.078c-.612-.255-.918-.563-.913-.92.005-.268.205-.503.527-.622a1.07 1.07 0 0 1 .347-.075c.201 0 .375.079.448.117.232.106.452.169.65.181.04-.003.057-.011.063-.016a17.24 17.24 0 0 0-.036-.625l-.004-.066c-.094-1.443-.21-3.236.255-4.292 1.369-3.111 4.201-3.491 5.667-3.515h.061Z"/></svg>
+    </a>
+  </div>
+  <div class="footer-links">
+    <a href="/it/privacy-policy.html">Informativa sulla privacy</a>
+    <a href="/it/pricing.html">Prezzi</a>
+    <a href="/it/index.html">Home</a>
+    <a href="/it/terms-of-sale.html">Condizioni di vendita</a>
+    <a href="/it/legal-notice.html">Note legali</a>
+    <a href="/it/cancel-subscription.html">Disdici il tuo contratto</a>
+    <a href="/it/withdraw.html">Recedere dal contratto qui</a>
+    <a href="#" data-cookies-settings>Cookie</a>
+  </div>
+  <div class="footer-lang" style="display:flex;gap:18px;justify-content:center;align-items:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-top:8px;"><a href="/contact.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">FR</a> <a href="/en/contact.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">EN</a> <a href="/es/contact.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">ES</a> <span style="color:var(--platinum-light);">IT</span></div>
+  <div class="footer-copy">© 2026 LINCEYA — TUTTI I DIRITTI RISERVATI</div>
+</footer>
+
+<script>
+// Endpoint Cloudflare Worker qui envoie via Resend.
+// Configuré sur la route linceya.com/api/contact (Proxied + Worker linceya-contact-form).
+var CONTACT_ENDPOINT = '/api/contact';
+
+// Objet « Sono in un video » : présélectionné par le lien de l'informativa
+// sulla privacy (?oggetto=video ; aussi ?sujet= et ?subject=, après une
+// redirection de langue), avec l'aide pour le message quand il est choisi.
+(function() {
+  var SUJET_VIDEO = 'Sono in un video (opposizione)';
+  var select = document.getElementById('subject');
+  var message = document.getElementById('message');
+  var aide = document.getElementById('aideVideo');
+  function majAide() {
+    var video = select.value === SUJET_VIDEO;
+    aide.hidden = !video;
+    if (video) message.setAttribute('aria-describedby', 'aideVideo');
+    else message.removeAttribute('aria-describedby');
+  }
+  select.addEventListener('change', majAide);
+  try {
+    var params = new URLSearchParams(location.search);
+    var sujet = params.get('oggetto') || params.get('sujet') || params.get('subject');
+    if (sujet === 'video') select.value = SUJET_VIDEO;
+  } catch (e) {}
+  majAide();
+})();
+
+document.getElementById('contactForm').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  var btn = document.getElementById('submitBtn');
+  var errBox = document.getElementById('formError');
+  errBox.style.display = 'none';
+
+  var data = {
+    firstname: document.getElementById('firstname').value.trim(),
+    lastname: document.getElementById('lastname').value.trim(),
+    email: document.getElementById('email').value.trim(),
+    subject: document.getElementById('subject').value,
+    message: document.getElementById('message').value.trim(),
+    website: document.getElementById('website').value, // honeypot
+  };
+
+  // État loading
+  var originalLabel = btn.innerHTML;
+  btn.disabled = true;
+  btn.innerHTML = '<span>Invio in corso…</span>';
+
+  try {
+    var res = await fetch(CONTACT_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data),
+    });
+    var json = await res.json().catch(function() { return {}; });
+
+    if (!res.ok) {
+      throw new Error(json.error || 'Errore di invio (HTTP ' + res.status + ')');
+    }
+
+    document.getElementById('formCard').style.display = 'none';
+    document.getElementById('successCard').style.display = 'block';
+  } catch (err) {
+    var texteErreur = err.message || 'Errore di invio, riprova.';
+    if (!/[.!?…]$/.test(texteErreur)) texteErreur += '.';
+    errBox.textContent = texteErreur + ' Puoi anche scriverci a contact@linceya.com.';
+    errBox.style.display = 'block';
+    btn.disabled = false;
+    btn.innerHTML = originalLabel;
+  }
+});
+</script>
+<script src="/cookies.js" defer></script>
+<script src="/analytics.js" defer></script>
+</body>
+</html>
