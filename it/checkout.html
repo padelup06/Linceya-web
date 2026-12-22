@@ -541,7 +541,7 @@ footer {
         <p class="recap-retractation">Potrai recedere dal contratto entro 14 giorni: <a href="https://linceya.com/it/withdraw.html" target="_blank" rel="noopener noreferrer">Recedere dal contratto qui</a>.</p>
         <p class="recap-avant" id="recap-avant-commande"></p>
         <button class="buy-btn" id="commande-btn" type="button" aria-disabled="true" aria-describedby="recap-avant-commande" onclick="commander()"><span>Ordine con obbligo di pagare</span></button>
-        <p class="recap-sous-bouton">Passerai poi alla pagina sicura di Stripe, che si occupa solo del pagamento (con il mese gratuito, registra solo la tua carta). Questo riepilogo è valido 20 minuti.</p>
+        <p class="recap-sous-bouton">Passerai poi alla pagina sicura di Stripe, che si occupa solo del pagamento (con il mese gratuito, registra solo la tua carta). Questo riepilogo è valido per 20 minuti.</p>
         <button class="lien-modifier" id="modifier-btn" type="button" onclick="modifierCommande()">Modifica il tuo ordine</button>
        </section>
        <div class="sr-only" id="etat-commande" role="status" aria-live="polite"></div>
@@ -687,8 +687,8 @@ function renderPackages() {
       <div class="pkg-label">Mensile</div>
       <div class="pkg-name">Linceya Elite</div>
       <div class="pkg-price">${montant(MONTANT_MENSUEL)}<span class="period">al mese</span></div>
-      <div class="pkg-essai">1 mese gratis, poi ${montant(MONTANT_MENSUEL)} al mese</div>
-      <div class="pkg-note">${montant(0)} oggi. Primo pagamento di ${montant(MONTANT_MENSUEL)} alla fine del mese gratuito, salvo disdetta prima. Poi senza vincoli.</div>
+      <div class="pkg-essai">1 mese gratuito, poi ${montant(MONTANT_MENSUEL)} al mese</div>
+      <div class="pkg-note">${montant(0)} oggi. Primo pagamento di ${montant(MONTANT_MENSUEL)} alla fine del mese gratuito, salvo disdetta prima di tale data. Poi senza vincoli.</div>
       <div class="pkg-save">2 analisi video durante il mese gratuito, poi 4 al mese</div>
     </div>
   ` : `
@@ -705,8 +705,8 @@ function renderPackages() {
       <div class="pkg-label">Annuale</div>
       <div class="pkg-name">Linceya Elite</div>
       <div class="pkg-price">${montant(MONTANT_ANNUEL)}<span class="period">all'anno</span></div>
-      <div class="pkg-essai">1 mese gratis, poi ${montant(MONTANT_ANNUEL)} all'anno</div>
-      <div class="pkg-note">${montant(0)} oggi. Primo pagamento di ${montant(MONTANT_ANNUEL)} alla fine del mese gratuito, per 12 mesi, salvo disdetta prima. Pari a ${montant(Math.floor(MONTANT_ANNUEL / 12 * 100) / 100)} al mese. Vincolo di 12 mesi da questo pagamento; puoi interrompere il rinnovo in qualsiasi momento.</div>
+      <div class="pkg-essai">1 mese gratuito, poi ${montant(MONTANT_ANNUEL)} all'anno</div>
+      <div class="pkg-note">${montant(0)} oggi. Primo pagamento di ${montant(MONTANT_ANNUEL)} alla fine del mese gratuito, per 12 mesi, salvo disdetta prima di tale data. Pari a ${montant(Math.floor(MONTANT_ANNUEL / 12 * 100) / 100)} al mese. Vincolo di 12 mesi da questo pagamento; puoi interrompere il rinnovo in qualsiasi momento.</div>
       <div class="pkg-save">−${economieAnnuel()}% · 2 analisi video durante il mese gratuito, poi 4 al mese</div>
     </div>
   ` : `
@@ -814,11 +814,11 @@ const TEXTE_VERIFIER = 'Verifica il tuo ordine →';
 const TEXTE_PREPARATION = 'Preparazione del riepilogo…';
 const TEXTE_COMMANDER = 'Ordine con obbligo di pagare';
 const TEXTE_REDIRECTION = 'Reindirizzamento al pagamento…';
-const TEXTE_CGV_REQUISES = 'Per ordinare, spunta la casella che accetta le condizioni generali di vendita.';
+const TEXTE_CGV_REQUISES = 'Per ordinare, spunta la casella di accettazione delle condizioni generali di vendita.';
 // Lot IT4 (décision Q7 de Max) : la seconde case, celle de l'art. 1341 du codice civile ; le
 // serveur l'exige d'une commande en italien (`approbation_specifique` doit valoir exactement true,
 // sinon 400 `approbation_requise`, même texte).
-const TEXTE_APPROBATION_REQUISE = 'Per ordinare, spunta anche la casella che approva specificamente il passaggio automatico al pagamento e il rinnovo automatico.';
+const TEXTE_APPROBATION_REQUISE = 'Per ordinare, spunta anche la casella di approvazione specifica del passaggio automatico al pagamento e del rinnovo automatico.';
 // Les libellés des lignes du serveur (textes.ts, LIBELLES.it), au mot près.
 const LIBELLE_ADRESSE = 'Indirizzo email';
 const LIBELLE_ACCES = 'Accesso immediato';
@@ -826,7 +826,7 @@ const TEXTE_ACCES_DEMANDE = 'Richiesto, con la casella spuntata al passaggio pre
 // Refus du jeton à la commande : un nouveau récapitulatif, montré avant tout nouveau clic.
 const REFUS_A_RENOUVELER = ['recapitulatif_expire', 'recapitulatif_change', 'recapitulatif_utilise', 'recapitulatif_invalide'];
 // Revue du 19/11 : la case cochée n'était pas la variante du mois gratuit que le serveur accorde.
-const TEXTE_CASE_ESSAI_A_COCHER = "Il mese gratuito si applica al tuo ordine: leggi la casella di richiesta di accesso immediato, che è cambiata, poi spuntala di nuovo.";
+const TEXTE_CASE_ESSAI_A_COCHER = "Il mese gratuito si applica al tuo ordine: rileggi il testo della casella di richiesta di accesso immediato, che è cambiato, poi spuntala di nuovo.";
 // Revue du 19/11 : panne à la commande (le jeton a peut-être servi) : un nouveau récapitulatif.
 const TEXTE_ERREUR_RECAP = "Si è verificato un errore. Ecco un nuovo riepilogo: verificalo, poi ordina di nuovo.";
 
@@ -1406,7 +1406,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (new URLSearchParams(window.location.search).get('essai') === '1') {
       const subEl = document.getElementById('success-sub');
       if (subEl) subEl.innerHTML = '<strong>Il tuo mese gratuito è iniziato.</strong> '
-        + "La sua data di fine è nell'email di conferma: il tuo primo pagamento avverrà quel giorno, salvo disdetta prima. "
+        + "La sua data di fine è nell'email di conferma: il tuo primo pagamento avverrà quel giorno, salvo disdetta prima di tale data. "
         + (connuRetour
           ? "Accedi semplicemente all'app con questo indirizzo: non devi fare altro."
           : "Se hai già un account Linceya con questo indirizzo, accedi semplicemente all'app: non devi fare altro. Altrimenti, riceverai un codice di attivazione di 6 cifre: scarica l'app, tocca «I have an activation code» nella schermata di accesso (per ora l'app è in inglese) e inseriscilo.");
