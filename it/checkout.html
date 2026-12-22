@@ -820,7 +820,7 @@ const TEXTE_CGV_REQUISES = 'Per ordinare, spunta la casella che accetta le condi
 // sinon 400 `approbation_requise`, même texte).
 const TEXTE_APPROBATION_REQUISE = 'Per ordinare, spunta anche la casella che approva specificamente il passaggio automatico al pagamento e il rinnovo automatico.';
 // Les libellés des lignes du serveur (textes.ts, LIBELLES.it), au mot près.
-const LIBELLE_ADRESSE = 'Indirizzo e-mail';
+const LIBELLE_ADRESSE = 'Indirizzo email';
 const LIBELLE_ACCES = 'Accesso immediato';
 const TEXTE_ACCES_DEMANDE = 'Richiesto, con la casella spuntata al passaggio precedente:';
 // Refus du jeton à la commande : un nouveau récapitulatif, montré avant tout nouveau clic.
@@ -1142,7 +1142,7 @@ async function commander() {
     window.location.href = data.url;
     return;
   }
-  // Si le backend a renvoyé un message (ex : « Questa e-mail ha già un abbonamento… »,
+  // Si le backend a renvoyé un message (ex : « Questa email ha già un abbonamento… »,
   // ou 409 `langue_indisponible`), on l'affiche tel quel. Sinon, le message générique.
   const message = data && typeof data.error === 'string' && data.error ? data.error : TEXTE_ERREUR;
   if (data && REFUS_A_RENOUVELER.indexOf(data.code) >= 0) {
