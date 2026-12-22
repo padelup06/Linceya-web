@@ -359,7 +359,7 @@ footer {
   <div class="container">
     <div class="eyebrow">Legal information</div>
     <h1>Privacy<br>Policy</h1>
-    <div class="date">Last updated: December 10, 2026</div>
+    <div class="date">Last updated: December 22, 2026</div>
 
     <div class="content">
       <p>Linceya ("we", "our") is committed to protecting your personal data. This policy explains what data we collect, how we use it and your rights.</p>
@@ -373,6 +373,7 @@ footer {
         <li><strong>Account:</strong> email address, username, profile picture</li>
         <li><strong>Sports profile:</strong> playing level, city/region, court position</li>
         <li><strong>Matches:</strong> scores, results, match history</li>
+        <li><strong>League chats:</strong> your messages, what you have read, your notification settings, the players you have blocked, the terms of use you have accepted and reports (see section 06)</li>
         <li><strong>Videos:</strong> match videos (image and sound) uploaded for AI analysis and the match replay (Elite analysis); if you agree, a copy of the in-play parts, without sound, to train our models</li>
         <li><strong>Your choice about training our models:</strong> your answer, its date, the language and version of the text you saw, where you answered (an app screen or a message), the date you closed the question without answering, and, if your account is deleted while your answer was still "Yes," the date it was deleted</li>
         <li><strong>AI analyses:</strong> scores, metrics, personalized coaching</li>
@@ -445,7 +446,19 @@ footer {
         <li class="encadre" id="in-a-video"><strong>Are you in a video and don't want it kept?</strong> These videos are sent to us, through the app, by a player in your match. You can object to them being kept, with or without a Linceya account, without giving a reason. A parent can make the request for their child. Use the <a href="/en/contact.html?subject=video">contact form</a> ("I'm in a video" subject) or write to <a href="mailto:contact@linceya.com">contact@linceya.com</a>. Give the date and time of the match, the club, city, and court, and what you were wearing. We'll look for the video. If we find it, we'll delete it within 30 days, along with everything taken from it (except for Anthropic's exception in point 4), and our models will be retrained without it within 12 months. If we can't find it, we'll tell you. Your objection applies to the video we find. If you often play with the same person, tell us, and we'll stop keeping any video sent from their account for 2 years. You can also ask us whether a video you appear in is kept, ask for it to be deleted, and file a complaint with the CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>) or the data protection authority in your country. For this search, we don't create any face files and don't use facial recognition.</li>
       </ol>
 
-      <h2 data-num="06">Legal basis for processing</h2>
+      <h2 data-num="06" id="chats">League chats</h2>
+      <p>In the app, each league has its own chat, for its members only. Its rules are in our <a href="/en/terms-of-use.html">terms of use</a>.</p>
+      <ul>
+        <li><strong>What is kept:</strong> the text of your messages, their author and their time; how far you have read in each chat; whether you have muted its notifications, and your phone's time zone, so that notifications don't ring at night; the players you have blocked; the version of the terms of use you accepted, with its date and language; reports (the reason, any detail added, a copy of the reported message or username and of the messages before it) and the team's decisions (removal, hiding, suspension).</li>
+        <li><strong>Why:</strong> to run the chat (performance of the service); to moderate it, with reports, their copies and suspensions (our legitimate interest in the safety of the service, and our obligations under the EU Digital Services Act).</li>
+        <li><strong>Who sees it:</strong> the members of the league, each for the messages written since they joined; the Linceya team, for a reported message, on a legal request or for an investigation into abuse. Your blocks and reports are not shown to the players concerned.</li>
+        <li><strong>How long:</strong> a message is erased 12 months after it was sent, or sooner if it is deleted (by its author, by the organizer or by the team), with your account or with its league. A report, with its copy, is kept for 12 months, even if the message, the league or the account is deleted in the meantime (proof of moderation); if you delete your account, the reports you made remain, without your identity. Everything else (reading, notifications, blocks, accepted terms) is deleted with your account. Our database backups keep a copy for a few more days.</li>
+        <li><strong>Where:</strong> at Supabase, on servers in Switzerland (see section 04). The text of a notification (the league's name, the author's username and the beginning of the message) goes through Firebase Cloud Messaging (Google) and, on iPhone, through Apple's notification service. Moderation notices are also sent by email, through Resend, without the text of the message.</li>
+        <li><strong>Encryption:</strong> messages are encrypted in transit, like all your data (see section 10), but not end-to-end.</li>
+        <li><strong>If the organizer deletes their account:</strong> their league is deleted, with its whole chat, other members' messages included. Deleting the league does the same.</li>
+      </ul>
+
+      <h2 data-num="07">Legal basis for processing</h2>
       <p>In accordance with GDPR (Article 6), we process your data on the following bases:</p>
       <ul>
         <li><strong>Performance of contract</strong> — to provide the Linceya service (AI analysis, ELO, ranking, subscription management)</li>
@@ -454,8 +467,8 @@ footer {
         <li><strong>Legal obligation</strong> — to keep billing data, and proof of your choice about training our models (GDPR, Article 7)</li>
       </ul>
 
-      <h2 data-num="07">Data retention</h2>
-      <p>Your data is retained as long as your account is active. If your account is deleted, all your personal data is removed within 8 days, with four exceptions: the data of a subscription bought on linceya.com (contract, withdrawal and cancellation requests, copies of the emails about them), kept for our legal obligations and as proof of the contract (see below); videos kept to train our models, and everything taken from them, deleted within 30 days (except for Anthropic's exception, see below); the history of your choices about this use (answer, date, language, text version, where you answered, the date you closed the question without answering, and, if your account is deleted while your answer was still "Yes," the date it was deleted), kept for 5 years after your last choice as proof of your consent, with your account's technical ID but without your name or email address; and the messages you sent us by email or through the website's forms, kept for 12 months after our last reply or, if we don't reply, after we receive them, except requests and emails about a subscription bought on linceya.com, kept for 5 years (see below). As long as your account exists and your answer is "Yes," this history is never deleted. If your account is deleted, this history is kept for 5 years after the deletion if your answer was still "Yes," and removed if you never answered "Yes."</p>
+      <h2 data-num="08">Data retention</h2>
+      <p>Your data is retained as long as your account is active. If your account is deleted, all your personal data is removed within 8 days, with five exceptions: the data of a subscription bought on linceya.com (contract, withdrawal and cancellation requests, copies of the emails about them), kept for our legal obligations and as proof of the contract (see below); videos kept to train our models, and everything taken from them, deleted within 30 days (except for Anthropic's exception, see below); the history of your choices about this use (answer, date, language, text version, where you answered, the date you closed the question without answering, and, if your account is deleted while your answer was still "Yes," the date it was deleted), kept for 5 years after your last choice as proof of your consent, with your account's technical ID but without your name or email address; reports of your messages or your username in league chats, with their copy, kept for 12 months after the report (see section 06); and the messages you sent us by email or through the website's forms, kept for 12 months after our last reply or, if we don't reply, after we receive them, except requests and emails about a subscription bought on linceya.com, kept for 5 years (see below). As long as your account exists and your answer is "Yes," this history is never deleted. If your account is deleted, this history is kept for 5 years after the deletion if your answer was still "Yes," and removed if you never answered "Yes."</p>
       <p>If you subscribed on linceya.com without a Linceya account, the activation code you received by email is also part of the subscription data kept after your account is deleted, with your email address: it is deleted 3 years after it was used, or 3 years after its expiration date if it was never used; a code that was never used may be deleted earlier (see below).</p>
       <p>Messages sent to <a href="mailto:contact@linceya.com">contact@linceya.com</a> or through the website's forms are kept for 12 months after our last reply or, if we don't reply, after we receive them, then deleted, whether or not you have an account. Exception: requests and emails about a subscription bought on linceya.com (withdrawal, cancellation, and the copies of the emails about them) are kept for 5 years, see below.</p>
       <p><strong>Subscription bought on linceya.com.</strong> This data is kept for our legal obligations and as proof of the contract, whether or not your account is deleted:</p>
@@ -472,7 +485,7 @@ footer {
       <p><strong>Copies kept to train our models.</strong> A copy is kept only if you agreed to help train our models: 6 months after the match if it doesn't go into any dataset, and no more than 2 years otherwise (see <a href="#models">"Improving our models"</a>). Images and data sent to Claude, Anthropic's AI, for analysis are deleted by Anthropic no later than 30 days after they're sent. Exception: anything we sent that its automated safety filters flag may be kept for up to 2 years, along with Claude's answer, and the result of that check for up to 7 years, to enforce its usage policy.</p>
       <p><strong>Video analyses started.</strong> To count the video analyses of your Elite subscription, we keep a list of the analyses you start: for each one, your account, the match and the time it was started. An analysis stays on this list even if the match is deleted later, unless it was canceled, or its match deleted, before its processing began: it is then removed from the list right away. Reserving a machine for this analysis is part of its processing. Each analysis is deleted from this list 13 months after it was started, or sooner if your account is deleted.</p>
 
-      <h2 data-num="08">Your rights</h2>
+      <h2 data-num="09">Your rights</h2>
       <ul>
         <li>Access your data</li>
         <li>Correct your data</li>
@@ -513,14 +526,14 @@ footer {
         </div>
       </div>
 
-      <h2 data-num="09">Security</h2>
+      <h2 data-num="10">Security</h2>
       <p>All data is encrypted in transit (HTTPS). We use Supabase with Row Level Security (RLS) policies to protect your data.</p>
 
-      <h2 data-num="10">Children</h2>
+      <h2 data-num="11">Children</h2>
       <p>Linceya is not intended for children under 13. We do not knowingly collect data on minors under 13.</p>
-      <p>You must be 16 or older to help train our models. For a match with a player under 16, tap "Not this video" on the upload screen: that video is never kept. You can also answer "No" in Profile &gt; Help Linceya get better before uploading the video: a video uploaded while your answer is "No" is never kept, even if you say "Yes" again later, and your videos already kept are deleted. If your app doesn't have this link: write to us (section 08), and we'll delete the video. If we notice, when watching a video, that a player is clearly under 16, or that the person who uploaded it doesn't play, we delete it.</p>
+      <p>You must be 16 or older to help train our models. For a match with a player under 16, tap "Not this video" on the upload screen: that video is never kept. You can also answer "No" in Profile &gt; Help Linceya get better before uploading the video: a video uploaded while your answer is "No" is never kept, even if you say "Yes" again later, and your videos already kept are deleted. If your app doesn't have this link: write to us (section 09), and we'll delete the video. If we notice, when watching a video, that a player is clearly under 16, or that the person who uploaded it doesn't play, we delete it.</p>
 
-      <h2 data-num="11">Contact</h2>
+      <h2 data-num="12">Contact</h2>
       <p>For any question about this policy, use the contact form above or visit <a href="/en/delete-account.html">our account deletion page</a>.</p>
     </div>
 

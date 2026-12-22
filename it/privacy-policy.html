@@ -359,7 +359,7 @@ footer {
   <div class="container">
     <div class="eyebrow">Informazioni legali</div>
     <h1>Informativa<br>sulla privacy</h1>
-    <div class="date">Ultimo aggiornamento: 10 dicembre 2026</div>
+    <div class="date">Ultimo aggiornamento: 22 dicembre 2026</div>
 
     <div class="content">
       <p>Linceya («noi», «nostro») si impegna a proteggere i tuoi dati personali. Questa informativa spiega quali dati raccogliamo, come li usiamo e quali sono i tuoi diritti.</p>
@@ -375,6 +375,7 @@ footer {
         <li><strong>Account:</strong> indirizzo email, nome utente, foto del profilo</li>
         <li><strong>Profilo sportivo:</strong> livello di gioco, città/regione, posizione in campo</li>
         <li><strong>Partite:</strong> punteggi, risultati, storico delle partite</li>
+        <li><strong>Chat delle leghe:</strong> i tuoi messaggi, cosa hai letto, le tue impostazioni delle notifiche, i giocatori che hai bloccato, le condizioni d'uso che hai accettato e le segnalazioni (vedi la sezione 06)</li>
         <li><strong>Video:</strong> video delle partite (immagini e audio) caricati per l'analisi IA e il replay della partita (analisi Elite); se lo accetti, una copia dei momenti di gioco, senza audio, per addestrare i nostri modelli</li>
         <li><strong>La tua scelta sull'addestramento dei nostri modelli:</strong> la tua risposta, la sua data, la lingua e la versione del testo che hai visto, dove hai risposto (schermata dell'app o messaggio), la data in cui hai chiuso la domanda senza rispondere e, se il tuo account viene eliminato quando la tua risposta era ancora «Sì», la data della sua eliminazione</li>
         <li><strong>Analisi IA:</strong> punteggi, metriche, coaching personalizzato</li>
@@ -447,7 +448,19 @@ footer {
         <li class="encadre" id="sei-in-un-video"><strong>Sei in un video e non vuoi che venga conservato?</strong> Questi video ci vengono inviati, dall'app, da un giocatore della tua partita. Puoi opporti alla loro conservazione, con o senza account Linceya, senza doverne spiegare il motivo. Un genitore può fare la richiesta per il proprio figlio o la propria figlia. Usa il <a href="/it/contact.html?oggetto=video">modulo di contatto</a> (oggetto «Sono in un video») o scrivi a <a href="mailto:contact@linceya.com">contact@linceya.com</a>. Indica la data e l'ora della partita, il circolo, la città e il campo, e cosa indossavi. Cerchiamo il video. Se lo troviamo, lo cancelliamo entro 30 giorni con tutto ciò che ne deriva (salvo l'eccezione di Anthropic del punto 4), e i nostri modelli vengono riaddestrati senza di esso entro 12 mesi. Se non lo troviamo, te lo diciamo. La tua opposizione vale per il video trovato. Se giochi spesso con la stessa persona, diccelo: per 2 anni non conserveremo più alcun video inviato dal suo account. Puoi anche chiederci se è conservato un video in cui compari, chiederne la cancellazione, e proporre reclamo alla CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>) o all'autorità di controllo del tuo paese (in Italia, il <a href="https://www.garanteprivacy.it" target="_blank" rel="noopener">Garante per la protezione dei dati personali</a>). Per questa ricerca non creiamo alcun archivio di volti e non usiamo alcun riconoscimento facciale.</li>
       </ol>
 
-      <h2 data-num="06">Base giuridica del trattamento</h2>
+      <h2 data-num="06" id="chat">Chat delle leghe</h2>
+      <p>Nell'app, ogni lega ha la sua chat, riservata ai suoi membri. Le sue regole sono nelle nostre <a href="/it/terms-of-use.html">condizioni d'uso</a>.</p>
+      <ul>
+        <li><strong>Cosa conserviamo:</strong> il testo dei tuoi messaggi, il loro autore e la loro ora; fin dove hai letto in ogni chat; se ne hai disattivato le notifiche, e il fuso orario del tuo telefono, perché le notifiche non suonino di notte; i giocatori che hai bloccato; la versione delle condizioni d'uso che hai accettato, con la data e la lingua; le segnalazioni (il motivo, il dettaglio aggiunto, una copia del messaggio o del nome utente segnalato e dei messaggi che lo precedono) e le decisioni del team (rimozione, oscuramento, sospensione).</li>
+        <li><strong>Perché:</strong> per far funzionare la chat (esecuzione del servizio); per moderarla, con le segnalazioni, le loro copie e le sospensioni (il nostro legittimo interesse alla sicurezza del servizio e i nostri obblighi ai sensi del regolamento europeo sui servizi digitali).</li>
+        <li><strong>Chi li vede:</strong> i membri della lega, ognuno per i messaggi scritti dal suo ingresso; il team di Linceya, per un messaggio segnalato, su richiesta prevista dalla legge o per un'indagine su un abuso. I tuoi blocchi e le tue segnalazioni non sono mostrati ai giocatori interessati.</li>
+        <li><strong>Per quanto tempo:</strong> un messaggio viene cancellato 12 mesi dopo l'invio, o prima se viene eliminato (dal suo autore, dall'organizzatore o dal team), con il tuo account o con la sua lega. Una segnalazione, con la sua copia, è conservata per 12 mesi, anche se nel frattempo il messaggio, la lega o l'account vengono eliminati (prova della moderazione); se elimini il tuo account, le segnalazioni che hai fatto restano, senza la tua identità. Il resto (lettura, notifiche, blocchi, condizioni accettate) viene eliminato con il tuo account. I backup del nostro database ne conservano una copia per qualche giorno in più.</li>
+        <li><strong>Dove:</strong> presso Supabase, su server in Svizzera (vedi la sezione 04). Il testo di una notifica (il nome della lega, il nome utente dell'autore e l'inizio del messaggio) passa da Firebase Cloud Messaging (Google) e, su iPhone, dal servizio di notifiche di Apple. Gli avvisi della moderazione sono inviati anche via email, tramite Resend, senza il testo del messaggio.</li>
+        <li><strong>Crittografia:</strong> i messaggi sono crittografati in transito, come tutti i tuoi dati (vedi la sezione 10), ma non end-to-end.</li>
+        <li><strong>Se l'organizzatore elimina il proprio account:</strong> la sua lega viene eliminata, con tutta la sua chat, compresi i messaggi degli altri membri. Eliminare la lega ha lo stesso effetto.</li>
+      </ul>
+
+      <h2 data-num="07">Base giuridica del trattamento</h2>
       <p>In conformità al GDPR (articolo 6), trattiamo i tuoi dati sulle seguenti basi giuridiche:</p>
       <ul>
         <li><strong>Esecuzione del contratto</strong>: per fornire il servizio Linceya (analisi IA, ELO, classifica, gestione dell'abbonamento)</li>
@@ -456,8 +469,8 @@ footer {
         <li><strong>Obbligo legale</strong>: per conservare i dati di fatturazione e la prova della tua scelta sull'addestramento dei nostri modelli (GDPR, articolo 7)</li>
       </ul>
 
-      <h2 data-num="07">Conservazione dei dati</h2>
-      <p>I tuoi dati sono conservati finché il tuo account è attivo. In caso di eliminazione dell'account, tutti i tuoi dati personali vengono eliminati entro 8 giorni, con quattro eccezioni: i dati di un abbonamento sottoscritto su linceya.com (contratto, richieste di recesso e di disdetta, copie delle email che li riguardano), conservati per adempiere ai nostri obblighi legali e come prova del contratto (vedi sotto); i video conservati per addestrare i nostri modelli, e ciò che ne deriva, cancellati entro 30 giorni (salvo l'eccezione di Anthropic, vedi sotto); lo storico delle tue scelte su questo utilizzo (risposta, data, lingua, versione del testo, dove hai risposto, data in cui hai chiuso la domanda senza rispondere e, se il tuo account viene eliminato quando la tua risposta era ancora «Sì», data della sua eliminazione), conservato per 5 anni dalla tua ultima scelta come prova del tuo consenso, con l'identificativo tecnico del tuo account ma senza il tuo nome né il tuo indirizzo email; e i messaggi che ci hai inviato via email o tramite i moduli del sito, conservati per 12 mesi dalla nostra ultima risposta o, se non rispondiamo, dalla loro ricezione, salvo le richieste e le email legate a un abbonamento sottoscritto su linceya.com, conservate per 5 anni (vedi sotto). Finché il tuo account esiste e la tua risposta è «Sì», questo storico non viene mai cancellato. Se il tuo account viene eliminato, questo storico è conservato per 5 anni dall'eliminazione se la tua risposta era ancora «Sì», e cancellato se non hai mai risposto «Sì».</p>
+      <h2 data-num="08">Conservazione dei dati</h2>
+      <p>I tuoi dati sono conservati finché il tuo account è attivo. In caso di eliminazione dell'account, tutti i tuoi dati personali vengono eliminati entro 8 giorni, con cinque eccezioni: i dati di un abbonamento sottoscritto su linceya.com (contratto, richieste di recesso e di disdetta, copie delle email che li riguardano), conservati per adempiere ai nostri obblighi legali e come prova del contratto (vedi sotto); i video conservati per addestrare i nostri modelli, e ciò che ne deriva, cancellati entro 30 giorni (salvo l'eccezione di Anthropic, vedi sotto); lo storico delle tue scelte su questo utilizzo (risposta, data, lingua, versione del testo, dove hai risposto, data in cui hai chiuso la domanda senza rispondere e, se il tuo account viene eliminato quando la tua risposta era ancora «Sì», data della sua eliminazione), conservato per 5 anni dalla tua ultima scelta come prova del tuo consenso, con l'identificativo tecnico del tuo account ma senza il tuo nome né il tuo indirizzo email; le segnalazioni dei tuoi messaggi o del tuo nome utente nelle chat delle leghe, con la loro copia, conservate per 12 mesi dalla segnalazione (vedi la sezione 06); e i messaggi che ci hai inviato via email o tramite i moduli del sito, conservati per 12 mesi dalla nostra ultima risposta o, se non rispondiamo, dalla loro ricezione, salvo le richieste e le email legate a un abbonamento sottoscritto su linceya.com, conservate per 5 anni (vedi sotto). Finché il tuo account esiste e la tua risposta è «Sì», questo storico non viene mai cancellato. Se il tuo account viene eliminato, questo storico è conservato per 5 anni dall'eliminazione se la tua risposta era ancora «Sì», e cancellato se non hai mai risposto «Sì».</p>
       <p>Se avevi sottoscritto l'abbonamento su linceya.com senza account Linceya, anche il codice di attivazione ricevuto via email fa parte dei dati dell'abbonamento conservati dopo l'eliminazione dell'account, con il tuo indirizzo email: viene cancellato 3 anni dopo il suo uso, o 3 anni dopo la sua data di scadenza se non è stato usato; un codice non usato può essere cancellato prima (vedi sotto).</p>
       <p>I messaggi inviati a <a href="mailto:contact@linceya.com">contact@linceya.com</a> o tramite i moduli del sito sono conservati per 12 mesi dalla nostra ultima risposta o, se non rispondiamo, dalla loro ricezione, poi cancellati, con o senza account. Eccezione: le richieste e le email legate a un abbonamento sottoscritto su linceya.com (recesso, disdetta e copie delle email che li riguardano) sono conservate per 5 anni, vedi sotto.</p>
       <p><strong>Abbonamento sottoscritto su linceya.com.</strong> Questi dati sono conservati per adempiere ai nostri obblighi legali e come prova del contratto, che il tuo account venga eliminato o no:</p>
@@ -474,7 +487,7 @@ footer {
       <p><strong>Copie conservate per addestrare i nostri modelli.</strong> Una copia viene conservata solo se hai accettato di aiutare ad addestrare i nostri modelli: 6 mesi dopo la partita se non entra in alcun dataset, al massimo 2 anni altrimenti (vedi <a href="#modelli">«Miglioramento dei nostri modelli»</a>). Le immagini e i dati inviati a Claude, l'IA di Anthropic, per analizzarle vengono cancellati da Anthropic al più tardi 30 giorni dopo l'invio. Eccezione: un invio segnalato dai suoi filtri di sicurezza automatici può essere conservato fino a 2 anni, insieme alla risposta di Claude, e l'esito di questo controllo fino a 7 anni, per far rispettare le sue regole di utilizzo.</p>
       <p><strong>Analisi video avviate.</strong> Per contare le analisi video del tuo abbonamento Elite, conserviamo l'elenco delle analisi che avvii: per ognuna, il tuo account, la partita e l'ora di avvio. Un'analisi resta in questo elenco anche se la partita viene eliminata in seguito, salvo che sia stata annullata, o che la sua partita sia stata eliminata, prima dell'inizio della sua elaborazione: in quel caso viene tolta subito. La prenotazione di una macchina per questa analisi fa parte della sua elaborazione. Ogni analisi viene cancellata da questo elenco 13 mesi dopo il suo avvio, o prima se il tuo account viene eliminato.</p>
 
-      <h2 data-num="08">I tuoi diritti</h2>
+      <h2 data-num="09">I tuoi diritti</h2>
       <ul>
         <li>Accedere ai tuoi dati</li>
         <li>Correggere i tuoi dati</li>
@@ -515,14 +528,14 @@ footer {
         </div>
       </div>
 
-      <h2 data-num="09">Sicurezza</h2>
+      <h2 data-num="10">Sicurezza</h2>
       <p>Tutti i dati sono cifrati in transito (HTTPS). Usiamo Supabase con politiche di sicurezza Row Level Security (RLS) per proteggere i tuoi dati.</p>
 
-      <h2 data-num="10">Minori</h2>
+      <h2 data-num="11">Minori</h2>
       <p>Linceya non è destinata ai minori di 13 anni. Non raccogliamo consapevolmente dati di minori di 13 anni.</p>
-      <p>Per aiutare ad addestrare i nostri modelli, bisogna avere almeno 16 anni. Per una partita con un giocatore che ha meno di 16 anni, tocca «Non questo video» nella schermata di invio: questo video non viene mai conservato. Puoi anche rispondere «No» in Profilo &gt; Aiuta Linceya a migliorare prima di inviare il video: un video inviato mentre la tua risposta è «No» non viene mai conservato, anche se poi rispondi di nuovo «Sì», e i tuoi video già conservati vengono cancellati. Se nella tua app non trovi questa voce: scrivici (sezione 08), e cancelleremo il video. Se ci accorgiamo, guardando un video, che un giocatore ha chiaramente meno di 16 anni, o che la persona che lo ha inviato non gioca, lo cancelliamo.</p>
+      <p>Per aiutare ad addestrare i nostri modelli, bisogna avere almeno 16 anni. Per una partita con un giocatore che ha meno di 16 anni, tocca «Non questo video» nella schermata di invio: questo video non viene mai conservato. Puoi anche rispondere «No» in Profilo &gt; Aiuta Linceya a migliorare prima di inviare il video: un video inviato mentre la tua risposta è «No» non viene mai conservato, anche se poi rispondi di nuovo «Sì», e i tuoi video già conservati vengono cancellati. Se nella tua app non trovi questa voce: scrivici (sezione 09), e cancelleremo il video. Se ci accorgiamo, guardando un video, che un giocatore ha chiaramente meno di 16 anni, o che la persona che lo ha inviato non gioca, lo cancelliamo.</p>
 
-      <h2 data-num="11">Contatti</h2>
+      <h2 data-num="12">Contatti</h2>
       <p>Per qualsiasi domanda su questa informativa, usa il modulo qui sopra o visita <a href="/it/delete-account.html">la nostra pagina di eliminazione dell'account</a>.</p>
     </div>
 
