@@ -11,6 +11,7 @@
 <link rel="alternate" hreflang="fr" href="https://linceya.com/pricing.html">
 <link rel="alternate" hreflang="en" href="https://linceya.com/en/pricing.html">
 <link rel="alternate" hreflang="es" href="https://linceya.com/es/pricing.html">
+<link rel="alternate" hreflang="it" href="https://linceya.com/it/pricing.html">
 <link rel="alternate" hreflang="x-default" href="https://linceya.com/pricing.html">
 
 <meta property="og:type" content="website">
@@ -203,6 +204,9 @@
     } else if (lng.indexOf('es') === 0) {
       localStorage.setItem('lng_seen', '1');
       location.replace('/es/pricing.html');
+    } else if (lng.indexOf('it') === 0) {
+      localStorage.setItem('lng_seen', '1');
+      location.replace('/it/pricing.html');
     } else {
       localStorage.setItem('lng_seen', '1');
     }
@@ -1011,6 +1015,7 @@ footer {
       <span class="lang-on" aria-current="true">FR</span>
       <a href="/en/pricing.html" hreflang="en">EN</a>
       <a href="/es/pricing.html" hreflang="es">ES</a>
+      <a href="/it/pricing.html" hreflang="it">IT</a>
     </div>
     <a href="https://play.google.com/store/apps/details?id=com.padelup.padelup" class="nav-cta" target="_blank" rel="noopener noreferrer" data-smart-store>Télécharger <span class="nav-cta-arrow" aria-hidden="true">→</span></a>
   </div>
@@ -1032,6 +1037,7 @@ footer {
     <span class="lang-on">FR</span>
     <a href="/en/pricing.html">EN</a>
     <a href="/es/pricing.html">ES</a>
+    <a href="/it/pricing.html">IT</a>
   </div>
 </div>
 
@@ -1202,7 +1208,7 @@ footer {
     <a href="https://linceya.com/withdraw.html">Renoncer au contrat ici</a>
     <a href="#" data-cookies-settings>Cookies</a>
   </div>
-  <div class="footer-lang" style="display:flex;gap:18px;justify-content:center;align-items:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-top:8px;"><span style="color:var(--platinum-light);">FR</span> <a href="/en/pricing.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">EN</a> <a href="/es/pricing.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">ES</a></div>
+  <div class="footer-lang" style="display:flex;gap:18px;justify-content:center;align-items:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-top:8px;"><span style="color:var(--platinum-light);">FR</span> <a href="/en/pricing.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">EN</a> <a href="/es/pricing.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">ES</a> <a href="/it/pricing.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">IT</a></div>
   <div class="footer-copy">© 2026 Linceya. Tous droits réservés.</div>
 </footer>
 

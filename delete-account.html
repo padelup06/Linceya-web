@@ -22,6 +22,7 @@
 <link rel="alternate" hreflang="fr" href="https://linceya.com/delete-account.html">
 <link rel="alternate" hreflang="en" href="https://linceya.com/en/delete-account.html">
 <link rel="alternate" hreflang="es" href="https://linceya.com/es/delete-account.html">
+<link rel="alternate" hreflang="it" href="https://linceya.com/it/delete-account.html">
 <link rel="alternate" hreflang="x-default" href="https://linceya.com/delete-account.html">
 <!-- Détection langue navigateur (premier visit only) -->
 <script>
@@ -42,6 +43,9 @@
     } else if (lng.indexOf('es') === 0) {
       localStorage.setItem('lng_seen', '1');
       location.replace('/es/delete-account.html');
+    } else if (lng.indexOf('it') === 0) {
+      localStorage.setItem('lng_seen', '1');
+      location.replace('/it/delete-account.html');
     } else {
       localStorage.setItem('lng_seen', '1');
     }
@@ -358,6 +362,7 @@ footer {
       <span class="lang-on" aria-current="true">FR</span>
       <a href="/en/delete-account.html" hreflang="en">EN</a>
       <a href="/es/delete-account.html" hreflang="es">ES</a>
+      <a href="/it/delete-account.html" hreflang="it">IT</a>
     </div>
     <a href="index.html" class="nav-back">← Accueil</a>
   </div>
@@ -479,7 +484,7 @@ footer {
     <a href="/withdraw.html">Renoncer au contrat ici</a>
     <a href="#" data-cookies-settings>Cookies</a>
   </div>
-  <div class="footer-lang" style="display:flex;gap:18px;justify-content:center;align-items:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-top:8px;"><span style="color:var(--platinum-light);">FR</span> <a href="/en/delete-account.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">EN</a> <a href="/es/delete-account.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">ES</a></div>
+  <div class="footer-lang" style="display:flex;gap:18px;justify-content:center;align-items:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-top:8px;"><span style="color:var(--platinum-light);">FR</span> <a href="/en/delete-account.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">EN</a> <a href="/es/delete-account.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">ES</a> <a href="/it/delete-account.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">IT</a></div>
   <div class="footer-copy">© 2026 LINCEYA — TOUS DROITS RÉSERVÉS</div>
 </footer>
 
