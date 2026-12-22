@@ -10,6 +10,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/" />
   </url>
 
@@ -21,6 +22,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/" />
   </url>
 
@@ -32,6 +34,19 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/" />
   </url>
 
@@ -76,6 +91,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/pricing.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/pricing.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/pricing.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/pricing.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/pricing.html" />
   </url>
 
@@ -87,6 +103,19 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/pricing.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/pricing.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/pricing.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/pricing.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/pricing.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/pricing.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/pricing.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/pricing.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/pricing.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/pricing.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/pricing.html" />
   </url>
 
@@ -98,6 +127,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/pricing.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/pricing.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/pricing.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/pricing.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/pricing.html" />
   </url>
 
@@ -1660,6 +1690,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/coach.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/coach.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/coach.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/coach.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/coach.html" />
   </url>
 
@@ -1671,6 +1702,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/contact.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/contact.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/contact.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/contact.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/contact.html" />
   </url>
 
@@ -1682,6 +1714,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/coach.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/coach.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/coach.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/coach.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/coach.html" />
   </url>
 
@@ -1693,6 +1726,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/contact.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/contact.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/contact.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/contact.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/contact.html" />
   </url>
 
@@ -1748,6 +1782,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/coach.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/coach.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/coach.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/coach.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/coach.html" />
   </url>
 
@@ -1759,6 +1794,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/contact.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/contact.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/contact.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/contact.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/contact.html" />
   </url>
 
@@ -1815,6 +1851,30 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/guia-principiante-padel/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/guide-debutant-padel/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/guide-debutant-padel/" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/coach.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/coach.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/coach.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/coach.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/coach.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/coach.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/contact.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/contact.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/contact.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/contact.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/contact.html" />
   </url>
 
   <url>
