@@ -22,6 +22,7 @@
 <link rel="alternate" hreflang="fr" href="https://linceya.com/terms-of-sale.html">
 <link rel="alternate" hreflang="en" href="https://linceya.com/en/terms-of-sale.html">
 <link rel="alternate" hreflang="es" href="https://linceya.com/es/terms-of-sale.html">
+<link rel="alternate" hreflang="it" href="https://linceya.com/it/terms-of-sale.html">
 <link rel="alternate" hreflang="x-default" href="https://linceya.com/terms-of-sale.html">
 <!-- Détection langue navigateur (premier visit only) -->
 <script>
@@ -42,6 +43,9 @@
     } else if (lng.indexOf('es') === 0) {
       localStorage.setItem('lng_seen', '1');
       location.replace('/es/terms-of-sale.html');
+    } else if (lng.indexOf('it') === 0) {
+      localStorage.setItem('lng_seen', '1');
+      location.replace('/it/terms-of-sale.html');
     } else {
       localStorage.setItem('lng_seen', '1');
     }
@@ -306,6 +310,7 @@ footer {
       <span class="lang-on" aria-current="true">FR</span>
       <a href="/en/terms-of-sale.html" hreflang="en">EN</a>
       <a href="/es/terms-of-sale.html" hreflang="es">ES</a>
+      <a href="/it/terms-of-sale.html" hreflang="it">IT</a>
     </div>
     <a href="index.html" class="nav-back">← Accueil</a>
   </div>
@@ -315,7 +320,7 @@ footer {
   <div class="container">
     <div class="eyebrow">Informations légales</div>
     <h1>Conditions<br>générales de vente</h1>
-    <div class="date">Version du 19 novembre 2026</div>
+    <div class="date">Version du <span class="a-remplir">[date de la version]</span></div>
 
     <div class="content">
       <p>Ces conditions s'appliquent à l'abonnement <strong>Linceya Elite</strong> acheté sur le site <strong>linceya.com</strong>. Elles s'adressent aux consommateurs, c'est-à-dire aux personnes qui achètent pour leur usage personnel.</p>
@@ -384,7 +389,7 @@ footer {
         <li>Vous passez ensuite sur la page de paiement sécurisée de Stripe, qui ne fait que le paiement&nbsp;: vous y donnez votre moyen de paiement (avec le mois gratuit, votre carte bancaire&nbsp;: rien n'est prélevé ce jour-là) et vous l'enregistrez avec le bouton de Stripe (par exemple «&nbsp;Payer et s'abonner&nbsp;», ou «&nbsp;Démarrer l'essai&nbsp;» avec le mois gratuit), ou avec celui du moyen choisi (Apple&nbsp;Pay, Klarna…). Ce bouton exécute le paiement de la commande que vous avez déjà passée (avec le mois gratuit, il enregistre seulement votre carte, sans rien prélever)&nbsp;; il ne passe pas une seconde commande. Si vous quittez cette page sans payer, la commande est annulée, sans aucun frais (étape 8).</li>
         <li>Le contrat est conclu quand vous cliquez sur «&nbsp;Commander avec obligation de paiement&nbsp;». Il s'exécute quand votre paiement est accepté (avec le mois gratuit, quand votre carte est enregistrée)&nbsp;: l'Elite s'ouvre alors. Si vous quittez la page de Stripe sans payer, ou si aucun paiement n'y est accepté, la commande est annulée sans aucun frais et vous ne nous devez rien.</li>
       </ol>
-      <p>Ces conditions sont proposées en français, en anglais et en espagnol. Vous pouvez enregistrer ou imprimer cette page.</p>
+      <p>Ces conditions sont proposées en français, en anglais, en espagnol et en italien. Vous pouvez enregistrer ou imprimer cette page.</p>
       <h3>Le paiement</h3>
       <p>Le paiement passe par Stripe, notre prestataire de paiement. Moyens de paiement acceptés&nbsp;: carte bancaire (Apple&nbsp;Pay, Google&nbsp;Pay et Link compris), Klarna et Amazon&nbsp;Pay. Avec le mois gratuit&nbsp;: carte bancaire seulement (Apple&nbsp;Pay et Google&nbsp;Pay compris). Ils sont aussi indiqués sur la page de paiement de linceya.com et sur le récapitulatif de votre commande. Linceya ne voit pas et ne garde pas vos numéros de carte.</p>
       <p>Vous payez à la souscription, ou à la fin du mois gratuit si vous en avez un, puis automatiquement à chaque renouvellement, avec le même moyen de paiement. Vous recevez un reçu par e-mail à chaque paiement.</p>
@@ -623,7 +628,7 @@ footer {
     <a href="/withdraw.html">Renoncer au contrat ici</a>
     <a href="#" data-cookies-settings>Cookies</a>
   </div>
-  <div class="footer-lang" style="display:flex;gap:18px;justify-content:center;align-items:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-top:8px;"><span style="color:var(--platinum-light);">FR</span> <a href="/en/terms-of-sale.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">EN</a> <a href="/es/terms-of-sale.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">ES</a></div>
+  <div class="footer-lang" style="display:flex;gap:18px;justify-content:center;align-items:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-top:8px;"><span style="color:var(--platinum-light);">FR</span> <a href="/en/terms-of-sale.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">EN</a> <a href="/es/terms-of-sale.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">ES</a> <a href="/it/terms-of-sale.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">IT</a></div>
   <div class="footer-copy">© 2026 LINCEYA — TOUS DROITS RÉSERVÉS</div>
 </footer>
 

@@ -1,0 +1,1447 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-itunes-app" content="app-id=6760952174">
+<script src="/app-banner.js" defer></script>
+<title>Linceya — Pagamento Elite</title>
+<meta name="description" content="Passa a Linceya Elite: 4 analisi video IA al mese, programma personalizzato, ELO certificato. 24,99 € al mese senza vincoli, o 199 € all'anno.">
+<meta name="robots" content="noindex">
+
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@300;400;500;600;700;800&family=Archivo+Black&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://linceya.com/it/checkout.html">
+<link rel="alternate" hreflang="fr" href="https://linceya.com/checkout.html">
+<link rel="alternate" hreflang="en" href="https://linceya.com/en/checkout.html">
+<link rel="alternate" hreflang="es" href="https://linceya.com/es/checkout.html">
+<link rel="alternate" hreflang="it" href="https://linceya.com/it/checkout.html">
+<link rel="alternate" hreflang="x-default" href="https://linceya.com/checkout.html">
+<style>
+/* ============================================================
+   Linceya — Design System v6 "NOIR & OR" (checkout — re-skin
+   prudent : couleurs/typo/cartes seulement, zéro logique)
+   ============================================================ */
+:root {
+  --cream: #0B0B0D;
+  --ivory: #16161B;
+  --pearl: #FFFFFF;
+  --carbon: #15151A;
+  --carbon-high: #1C1D24;
+  --ink: #F2F3F7;
+  --navy: #1A2B4D;
+  --signal: #1E47F0;
+  --signal-dark: #1436B8;
+  --platinum: #B48A4A;
+  --platinum-light: #D4B87A;
+  --platinum-soft: #D4B07A;
+  --gold: #C9A75A;
+  --gold-light: #F6E5AE;
+  --gold-deep: #8E6825;
+  --on-gold: #1E1503;
+  --graphite: #C9CEDA;
+  --stroke: #26272E;
+  --stroke-soft: rgba(255,255,255,0.08);
+  --muted: #8B93A5;
+  --font-display: 'Anton', 'Archivo Black', 'Archivo', sans-serif;
+  --font-anton: 'Anton', sans-serif;
+  --font-body: 'Archivo', -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+@keyframes liquid { 0%, 100% { background-position: 0% 0; } 50% { background-position: 100% 0; } }
+@keyframes sweep { 0% { left: -70%; } 55% { left: 145%; } 100% { left: 145%; } }
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-weight: 400;
+  overflow-x: hidden;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* NAV */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 18px 48px;
+  background: rgba(11,11,13,0.92); backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px);
+  border-bottom: 1px solid var(--stroke);
+}
+nav::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, transparent, var(--platinum-light) 28%, var(--platinum) 72%, transparent);
+  opacity: 0.9; pointer-events: none;
+}
+.nav-logo { text-decoration: none; display: flex; align-items: center; gap: 10px; }
+.nav-logo img { height: 34px; width: auto; filter: none; }
+.nav-logo-text { font-family: var(--font-display); font-weight: 400; font-size: 18px; letter-spacing: 0.04em; color: var(--ink); }
+.nav-back { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; text-decoration: none; transition: color 0.2s; font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.06em; }
+.nav-back:hover { color: var(--platinum-light); }
+
+/* MAIN */
+.checkout-wrapper {
+  flex: 1; display: flex; align-items: center; justify-content: center;
+  padding: 120px 24px 80px;
+  position: relative;
+}
+.checkout-wrapper::before {
+  content: ''; position: absolute; inset: 0;
+  background-image:
+    radial-gradient(ellipse 800px 400px at 80% 20%, rgba(201,167,90,0.09) 0%, transparent 60%),
+    radial-gradient(ellipse 600px 400px at 15% 85%, rgba(30,71,240,0.06) 0%, transparent 60%);
+  pointer-events: none;
+}
+.checkout-container {
+  width: 100%; max-width: 960px;
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 0; border-radius: 28px; overflow: hidden;
+  background: var(--carbon);
+  border: 1px solid var(--stroke-strong, #33353E);
+  box-shadow:
+    0 2px 4px rgba(0,0,0,0.4),
+    0 24px 48px rgba(0,0,0,0.5),
+    0 48px 80px rgba(0,0,0,0.35);
+  animation: fadeUp 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  position: relative;
+  z-index: 2;
+}
+
+/* LEFT - INFO */
+.checkout-info {
+  background: linear-gradient(165deg, #101C38 0%, #0A0F1E 100%);
+  padding: 56px 40px; display: flex; flex-direction: column;
+  position: relative; overflow: hidden;
+  color: var(--pearl);
+  border-right: 1px solid rgba(227,197,122,0.18);
+}
+.checkout-info::before {
+  content: ''; position: absolute; top: -120px; right: -120px;
+  width: 360px; height: 360px;
+  background: radial-gradient(circle, rgba(201,167,90,0.22) 0%, transparent 70%);
+  pointer-events: none;
+}
+.checkout-info::after {
+  content: ''; position: absolute; bottom: -80px; left: -80px;
+  width: 280px; height: 280px;
+  background: radial-gradient(circle, rgba(30,71,240,0.16) 0%, transparent 70%);
+  pointer-events: none;
+}
+.checkout-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 12px; border-radius: 100px;
+  background: rgba(180,138,74,0.14);
+  border: 1px solid rgba(180,138,74,0.35);
+  font-family: var(--font-mono); font-size: 10px;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--platinum-light);
+  align-self: flex-start; margin-bottom: 24px; position: relative; z-index: 2;
+}
+.checkout-badge::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: var(--platinum-light); }
+.checkout-title {
+  font-family: var(--font-anton); font-weight: 400; font-size: 44px; line-height: 1.05;
+  letter-spacing: 0.02em; margin-bottom: 16px;
+  text-transform: uppercase; position: relative; z-index: 2;
+}
+.checkout-title .accent {
+  background: linear-gradient(115deg, #F7E9B8 0%, #E3C57A 20%, #96742E 42%, #F4E3AC 58%, #C9A75A 78%, #96742E 100%);
+  background-size: 230% 100%;
+  -webkit-background-clip: text; background-clip: text;
+  color: transparent; -webkit-text-fill-color: transparent;
+  animation: liquid 6s ease-in-out infinite;
+}
+.checkout-subtitle {
+  font-size: 14px; font-weight: 400; color: rgba(255,255,255,0.65);
+  line-height: 1.65; margin-bottom: 36px; max-width: 380px; position: relative; z-index: 2;
+}
+
+.checkout-features { display: flex; flex-direction: column; gap: 16px; flex: 1; position: relative; z-index: 2; }
+.checkout-feat { display: flex; align-items: flex-start; gap: 14px; font-size: 14px; color: rgba(255,255,255,0.88); line-height: 1.5; }
+.checkout-feat .check {
+  width: 22px; height: 22px; border-radius: 50%;
+  background: rgba(201,167,90,0.16); border: 1px solid rgba(227,197,122,0.5);
+  flex-shrink: 0; display: flex; align-items: center; justify-content: center;
+  color: #F0DCA0; font-size: 11px; font-weight: 700; margin-top: 1px;
+}
+
+.checkout-secure {
+  margin-top: 36px; padding-top: 22px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  display: flex; align-items: center; gap: 10px;
+  font-family: var(--font-mono); font-size: 11px;
+  color: rgba(255,255,255,0.55);
+  letter-spacing: 0.04em; position: relative; z-index: 2;
+}
+.checkout-secure svg { width: 14px; height: 14px; fill: var(--platinum-light); }
+
+/* RIGHT - PAYWALL */
+.checkout-paywall {
+  background: var(--carbon); padding: 56px 40px;
+  display: flex; flex-direction: column;
+}
+.paywall-eyebrow {
+  font-family: var(--font-mono); font-size: 10px;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 12px;
+}
+.paywall-title { font-family: var(--font-anton); font-weight: 400; font-size: 28px; letter-spacing: 0.03em; line-height: 1.05; margin-bottom: 8px; text-transform: uppercase; color: var(--ink); }
+.paywall-sub { font-size: 13px; color: var(--muted); margin-bottom: 32px; line-height: 1.6; }
+
+/* PACKAGE CARDS */
+.pkg-card {
+  background: rgba(255,255,255,0.03); border: 2px solid var(--stroke);
+  border-radius: 16px; padding: 22px; cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  margin-bottom: 12px; position: relative;
+}
+.pkg-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(227,197,122,0.4);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+}
+.pkg-card.selected {
+  border-color: rgba(227,197,122,0.65);
+  background: linear-gradient(135deg, rgba(201,167,90,0.1), rgba(201,167,90,0.03));
+  box-shadow: 0 8px 20px rgba(201,167,90,0.14);
+}
+.pkg-card.selected::after {
+  content: '✓'; position: absolute; top: 18px; right: 18px;
+  width: 24px; height: 24px; border-radius: 50%;
+  background: linear-gradient(160deg, #F6E5AE, #C9A75A 60%, #96742E); color: var(--on-gold);
+  font-size: 12px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 12px rgba(201,167,90,0.35), inset 0 1px 0 rgba(255,255,255,0.7);
+}
+.pkg-label {
+  font-family: var(--font-mono); font-size: 10px;
+  color: var(--gold); text-transform: uppercase;
+  letter-spacing: 0.14em; margin-bottom: 8px; font-weight: 600;
+}
+.pkg-name { font-size: 15px; font-weight: 600; color: var(--ink); margin-bottom: 6px; }
+.pkg-price { font-family: var(--font-anton); font-weight: 400; font-size: 32px; color: var(--ink); letter-spacing: 0.02em; }
+.pkg-price .period {
+  font-family: var(--font-body); font-size: 13px; font-weight: 400;
+  color: var(--muted); margin-left: 6px;
+  text-transform: none;
+}
+.pkg-note { margin-top: 6px; font-size: 12px; color: var(--muted); line-height: 1.5; }
+.pkg-save {
+  display: inline-flex; align-items: center; gap: 6px;
+  margin-top: 10px; font-family: var(--font-mono);
+  font-size: 10px; font-weight: 700; color: var(--on-gold);
+  background: linear-gradient(160deg, #F6E5AE, #C9A75A 60%, #96742E);
+  padding: 4px 10px; border-radius: 100px;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  box-shadow: 0 4px 12px rgba(201,167,90,0.3), inset 0 1px 0 rgba(255,255,255,0.7);
+}
+
+.buy-btn {
+  width: 100%; margin-top: 28px; padding: 17px;
+  background: linear-gradient(180deg, #F8E9B6 0%, #DDBC6E 30%, #B58A3C 70%, #8E6825 100%);
+  color: var(--on-gold);
+  border: none; border-radius: 14px;
+  font-family: var(--font-body); font-size: 15px; font-weight: 800;
+  letter-spacing: 0.02em; cursor: pointer;
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.2s, box-shadow 0.2s;
+  position: relative; overflow: hidden;
+  box-shadow: 0 12px 34px rgba(201,167,90,0.35), inset 0 2px 0 rgba(255,255,255,0.85), inset 0 -3px 6px rgba(90,60,10,0.5);
+}
+.buy-btn::before {
+  content: ''; position: absolute; top: 0; left: -70%; width: 36%; height: 100%;
+  background: linear-gradient(115deg, transparent, rgba(255,255,255,0.7), transparent);
+  transform: skewX(-22deg); animation: sweep 3.6s ease-in-out infinite;
+}
+.buy-btn span { position: relative; z-index: 2; }
+.buy-btn:hover:not(:disabled):not([aria-disabled="true"]) { transform: translateY(-2px); filter: brightness(1.05); }
+.buy-btn:disabled { opacity: 0.4; cursor: not-allowed; transform: none; }
+/* Grisé tant que la case d'accès immédiat n'est pas cochée, mais toujours cliquable :
+   un clic dit pourquoi (un bouton `disabled` ne reçoit aucun clic). */
+.buy-btn[aria-disabled="true"] { opacity: 0.4; cursor: not-allowed; transform: none; }
+.buy-btn[aria-disabled="true"]::before { animation: none; opacity: 0; }
+
+.paywall-terms {
+  margin-top: 18px; font-size: 11px; color: var(--muted);
+  text-align: center; line-height: 1.65;
+}
+.paywall-terms a { color: var(--platinum-light); text-decoration: none; font-weight: 500; }
+.paywall-terms a:hover { text-decoration: underline; }
+.paywall-mediateur a { color: var(--platinum-light); text-decoration: none; font-weight: 500; }
+.paywall-mediateur a:hover { text-decoration: underline; }
+
+/* LOADING */
+.loading { text-align: center; padding: 60px 20px; color: var(--muted); font-size: 13px; font-family: var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; }
+.spinner { width: 32px; height: 32px; border: 3px solid var(--stroke); border-top-color: var(--gold); border-radius: 50%; animation: spin 0.8s linear infinite; margin: 0 auto 18px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* SUCCESS */
+.success-msg { text-align: center; padding: 40px 20px; }
+.success-icon {
+  width: 72px; height: 72px; border-radius: 50%;
+  background: linear-gradient(160deg, #F6E5AE, #C9A75A 55%, #8E6825);
+  margin: 0 auto 20px; display: flex; align-items: center; justify-content: center;
+  color: var(--on-gold); font-size: 32px; font-weight: 700;
+  box-shadow: 0 16px 40px rgba(201,167,90,0.35), inset 0 1px 0 rgba(255,255,255,0.7);
+}
+.success-title { font-family: var(--font-anton); font-weight: 400; font-size: 26px; line-height: 1.05; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.03em; color: var(--ink); }
+.success-title .accent {
+  background: linear-gradient(115deg, #F7E9B8 0%, #E3C57A 20%, #96742E 42%, #F4E3AC 58%, #C9A75A 78%, #96742E 100%);
+  background-size: 230% 100%;
+  -webkit-background-clip: text; background-clip: text;
+  color: transparent; -webkit-text-fill-color: transparent;
+  animation: liquid 6s ease-in-out infinite;
+}
+.success-sub { font-size: 14px; color: var(--muted); line-height: 1.65; max-width: 320px; margin: 0 auto; }
+/* Page de succès : la colonne de gauche est masquée, la carte passe à une seule colonne centrée. */
+.checkout-container.checkout-succes { grid-template-columns: 1fr; max-width: 640px; }
+.checkout-succes .success-sub { max-width: 440px; }
+.success-sub strong { color: var(--graphite); }
+
+/* ERROR */
+.error-msg {
+  background: rgba(224,58,90,0.1); border: 1px solid rgba(224,58,90,0.35);
+  border-radius: 10px; padding: 14px; margin-bottom: 16px;
+  font-size: 13px; color: #FF9DB0; display: none; line-height: 1.5;
+}
+
+/* FOOTER — aligné sur index.html (socials + liens + langues + copyright,
+   centrés verticalement, séparés). */
+footer {
+  background: #08080A; color: var(--pearl);
+  padding: 44px 24px 28px;
+  display: flex; flex-direction: column; align-items: center; gap: 24px;
+  border-top: 1px solid rgba(201,167,90,0.22);
+}
+.footer-copy {
+  font-family: var(--font-mono); font-size: 11px;
+  color: rgba(255,255,255,0.4); letter-spacing: 0.5px;
+  text-align: center; padding-top: 12px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  width: 100%; max-width: 720px;
+}
+.footer-links { display: flex; gap: 28px; flex-wrap: wrap; justify-content: center; }
+.footer-links a {
+  font-size: 13px; color: rgba(255,255,255,0.6); text-decoration: none;
+  font-weight: 500; transition: color 0.2s;
+}
+.footer-links a:hover { color: var(--platinum-light); }
+.footer-socials { display: flex; gap: 12px; align-items: center; justify-content: center; }
+.footer-socials a {
+  width: 36px; height: 36px;
+  display: inline-flex; align-items: center; justify-content: center;
+  color: rgba(255,255,255,0.55);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 50%;
+  transition: color 0.2s, border-color 0.2s, background 0.2s;
+}
+.footer-socials a:hover {
+  color: var(--platinum-light);
+  border-color: rgba(180,138,74,0.4);
+  background: rgba(180,138,74,0.06);
+}
+.footer-socials svg { width: 16px; height: 16px; }
+
+@keyframes fadeUp { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: translateY(0); } }
+
+@media (max-width: 800px) {
+  nav { padding: 14px 20px; }
+  .checkout-wrapper { padding: 100px 16px 60px; }
+  .checkout-container { grid-template-columns: 1fr; border-radius: 22px; }
+  .checkout-info { padding: 40px 28px; border-right: none; border-bottom: 1px solid rgba(227,197,122,0.18); }
+  .checkout-title { font-size: 36px; }
+  .checkout-paywall { padding: 40px 28px; }
+  .paywall-title { font-size: 24px; }
+  footer { padding: 36px 20px 24px; gap: 20px; }
+  .footer-links { gap: 14px 24px; }
+}
+
+.email-input-wrap { margin: 18px 0 14px; }
+.email-input-wrap label { display: block; font-family: var(--font-mono); font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
+.email-input-wrap input { width: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--stroke); background: rgba(255,255,255,0.04); color: var(--ink); font-family: var(--font-body); font-size: 14px; outline: none; transition: border-color 0.2s, background 0.2s, box-shadow 0.2s; }
+.email-input-wrap input::placeholder { color: rgba(242,243,247,0.3); }
+.email-input-wrap input:focus { border-color: var(--gold); background: rgba(255,255,255,0.06); box-shadow: 0 0 0 4px rgba(201,167,90,0.12); }
+.email-input-wrap .hint { font-size: 11px; color: var(--muted); margin-top: 4px; line-height: 1.4; }
+
+/* Demande d'accès immédiat (L221-25 du Code de la consommation) : case jamais cochée d'avance. */
+.acces-immediat {
+  margin: 4px 0 0; padding: 14px 14px 12px;
+  border: 1px solid var(--stroke); border-radius: 12px;
+  background: rgba(255,255,255,0.03);
+  transition: border-color 0.2s, background 0.2s;
+}
+.acces-immediat.coche { border-color: rgba(227,197,122,0.55); background: rgba(201,167,90,0.06); }
+.acces-immediat.en-erreur { border-color: rgba(224,58,90,0.6); }
+.acces-case { display: flex; align-items: flex-start; gap: 12px; cursor: pointer; font-size: 12.5px; line-height: 1.55; color: var(--graphite); }
+.acces-case input { accent-color: var(--gold); color-scheme: dark; width: 18px; height: 18px; margin-top: 1px; flex-shrink: 0; cursor: pointer; }
+.acces-immediat .hint { font-size: 11px; color: var(--muted); margin: 8px 0 0 30px; line-height: 1.45; }
+.paywall-moyens { margin-top: 14px; font-size: 11px; color: var(--muted); text-align: center; line-height: 1.6; }
+.success-sub a { color: var(--platinum-light); text-decoration: none; font-weight: 500; }
+.success-sub a:hover { text-decoration: underline; }
+.success-contrat { margin-top: 14px; }
+
+/* Mois gratuit (ESSAI_SITE_EN_VENTE et réponse du serveur, script du bas). */
+.pkg-essai { margin-top: 8px; font-size: 13px; font-weight: 700; color: var(--gold-light); line-height: 1.45; }
+
+/* Récapitulatif de la commande (plan B de C9, décision de Max du 19/11/2026) : entre le
+   formulaire et Stripe, pour toute commande. Textes en flux (aucune hauteur fixe) : le texte
+   agrandi du navigateur passe à la ligne, le libellé passe au-dessus de sa valeur. */
+[hidden] { display: none !important; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+.recap-titre { outline: none; }
+.recapitulatif { scroll-margin-top: 96px; }
+.acces-immediat .cgv-erreur { color: #FF9DB0; }
+/* Lot IT4 (décision Q7 de Max) : la case de l'art. 1341 du codice civile, sous celle des conditions. */
+#approbation-bloc { margin-top: 10px; }
+.recap-lignes { list-style: none; margin: 0 0 18px; padding: 0; border-top: 1px solid var(--stroke); }
+.recap-ligne {
+  display: flex; flex-wrap: wrap; gap: 2px 14px; padding: 10px 0;
+  border-bottom: 1px solid var(--stroke); font-size: 13px; line-height: 1.55;
+}
+.recap-libelle {
+  flex: 0 0 10em; padding-top: 2px; color: var(--gold);
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase;
+}
+.recap-valeur { flex: 1 1 14em; min-width: 0; color: var(--graphite); overflow-wrap: anywhere; }
+.recap-annonce {
+  margin: 0 0 16px; padding: 14px; border-radius: 12px;
+  border: 1px solid rgba(227,197,122,0.55); background: rgba(201,167,90,0.08);
+  font-size: 13px; line-height: 1.6; color: var(--pearl);
+}
+.recap-alerte {
+  margin: 0 0 16px; padding: 14px; border-radius: 10px;
+  background: rgba(224,58,90,0.1); border: 1px solid rgba(224,58,90,0.35);
+  font-size: 13px; line-height: 1.5; color: #FF9DB0; outline: none;
+}
+.acces-case a, .recap-retractation a { color: var(--platinum-light); font-weight: 500; text-decoration: underline; }
+.recap-retractation { margin-top: 12px; font-size: 12px; color: var(--muted); line-height: 1.6; }
+.recap-avant { margin-top: 18px; font-size: 12.5px; color: var(--graphite); line-height: 1.6; }
+.recap-avant + .buy-btn { margin-top: 14px; }
+.recap-sous-bouton { margin-top: 12px; font-size: 11px; color: var(--muted); text-align: center; line-height: 1.6; }
+.lien-modifier {
+  display: block; margin: 14px auto 0; padding: 8px 6px;
+  background: none; border: none; cursor: pointer;
+  color: var(--platinum-light); font-family: var(--font-body); font-size: 13px; text-decoration: underline;
+}
+.lien-modifier:disabled { opacity: 0.5; cursor: not-allowed; }
+.buy-btn:focus-visible, .lien-modifier:focus-visible, .acces-case a:focus-visible,
+.recap-retractation a:focus-visible, .paywall-terms a:focus-visible {
+  outline: 2px solid var(--gold-light); outline-offset: 3px;
+}
+.acces-case input:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .buy-btn::before { animation: none; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="https://linceya.com" class="nav-logo">
+    <img src="https://linceya.com/logo.png?v=2" alt="Linceya">
+  </a>
+  <a href="/it/pricing.html" class="nav-back">← Indietro</a>
+</nav>
+
+<div class="checkout-wrapper">
+  <div class="checkout-container">
+
+    <!-- LEFT -->
+    <div class="checkout-info" id="checkout-info">
+      <div class="checkout-badge" id="side-badge">Edizione Elite</div>
+      <div class="checkout-title">PASSA A<br><span class="accent" id="side-accent">ELITE</span></div>
+      <div class="checkout-subtitle" id="side-sub">L'analisi video con l'IA: i tuoi colpi stimati, i tuoi spostamenti misurati.</div>
+      <div class="checkout-features" id="side-features">
+        <div class="checkout-feat"><span class="check">✓</span><span id="side-quota">4 analisi video IA al mese</span></div>
+        <div class="checkout-feat"><span class="check">✓</span>Colpi stimati e spostamenti rilevati</div>
+        <div class="checkout-feat"><span class="check">✓</span>Distanza percorsa e velocità di spostamento</div>
+        <div class="checkout-feat"><span class="check">✓</span>Mappa di calore del campo</div>
+        <div class="checkout-feat"><span class="check">✓</span>Programma di allenamento personalizzato</div>
+        <div class="checkout-feat"><span class="check">✓</span>ELO certificato e classifica completa</div>
+      </div>
+      <div class="checkout-secure">
+        <svg viewBox="0 0 24 24"><path d="M12 1C8.676 1 6 3.676 6 7v2H4v14h16V9h-2V7c0-3.324-2.676-6-6-6zm0 2c2.276 0 4 1.724 4 4v2H8V7c0-2.276 1.724-4 4-4zm-6 8h12v10H6V11zm6 3a2 2 0 00-1 3.732V20h2v-2.268A2 2 0 0012 14z"/></svg>
+        PAGAMENTO SICURO CON STRIPE
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="checkout-paywall" id="paywall">
+      <div class="loading" id="loading">
+        <div class="spinner"></div>
+        Caricamento delle offerte…
+      </div>
+
+      <div id="packages" style="display:none;">
+       <div id="commande-formulaire">
+        <div class="paywall-eyebrow">› Abbonamento</div>
+        <div class="paywall-title">Scegli<br>il tuo piano</div>
+        <div class="paywall-sub" id="paywall-sub">Mensile senza vincoli, o annuale pagato 12 mesi in anticipo.</div>
+        <div class="error-msg" id="error"></div>
+        <div id="package-list"></div>
+        <div class="email-input-wrap">
+            <label for="checkout-email">EMAIL DEL TUO ACCOUNT LINCEYA</label>
+            <input type="email" id="checkout-email" placeholder="nome@email.com" required autocomplete="email">
+            <div class="hint">L'indirizzo email del tuo account Linceya. Se non hai ancora un account, riceverai via email un codice di attivazione di 6 cifre per aprirlo nell'app.</div>
+            <div class="hint" id="lingua-app">Per ora l'app è disponibile in inglese, francese e spagnolo. La versione in italiano arriverà a breve.</div>
+          </div>
+          <div class="acces-immediat" id="acces-immediat-bloc">
+            <label class="acces-case" for="acces-immediat">
+              <input type="checkbox" id="acces-immediat" name="acces_immediat" aria-describedby="acces-immediat-aide">
+              <span id="acces-immediat-texte">Chiedo che il mio abbonamento inizi subito, prima della fine del periodo di recesso di 14 giorni. Se recedo durante questo periodo, pagherò la parte dell'abbonamento corrispondente ai giorni trascorsi. Riconosco che perderò il diritto di recesso una volta che l'abbonamento sarà stato interamente eseguito.</span>
+            </label>
+            <div class="hint" id="acces-immediat-aide">Questa casella è necessaria per abbonarti online: Elite si attiva appena il tuo pagamento è accettato.</div>
+          </div>
+          <button class="buy-btn" id="buy-btn" type="button" disabled aria-disabled="true" onclick="handlePurchase()"><span>Verifica il tuo ordine →</span></button>
+        <div class="paywall-moyens">Metodi di pagamento: carta di credito o di debito (Apple&nbsp;Pay, Google&nbsp;Pay e Link inclusi), Klarna e Amazon&nbsp;Pay.<span id="moyens-essai"></span></div>
+        <div class="paywall-terms">
+          Si applicano le <a href="https://linceya.com/it/terms-of-sale.html" target="_blank" rel="noopener noreferrer">condizioni generali di vendita</a>: le accetterai nel riepilogo del tuo ordine, al passaggio successivo. Potrai recedere dal contratto entro 14 giorni: <a href="https://linceya.com/it/withdraw.html" target="_blank" rel="noopener noreferrer">Recedere dal contratto qui</a>.
+          <span id="paywall-renouvellement">Il tuo abbonamento si rinnova automaticamente, ogni mese o ogni anno a seconda del piano. Puoi disdirlo in qualsiasi momento: l'accesso resta attivo fino alla fine del periodo pagato.</span>
+        </div>
+        <div class="paywall-moyens paywall-mediateur">Mediatore dei consumatori: Linceya non ne ha ancora designato uno. Reclami: <a href="mailto:contact@linceya.com">contact@linceya.com</a>.</div>
+       </div>
+
+       <!-- Récapitulatif de la commande (plan B de C9) : rempli par le script avec les lignes
+            écrites par le serveur ; seul « Ordine con obbligo di pagare » crée la session Stripe.
+            Lot IT4 (décision Q7 de Max) : en italien seulement, une seconde case approuve
+            spécifiquement le passage automatique au payant à la fin du mois gratuit et le
+            renouvellement automatique (art. 1341 et 1342 du codice civile). -->
+       <section class="recapitulatif" id="recapitulatif" aria-labelledby="recap-titre" hidden>
+        <div class="paywall-eyebrow">› Riepilogo</div>
+        <h2 class="paywall-title recap-titre" id="recap-titre" tabindex="-1">Riepilogo del tuo ordine</h2>
+        <p class="paywall-sub">Verifica il tuo ordine. Non hai ancora ordinato nulla.</p>
+        <div class="recap-alerte" id="recap-alerte" role="alert" tabindex="-1" hidden></div>
+        <p class="recap-annonce" id="recap-annonce" hidden></p>
+        <ul class="recap-lignes" id="recap-lignes"></ul>
+        <div class="acces-immediat" id="cgv-bloc">
+          <label class="acces-case" for="cgv-acceptees">
+            <input type="checkbox" id="cgv-acceptees" name="cgv_acceptees" aria-describedby="cgv-version cgv-erreur">
+            <span id="cgv-texte">Accetto le <a href="https://linceya.com/it/terms-of-sale.html" target="_blank" rel="noopener noreferrer">condizioni generali di vendita</a> di Linceya Elite.</span>
+          </label>
+          <div class="hint" id="cgv-version" hidden></div>
+          <div class="hint cgv-erreur" id="cgv-erreur" role="alert" hidden></div>
+        </div>
+        <div class="acces-immediat" id="approbation-bloc">
+          <label class="acces-case" for="approbation-specifique">
+            <input type="checkbox" id="approbation-specifique" name="approbation_specifique" aria-describedby="approbation-erreur">
+            <span id="approbation-texte">Approvo specificamente, ai sensi degli articoli 1341 e 1342 del codice civile, il passaggio automatico al pagamento alla fine del mese gratuito e il rinnovo automatico dell'abbonamento, previsti dalle <a href="https://linceya.com/it/terms-of-sale.html#mese-gratuito" target="_blank" rel="noopener noreferrer">parti 04</a> e <a href="https://linceya.com/it/terms-of-sale.html#durata" target="_blank" rel="noopener noreferrer">06</a> delle condizioni generali di vendita.</span>
+          </label>
+          <div class="hint cgv-erreur" id="approbation-erreur" role="alert" hidden></div>
+        </div>
+        <p class="recap-retractation">Potrai recedere dal contratto entro 14 giorni: <a href="https://linceya.com/it/withdraw.html" target="_blank" rel="noopener noreferrer">Recedere dal contratto qui</a>.</p>
+        <p class="recap-avant" id="recap-avant-commande"></p>
+        <button class="buy-btn" id="commande-btn" type="button" aria-disabled="true" aria-describedby="recap-avant-commande" onclick="commander()"><span>Ordine con obbligo di pagare</span></button>
+        <p class="recap-sous-bouton">Passerai poi alla pagina sicura di Stripe, che si occupa solo del pagamento (con il mese gratuito, registra solo la tua carta). Questo riepilogo è valido 20 minuti.</p>
+        <button class="lien-modifier" id="modifier-btn" type="button" onclick="modifierCommande()">Modifica il tuo ordine</button>
+       </section>
+       <div class="sr-only" id="etat-commande" role="status" aria-live="polite"></div>
+      </div>
+
+      <div id="success" style="display:none;" class="success-msg">
+        <div class="success-icon">✓</div>
+        <div class="success-title">BENVENUTO IN<br>LINCEYA <span class="accent" id="success-tier">ELITE</span></div>
+        <div class="success-sub" id="success-sub"><strong>Il tuo abbonamento è attivo.</strong> Se hai già un account Linceya con questo indirizzo, accedi semplicemente all'app: non devi fare altro. Altrimenti, riceverai un codice di attivazione di 6 cifre: scarica l'app, tocca «I have an activation code» nella schermata di accesso (per ora l'app è in inglese) e inseriscilo.</div>
+        <div class="success-sub success-contrat" id="success-contrat">Ti inviamo via email la conferma del tuo abbonamento, con le tue condizioni di vendita. Hai 14 giorni per recedere dal contratto: <a href="https://linceya.com/it/withdraw.html">Recedere dal contratto qui</a>.</div>
+        <div class="success-sub success-contrat" id="success-lingua-app">Per ora l'app è disponibile in inglese, francese e spagnolo. La versione in italiano arriverà a breve.</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <div class="footer-socials">
+    <a href="https://www.instagram.com/linceya.app/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+    </a>
+    <a href="https://www.tiktok.com/@linceya.app" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5.8 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.84-.1z"/></svg>
+    </a>
+    <a href="https://x.com/linceyapp" target="_blank" rel="noopener noreferrer" aria-label="X">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+    </a>
+    <a href="https://www.snapchat.com/add/Linceyapp" target="_blank" rel="noopener noreferrer" aria-label="Snapchat">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.166 2.001c1.466.024 4.298.404 5.667 3.515.464 1.054.348 2.85.255 4.292l-.004.066c-.014.219-.027.43-.036.625.007.005.026.013.063.016.198-.012.418-.075.65-.181.073-.038.247-.117.448-.117.119 0 .238.026.347.075.323.119.523.354.527.622.005.357-.302.667-.913.92-.06.025-.137.05-.219.078-.291.094-.731.236-.85.515-.061.144-.039.328.066.55l.006.013c.044.103.991 2.292 3.193 2.654.099.016.171.103.165.203a.55.55 0 0 1-.044.179c-.139.323-.7.518-1.713.595-.046.005-.064.054-.105.21-.018.062-.038.131-.062.205l-.014.046c-.046.156-.099.317-.245.317-.013 0-.027 0-.041-.003a.745.745 0 0 1-.17-.038 4.05 4.05 0 0 0-1.121-.155 4.94 4.94 0 0 0-.792.064c-.502.087-.939.388-1.442.737-.731.508-1.561 1.082-2.853 1.082-.058 0-.115-.003-.171-.005a3.27 3.27 0 0 1-.143.005c-1.293 0-2.122-.574-2.853-1.082-.502-.349-.939-.65-1.441-.737a4.91 4.91 0 0 0-.792-.064c-.566 0-.992.131-1.121.155a.95.95 0 0 1-.17.038c-.158 0-.205-.144-.245-.317l-.013-.046a3.4 3.4 0 0 1-.063-.205c-.041-.156-.06-.205-.105-.21-1.012-.077-1.574-.272-1.713-.595a.55.55 0 0 1-.044-.179c-.005-.099.066-.187.165-.203 2.202-.362 3.149-2.551 3.193-2.654l.006-.013c.105-.219.127-.405.066-.55-.119-.279-.559-.421-.85-.515a3.5 3.5 0 0 1-.219-.078c-.612-.255-.918-.563-.913-.92.005-.268.205-.503.527-.622a1.07 1.07 0 0 1 .347-.075c.201 0 .375.079.448.117.232.106.452.169.65.181.04-.003.057-.011.063-.016a17.24 17.24 0 0 0-.036-.625l-.004-.066c-.094-1.443-.21-3.236.255-4.292 1.369-3.111 4.201-3.491 5.667-3.515h.061Z"/></svg>
+    </a>
+  </div>
+  <div class="footer-links">
+    <a href="https://linceya.com/it/privacy-policy.html">Informativa sulla privacy</a>
+    <a href="https://linceya.com/it/delete-account.html">Elimina il mio account</a>
+    <a href="https://linceya.com/it/contact.html">Contatti</a>
+    <a href="https://linceya.com/it/terms-of-sale.html">Condizioni di vendita</a>
+    <a href="https://linceya.com/it/legal-notice.html">Note legali</a>
+    <a href="https://linceya.com/it/cancel-subscription.html">Disdici il tuo contratto</a>
+    <a href="https://linceya.com/it/withdraw.html">Recedere dal contratto qui</a>
+    <a href="#" data-cookies-settings>Cookie</a>
+  </div>
+  <div class="footer-lang" style="display:flex;gap:18px;justify-content:center;align-items:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,0.4);">
+    <a href="/checkout.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">FR</a>
+    <a href="/en/checkout.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">EN</a>
+    <a href="/es/checkout.html" style="color:rgba(255,255,255,0.55);text-decoration:none;">ES</a>
+    <span style="color:var(--platinum-light);">IT</span>
+  </div>
+  <div class="footer-copy">© 2026 Linceya. Tutti i diritti riservati.</div>
+</footer>
+
+<script>
+// Stripe Checkout integration
+const STRIPE_LOCALE = 'it';
+// Élite — identifiants des prix Stripe du site (mode réel). Premium : retiré
+// de la vente le 30/10/2026, plus proposé ici.
+//   PRICE_ELITE        : mensuel, 24,99 €/mois.
+//   PRICE_ELITE_ANNUAL : annuel, 199 €/an.
+// Une chaîne vide = carte non rendue : on n'affiche jamais une offre qu'on ne
+// saurait pas encaisser. L'annuel est en vente depuis E6 (C8 ter fait, conditions
+// de vente en ligne). Le retirer, c'est changer ensemble : ANNUEL_SITE_EN_VENTE
+// des trois pricing.html ; sur les pages de prix, l'offre annuelle du JSON-LD, la
+// FAQ (texte et JSON-LD) et la meta description ; la meta description de cette
+// page ; sur l'accueil, l'offre annuelle du JSON-LD, la FAQ (texte et JSON-LD) et
+// la carte Elite ; l'étape 01 des trois coach.html ; les articles du blog qui
+// citent 199 € ; et `site_an` du bloc faits-machine du drip. Pour n'en oublier
+// aucun : chercher « 199 » dans le site.
+// Mensuel : le prix en ligne depuis le 15/11/2026 (A10). Annuel : en vente avec E6.
+// Le serveur doit connaître les mêmes identifiants :
+//   supabase secrets set STRIPE_PRICE_ELITE=price_xxx
+//   supabase secrets set STRIPE_PRICE_ELITE_ANNUEL=price_yyy
+// Ce sont eux qui font écrire subscription_tier='elite' au webhook.
+const PRICE_ELITE        = 'price_1Uc9uHJuVIEBTqQ22itOzoWK';
+const PRICE_ELITE_ANNUAL = 'price_1Uc9usJuVIEBTqQ2PceVRy8j';
+// Montants affichés sur les cartes : ceux des deux prix Stripe ci-dessus.
+// L'équivalent par mois et l'économie de l'annuel en sont tirés, jamais
+// écrits à la main.
+const MONTANT_MENSUEL = 24.99;
+const MONTANT_ANNUEL  = 199;
+const EDGE_URL      = 'https://tykruntstzrskowdvubk.supabase.co/functions/v1/create-stripe-checkout';
+const SUCCESS_URL   = 'https://linceya.com/it/checkout.html?success=1';
+const CANCEL_URL    = 'https://linceya.com/it/pricing.html';
+
+let selectedPriceId = PRICE_ELITE;
+
+// 24.99 -> « 24,99 € », 199 -> « 199 € » (espace insécable avant l'euro, GLOSSAIRE_IT.md).
+function montant(valeur) {
+  const texte = Number.isInteger(valeur) ? String(valeur) : valeur.toFixed(2).replace('.', ',');
+  return texte + '\u00a0€';
+}
+
+// Économie de l'annuel face à 12 mois du mensuel, arrondie vers le bas.
+function economieAnnuel() {
+  return Math.floor((1 - MONTANT_ANNUEL / (12 * MONTANT_MENSUEL)) * 100);
+}
+
+// ── Mois gratuit (décisions de Max du 14/11/2026, MOIS_GRATUIT_PROPOSITION.md,
+// parties 1.2, 4.1, 4.2 et R24) ─────────────────────────────────────────────
+// Faux : rien n'est dit du mois gratuit (rendu d'avant à l'identique). Passer à
+// true seulement APRÈS CGV_VERSION (la version des conditions qui contient la
+// clause du mois gratuit) puis le secret de l'essai de create-stripe-checkout,
+// dans un même push avec les deux autres checkout.html et les trois
+// pricing.html (étape C14 de CONSOLES.md).
+// Le serveur reste le juge : le récapitulatif de la commande (plus bas) montre
+// ce qu'il a décidé, mois gratuit ou paiement le jour même, « déjà eu » compris
+// (`essai_refuse: "deja_utilise"` et `message`), avant tout départ vers Stripe.
+// Cet interrupteur ne sert plus qu'aux annonces du formulaire. Le retour du
+// paiement porte `essai=1`, posé par le serveur (comme `known=1`), jamais par la page.
+const ESSAI_SITE_EN_VENTE = true;
+
+// Décision D13 de Max (15/11/2026), levée pour le seul récapitulatif par la
+// décision du 19/11 : la page ne calcule aucune date du mois gratuit. Le
+// formulaire dit la durée seule ; la date de fin du mois gratuit n'apparaît que
+// dans les lignes du récapitulatif, écrites par le serveur (celle qu'il passe à
+// Stripe), puis sur la page de Stripe et dans l'e-mail de confirmation.
+const TEXTE_CASE_ESSAI = "Chiedo che il mio abbonamento inizi subito, prima della fine del periodo di recesso di 14 giorni. Se recedo durante questo periodo, pagherò la parte dell'abbonamento corrispondente ai giorni trascorsi dal mio primo pagamento: nulla, se sono ancora nel mese gratuito. Riconosco che perderò il diritto di recesso una volta che l'abbonamento sarà stato interamente eseguito.";
+// Décision D2 de Max (15/11) : une session avec le mois gratuit n'accepte que
+// la carte (create-stripe-checkout, `payment_method_types: ["card"]`). La
+// ligne des moyens de paiement le dit dès que la page annonce le mois gratuit,
+// ou que le serveur le donne (L221-14 : moyens dits dès le début de la commande).
+const TEXTE_MOYENS_ESSAI = ' Con il mese gratuito: solo carta di credito o di debito (Apple Pay e Google Pay inclusi).';
+// L'aide de la case d'accès immédiat avec le mois gratuit (revue du 19/11 : l'Elite s'ouvre quand la
+// carte est enregistrée, pas au clic sur notre bouton).
+const TEXTE_AIDE_ESSAI = "Questa casella è necessaria per abbonarti online: con il mese gratuito, Elite si attiva appena la tua carta è registrata.";
+// Revue du 19/11 : la case d'accès immédiat dans sa variante du mois gratuit (texte et aide), décochée.
+function montrerCaseEssai() {
+  document.getElementById('acces-immediat-texte').textContent = TEXTE_CASE_ESSAI;
+  document.getElementById('acces-immediat-aide').textContent = TEXTE_AIDE_ESSAI;
+  const caseAcces = document.getElementById('acces-immediat');
+  if (caseAcces) caseAcces.checked = false;
+  direMoyensEssai();
+  majBoutonAcces();
+}
+function direMoyensEssai() {
+  const el = document.getElementById('moyens-essai');
+  if (el) el.textContent = TEXTE_MOYENS_ESSAI;
+}
+
+function renderPackages() {
+  const list = document.getElementById('package-list');
+  const monthlyCard = PRICE_ELITE ? (ESSAI_SITE_EN_VENTE ? `
+    <div class="pkg-card" data-price="${PRICE_ELITE}" data-plan="elite" onclick="selectPackage(this)">
+      <div class="pkg-label">Mensile</div>
+      <div class="pkg-name">Linceya Elite</div>
+      <div class="pkg-price">${montant(MONTANT_MENSUEL)}<span class="period">al mese</span></div>
+      <div class="pkg-essai">1 mese gratis, poi ${montant(MONTANT_MENSUEL)} al mese</div>
+      <div class="pkg-note">${montant(0)} oggi. Primo pagamento di ${montant(MONTANT_MENSUEL)} alla fine del mese gratuito, salvo disdetta prima. Poi senza vincoli.</div>
+      <div class="pkg-save">2 analisi video durante il mese gratuito, poi 4 al mese</div>
+    </div>
+  ` : `
+    <div class="pkg-card" data-price="${PRICE_ELITE}" data-plan="elite" onclick="selectPackage(this)">
+      <div class="pkg-label">Mensile</div>
+      <div class="pkg-name">Linceya Elite</div>
+      <div class="pkg-price">${montant(MONTANT_MENSUEL)}<span class="period">al mese</span></div>
+      <div class="pkg-note">Senza vincoli, puoi disdire in qualsiasi momento.</div>
+      <div class="pkg-save">4 analisi video IA al mese</div>
+    </div>
+  `) : '';
+  const annualCard = PRICE_ELITE_ANNUAL ? (ESSAI_SITE_EN_VENTE ? `
+    <div class="pkg-card" data-price="${PRICE_ELITE_ANNUAL}" data-plan="elite_annual" onclick="selectPackage(this)">
+      <div class="pkg-label">Annuale</div>
+      <div class="pkg-name">Linceya Elite</div>
+      <div class="pkg-price">${montant(MONTANT_ANNUEL)}<span class="period">all'anno</span></div>
+      <div class="pkg-essai">1 mese gratis, poi ${montant(MONTANT_ANNUEL)} all'anno</div>
+      <div class="pkg-note">${montant(0)} oggi. Primo pagamento di ${montant(MONTANT_ANNUEL)} alla fine del mese gratuito, per 12 mesi, salvo disdetta prima. Pari a ${montant(Math.floor(MONTANT_ANNUEL / 12 * 100) / 100)} al mese. Vincolo di 12 mesi da questo pagamento; puoi interrompere il rinnovo in qualsiasi momento.</div>
+      <div class="pkg-save">−${economieAnnuel()}% · 2 analisi video durante il mese gratuito, poi 4 al mese</div>
+    </div>
+  ` : `
+    <div class="pkg-card" data-price="${PRICE_ELITE_ANNUAL}" data-plan="elite_annual" onclick="selectPackage(this)">
+      <div class="pkg-label">Annuale</div>
+      <div class="pkg-name">Linceya Elite</div>
+      <div class="pkg-price">${montant(MONTANT_ANNUEL)}<span class="period">all'anno</span></div>
+      <div class="pkg-note">Pari a ${montant(Math.floor(MONTANT_ANNUEL / 12 * 100) / 100)} al mese. 12 mesi pagati in anticipo. Vincolo di 12 mesi; puoi interrompere il rinnovo in qualsiasi momento.</div>
+      <div class="pkg-save">−${economieAnnuel()}% · 4 analisi video IA al mese</div>
+    </div>
+  `) : '';
+  list.innerHTML = monthlyCard + annualCard;
+  // Deux formules : ?plan=elite_annual coche l'annuel, sinon le mensuel
+  // (comportement d'avant l'annuel). Une seule : elle est cochée d'office.
+  const voulu = new URLSearchParams(window.location.search).get('plan');
+  const cible = list.querySelector('.pkg-card[data-plan="' + (voulu === 'elite_annual' ? 'elite_annual' : 'elite') + '"]')
+    || list.querySelector('.pkg-card');
+  if (cible) {
+    cible.classList.add('selected');
+    selectedPriceId = cible.dataset.price;
+  }
+  if (monthlyCard && annualCard) {
+    document.getElementById('paywall-sub').textContent = "Mensile senza vincoli, o annuale pagato 12 mesi in anticipo.";
+    document.getElementById('paywall-renouvellement').textContent =
+      "Il tuo abbonamento si rinnova automaticamente, ogni mese o ogni anno a seconda del piano. Puoi disdirlo in qualsiasi momento: l'accesso resta attivo fino alla fine del periodo pagato.";
+  }
+  if (ESSAI_SITE_EN_VENTE) {
+    document.getElementById('paywall-sub').textContent = monthlyCard && annualCard
+      ? "Primo abbonamento: 1 mese gratuito, carta richiesta. Poi, mensile senza vincoli, o annuale pagato 12 mesi in anticipo."
+      : "Primo abbonamento: 1 mese gratuito, carta richiesta. Poi, abbonamento a pagamento, che puoi disdire in qualsiasi momento.";
+    document.getElementById('paywall-renouvellement').textContent =
+      "Alla fine del mese gratuito, il tuo abbonamento diventa a pagamento automaticamente, poi si rinnova "
+      + (monthlyCard && annualCard ? "ogni mese o ogni anno a seconda del piano" : "ogni mese")
+      + ". La data esatta del primo pagamento compare al passaggio successivo, nel riepilogo del tuo ordine, poi nella pagina di Stripe e nell'email di conferma. "
+      + "Disdici online prima della fine del mese gratuito: non paghi nulla. Un solo mese gratuito per persona.";
+    document.getElementById('acces-immediat-texte').textContent = TEXTE_CASE_ESSAI;
+    document.getElementById('acces-immediat-aide').textContent = TEXTE_AIDE_ESSAI;
+    document.getElementById('side-quota').textContent = '2 analisi video durante il mese gratuito, poi 4 al mese';
+    direMoyensEssai();
+  }
+  // Aucune offre (identifiants pas encore remplis) : rien à acheter.
+  document.getElementById('buy-btn').disabled = !cible;
+  majBoutonAcces();
+  document.getElementById('loading').style.display = 'none';
+  document.getElementById('packages').style.display = 'block';
+  if (!cible) showError("Il pagamento online non è disponibile per il momento. Puoi abbonarti dall'app.");
+}
+
+
+function selectPackage(card) {
+  selectedPriceId = card.dataset.price;
+  document.querySelectorAll('.pkg-card').forEach(c => c.classList.remove('selected'));
+  card.classList.add('selected');
+}
+
+// Demande d'accès immédiat (L221-25) : la case est nécessaire pour souscrire en ligne. Le
+// serveur la redemande (`acces_immediat` doit valoir exactement true) et répond
+// 400 `acces_immediat_requis` sinon.
+const TEXTE_CASE_REQUISE = "Spunta la casella di accesso immediato per continuare.";
+const TEXTE_ACCES_REQUIS = "Per abbonarti online, spunta la casella che chiede che l'abbonamento inizi subito.";
+
+function caseAccesCochee() {
+  const caseAcces = document.getElementById('acces-immediat');
+  return !!(caseAcces && caseAcces.checked);
+}
+
+// « Vérifier ma commande » grisé tant que la case n'est pas cochée (aria-disabled : il reste cliquable
+// pour dire pourquoi). `disabled` reste réservé à « aucune offre » et à l'envoi en cours.
+function majBoutonAcces() {
+  const btn = document.getElementById('buy-btn');
+  const bloc = document.getElementById('acces-immediat-bloc');
+  const cochee = caseAccesCochee();
+  btn.setAttribute('aria-disabled', cochee ? 'false' : 'true');
+  if (bloc) {
+    bloc.classList.toggle('coche', cochee);
+    if (cochee) bloc.classList.remove('en-erreur');
+  }
+}
+
+function demanderCaseAcces(message) {
+  showError(message);
+  const bloc = document.getElementById('acces-immediat-bloc');
+  if (bloc) bloc.classList.add('en-erreur');
+  const caseAcces = document.getElementById('acces-immediat');
+  if (caseAcces) caseAcces.focus();
+}
+
+// ── Récapitulatif de la commande (plan B de C9, décision de Max du 19/11/2026) ──
+// Toute commande du site, avec ou sans mois gratuit, passe par notre récapitulatif :
+//   1. « Vérifier ma commande » demande le récapitulatif au serveur
+//      (`etape: "recapitulatif"`) : aucune session Stripe n'est créée ;
+//   2. la page montre les lignes ÉCRITES par le serveur (formule, prix TTC, période,
+//      engagement, moyens de paiement, mois gratuit et sa date de fin s'il s'applique),
+//      insérées telles quelles (textContent) : elle ne calcule aucune date ; puis la
+//      case des conditions de vente, jamais cochée d'avance ;
+//   3. seul « Commander avec obligation de paiement » envoie le jeton du récapitulatif
+//      (`etape: "commande"`) : le serveur crée alors la session Stripe et la page
+//      l'ouvre. La page de Stripe ne fait plus que le paiement.
+// Jeton expiré, changé, déjà servi ou pas valable : la page redemande tout de suite un
+// récapitulatif, le montre avec le message du serveur et attend un nouveau clic
+// (jamais Stripe sans ce clic).
+const TEXTE_EMAIL_INVALIDE = 'Inserisci un indirizzo email valido.';
+const TEXTE_ERREUR = 'Si è verificato un errore. Riprova.';
+const TEXTE_VERIFIER = 'Verifica il tuo ordine →';
+const TEXTE_PREPARATION = 'Preparazione del riepilogo…';
+const TEXTE_COMMANDER = 'Ordine con obbligo di pagare';
+const TEXTE_REDIRECTION = 'Reindirizzamento al pagamento…';
+const TEXTE_CGV_REQUISES = 'Per ordinare, spunta la casella che accetta le condizioni generali di vendita.';
+// Lot IT4 (décision Q7 de Max) : la seconde case, celle de l'art. 1341 du codice civile ; le
+// serveur l'exige d'une commande en italien (`approbation_specifique` doit valoir exactement true,
+// sinon 400 `approbation_requise`, même texte).
+const TEXTE_APPROBATION_REQUISE = 'Per ordinare, spunta anche la casella che approva specificamente il passaggio automatico al pagamento e il rinnovo automatico.';
+// Les libellés des lignes du serveur (textes.ts, LIBELLES.it), au mot près.
+const LIBELLE_ADRESSE = 'Indirizzo e-mail';
+const LIBELLE_ACCES = 'Accesso immediato';
+const TEXTE_ACCES_DEMANDE = 'Richiesto, con la casella spuntata al passaggio precedente:';
+// Refus du jeton à la commande : un nouveau récapitulatif, montré avant tout nouveau clic.
+const REFUS_A_RENOUVELER = ['recapitulatif_expire', 'recapitulatif_change', 'recapitulatif_utilise', 'recapitulatif_invalide'];
+// Revue du 19/11 : la case cochée n'était pas la variante du mois gratuit que le serveur accorde.
+const TEXTE_CASE_ESSAI_A_COCHER = "Il mese gratuito si applica al tuo ordine: leggi la casella di richiesta di accesso immediato, che è cambiata, poi spuntala di nuovo.";
+// Revue du 19/11 : panne à la commande (le jeton a peut-être servi) : un nouveau récapitulatif.
+const TEXTE_ERREUR_RECAP = "Si è verificato un errore. Ecco un nuovo riepilogo: verificalo, poi ordina di nuovo.";
+
+// Le récapitulatif affiché : { jeton, prix, plan, email, acces } (acces : le texte exact
+// de la case d'accès immédiat que la personne a cochée).
+let recapEnCours = null;
+// Vrai quand l'affichage du récapitulatif a ajouté « #recapitulatif » à l'historique :
+// le bouton Retour du navigateur fait alors « Modifica il tuo ordine ».
+let recapDansHistorique = false;
+
+function planDuPrix(prix) {
+  return PRICE_ELITE_ANNUAL && prix === PRICE_ELITE_ANNUAL ? 'elite_annual' : 'elite';
+}
+
+function annoncer(texte) {
+  const etat = document.getElementById('etat-commande');
+  if (etat) etat.textContent = texte;
+}
+
+function caseCgvCochee() {
+  const caseCgv = document.getElementById('cgv-acceptees');
+  return !!(caseCgv && caseCgv.checked);
+}
+
+// Lot IT4 : la case de l'art. 1341 du codice civile (jamais cochée d'avance).
+function caseApprobationCochee() {
+  const caseApprobation = document.getElementById('approbation-specifique');
+  return !!(caseApprobation && caseApprobation.checked);
+}
+
+// « Ordine » grisé tant que les DEUX cases (conditions, art. 1341) ne sont pas cochées
+// (aria-disabled : il reste cliquable pour dire pourquoi).
+function majBoutonCommande() {
+  const btn = document.getElementById('commande-btn');
+  const bloc = document.getElementById('cgv-bloc');
+  const blocApprobation = document.getElementById('approbation-bloc');
+  const cgv = caseCgvCochee();
+  const approbation = caseApprobationCochee();
+  btn.setAttribute('aria-disabled', cgv && approbation ? 'false' : 'true');
+  bloc.classList.toggle('coche', cgv);
+  if (cgv) bloc.classList.remove('en-erreur');
+  blocApprobation.classList.toggle('coche', approbation);
+  if (approbation) blocApprobation.classList.remove('en-erreur');
+}
+
+function montrerAlerteRecap(message) {
+  const alerte = document.getElementById('recap-alerte');
+  alerte.textContent = message || '';
+  alerte.hidden = !message;
+}
+
+// Le message sous la case des conditions (lu par un lecteur d'écran : role="alert").
+function montrerErreurCgv(message) {
+  const erreur = document.getElementById('cgv-erreur');
+  erreur.textContent = message || '';
+  erreur.hidden = !message;
+}
+
+function demanderCaseCgv(message) {
+  montrerErreurCgv(message);
+  document.getElementById('cgv-bloc').classList.add('en-erreur');
+  document.getElementById('cgv-acceptees').focus();
+}
+
+// Le message sous la case de l'art. 1341 (role="alert"), comme celui des conditions.
+function montrerErreurApprobation(message) {
+  const erreur = document.getElementById('approbation-erreur');
+  erreur.textContent = message || '';
+  erreur.hidden = !message;
+}
+
+function demanderCaseApprobation(message) {
+  montrerErreurApprobation(message);
+  document.getElementById('approbation-bloc').classList.add('en-erreur');
+  document.getElementById('approbation-specifique').focus();
+}
+
+async function handlePurchase() {
+  if (!selectedPriceId || document.getElementById('buy-btn').disabled) return;
+  const emailInput = document.getElementById('checkout-email');
+  const email = (emailInput.value || '').trim();
+  const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  if (!emailValid) {
+    showError(TEXTE_EMAIL_INVALIDE);
+    emailInput.focus();
+    return;
+  }
+  if (!caseAccesCochee()) {
+    demanderCaseAcces(TEXTE_CASE_REQUISE);
+    return;
+  }
+  hideError();
+  const texteCase = document.getElementById('acces-immediat-texte').textContent;
+  await demanderRecapitulatif({ prix: selectedPriceId, email: email, acces: texteCase }, '');
+}
+
+// Le récapitulatif lisible : des lignes et un jeton. Une réponse sans eux (fonction
+// d'avant, passerelle) n'ouvre jamais Stripe : la page le dit et ne va nulle part.
+function recapitulatifLisible(data) {
+  return !!(data && data.recapitulatif && typeof data.recapitulatif === 'object'
+    && Array.isArray(data.recapitulatif.lignes)
+    && typeof data.jeton === 'string' && data.jeton.length > 0);
+}
+
+// Demande le récapitulatif au serveur (aucune session Stripe), puis l'affiche.
+// [alerte] : le message du serveur à montrer au-dessus (récapitulatif renouvelé).
+async function demanderRecapitulatif(demande, alerte) {
+  const btn = document.getElementById('buy-btn');
+  btn.disabled = true;
+  btn.innerHTML = '<span>' + TEXTE_PREPARATION + '</span>';
+  annoncer(TEXTE_PREPARATION);
+  let data = {};
+  let ok = false;
+  try {
+    const res = await fetch(EDGE_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        etape: 'recapitulatif',
+        price_id: demande.prix,
+        locale: STRIPE_LOCALE,
+        customer_email: demande.email,
+        acces_immediat: true,
+      }),
+    });
+    // Une réponse qui n'est pas du JSON (passerelle) retombe sur le message générique.
+    data = await res.json().catch(() => ({}));
+    ok = res.ok;
+  } catch (e) {
+    console.error('Recapitulatif error:', e);
+  }
+  btn.disabled = false;
+  btn.innerHTML = '<span>' + TEXTE_VERIFIER + '</span>';
+  annoncer('');
+  if (ok && recapitulatifLisible(data)) {
+    afficherRecapitulatif(data, demande, alerte);
+    return;
+  }
+  // Refus ou panne : retour au formulaire, avec le message du serveur s'il en donne un.
+  afficherFormulaire(true);
+  const message = data && typeof data.error === 'string' && data.error ? data.error : TEXTE_ERREUR;
+  if (data && data.code === 'acces_immediat_requis') {
+    demanderCaseAcces(message);
+    return;
+  }
+  showError(message);
+  if (data && data.code === 'email_invalide') document.getElementById('checkout-email').focus();
+}
+
+function ajouterLigne(liste, libelle, valeur) {
+  const ligne = document.createElement('li');
+  ligne.className = 'recap-ligne';
+  if (libelle) {
+    const l = document.createElement('span');
+    l.className = 'recap-libelle';
+    l.textContent = libelle;
+    ligne.appendChild(l);
+  }
+  const v = document.createElement('span');
+  v.className = 'recap-valeur';
+  v.textContent = valeur;
+  ligne.appendChild(v);
+  liste.appendChild(ligne);
+}
+
+// Un texte du serveur, espaces insécables comprises, comparé à un libellé de la page.
+function memeTexte(a, b) {
+  const net = (s) => String(s).replace(/[  ]/g, ' ').trim();
+  return net(a) === net(b);
+}
+
+function afficherRecapitulatif(data, demande, alerte) {
+  const r = data.recapitulatif;
+  // Revue du 19/11 : le serveur accorde le mois gratuit, mais la case cochée était la variante sans
+  // lui (interrupteur de la page éteint, fenêtre de C14) : son texte ne disait pas « rien si je suis
+  // encore dans mon mois gratuit ». La page montre la variante du mois gratuit, la décoche et la
+  // redemande (une nouvelle demande expresse), avant tout récapitulatif.
+  if (r.essai === true && demande.acces !== TEXTE_CASE_ESSAI) {
+    afficherFormulaire(true);
+    montrerCaseEssai();
+    demanderCaseAcces(TEXTE_CASE_ESSAI_A_COCHER);
+    return;
+  }
+  recapEnCours = { jeton: data.jeton, prix: demande.prix, plan: planDuPrix(demande.prix), email: demande.email, acces: demande.acces };
+  if (r.essai === true) direMoyensEssai();
+
+  // Les lignes du serveur, telles quelles ; l'adresse (que le serveur ne renvoie pas) et
+  // la case d'accès immédiat (le texte exact de la case cochée) sont écrites par la page, à la place
+  // de la ligne du serveur qui les annonce, sinon à la fin.
+  const liste = document.getElementById('recap-lignes');
+  while (liste.firstChild) liste.removeChild(liste.firstChild);
+  let adresseMise = false;
+  let accesMis = false;
+  for (const ligne of r.lignes) {
+    if (!ligne || typeof ligne !== 'object') continue;
+    const cle = typeof ligne.cle === 'string' ? ligne.cle : '';
+    const libelle = typeof ligne.libelle === 'string' ? ligne.libelle : '';
+    const valeur = typeof ligne.valeur === 'string' ? ligne.valeur : '';
+    if (cle === 'adresse' || memeTexte(libelle, LIBELLE_ADRESSE)) {
+      if (!adresseMise) ajouterLigne(liste, libelle || LIBELLE_ADRESSE, demande.email);
+      adresseMise = true;
+      continue;
+    }
+    if (cle === 'acces' || memeTexte(libelle, LIBELLE_ACCES)) {
+      if (!accesMis) ajouterLigne(liste, libelle || LIBELLE_ACCES, (valeur.trim() || TEXTE_ACCES_DEMANDE) + ' ' + demande.acces);
+      accesMis = true;
+      continue;
+    }
+    if (!libelle && !valeur) continue;
+    ajouterLigne(liste, libelle, valeur);
+  }
+  if (!adresseMise) ajouterLigne(liste, LIBELLE_ADRESSE, demande.email);
+  if (!accesMis) ajouterLigne(liste, LIBELLE_ACCES, TEXTE_ACCES_DEMANDE + ' ' + demande.acces);
+
+  // « Déjà eu » : le message du serveur, s'il n'est pas déjà dans les lignes.
+  const source = r.essai_refuse !== undefined ? r : data;
+  const dejaEu = source.essai_refuse === 'deja_utilise' && typeof source.message === 'string' ? source.message : '';
+  const dejaDansLignes = dejaEu && r.lignes.some((l) => l && (memeTexte(l.valeur || '', dejaEu) || memeTexte(l.libelle || '', dejaEu)));
+  const annonce = document.getElementById('recap-annonce');
+  annonce.textContent = dejaDansLignes ? '' : dejaEu;
+  annonce.hidden = !annonce.textContent;
+
+  const version = document.getElementById('cgv-version');
+  version.textContent = typeof r.cgv_version_ecrite === 'string' ? r.cgv_version_ecrite : '';
+  version.hidden = !version.textContent;
+  document.getElementById('recap-avant-commande').textContent = typeof r.avant_commande === 'string' ? r.avant_commande : '';
+
+  // Un nouveau récapitulatif, un nouvel accord : la case des conditions et celle de
+  // l'art. 1341 repartent décochées.
+  const caseCgv = document.getElementById('cgv-acceptees');
+  caseCgv.checked = false;
+  document.getElementById('cgv-bloc').classList.remove('en-erreur');
+  document.getElementById('approbation-specifique').checked = false;
+  document.getElementById('approbation-bloc').classList.remove('en-erreur');
+  const btn = document.getElementById('commande-btn');
+  btn.disabled = false;
+  btn.innerHTML = '<span>' + TEXTE_COMMANDER + '</span>';
+  document.getElementById('modifier-btn').disabled = false;
+  majBoutonCommande();
+  montrerErreurCgv('');
+  montrerErreurApprobation('');
+  montrerAlerteRecap(alerte);
+
+  document.getElementById('commande-formulaire').hidden = true;
+  const section = document.getElementById('recapitulatif');
+  section.hidden = false;
+  if (!recapDansHistorique) {
+    try {
+      window.history.pushState({ recapitulatif: true }, '', '#recapitulatif');
+      recapDansHistorique = true;
+    } catch (_) {}
+  }
+  annoncer('');
+  try { section.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (_) {}
+  if (alerte) document.getElementById('recap-alerte').focus();
+  else document.getElementById('recap-titre').focus();
+}
+
+// Le seul départ vers Stripe : le jeton du récapitulatif affiché, après le clic.
+async function commander() {
+  const btn = document.getElementById('commande-btn');
+  if (!recapEnCours || btn.disabled) return;
+  if (!caseCgvCochee()) {
+    demanderCaseCgv(TEXTE_CGV_REQUISES);
+    return;
+  }
+  if (!caseApprobationCochee()) {
+    demanderCaseApprobation(TEXTE_APPROBATION_REQUISE);
+    return;
+  }
+  const recap = recapEnCours;
+  btn.disabled = true;
+  btn.innerHTML = '<span>' + TEXTE_REDIRECTION + '</span>';
+  document.getElementById('modifier-btn').disabled = true;
+  montrerErreurCgv('');
+  montrerErreurApprobation('');
+  montrerAlerteRecap('');
+  annoncer(TEXTE_REDIRECTION);
+
+  // GA4 conversion : on tracke le begin_checkout avant la redirection Stripe.
+  // elite_annual, jamais « annual » (l'ancien Premium annuel).
+  try {
+    if (window.linceyaTrack) window.linceyaTrack.checkoutClick(recap.plan);
+  } catch (_) {}
+
+  let data = {};
+  let ok = false;
+  try {
+    const res = await fetch(EDGE_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        etape: 'commande',
+        jeton: recap.jeton,
+        price_id: recap.prix,
+        locale: STRIPE_LOCALE,
+        customer_email: recap.email,
+        acces_immediat: true,
+        cgv_acceptees: true,
+        approbation_specifique: true,
+        success_url: SUCCESS_URL + '&plan=' + recap.plan,
+        cancel_url: CANCEL_URL,
+      }),
+    });
+    data = await res.json().catch(() => ({}));
+    ok = res.ok;
+  } catch (e) {
+    console.error('Purchase error:', e);
+  }
+  // Retour du navigateur pendant l'envoi : ce récapitulatif n'est plus affiché.
+  if (recapEnCours !== recap) return;
+  if (ok && data && typeof data.url === 'string' && /^https:\/\//.test(data.url)) {
+    window.location.href = data.url;
+    return;
+  }
+  // Si le backend a renvoyé un message (ex : « Questa e-mail ha già un abbonamento… »,
+  // ou 409 `langue_indisponible`), on l'affiche tel quel. Sinon, le message générique.
+  const message = data && typeof data.error === 'string' && data.error ? data.error : TEXTE_ERREUR;
+  if (data && REFUS_A_RENOUVELER.indexOf(data.code) >= 0) {
+    recapEnCours = null;
+    await demanderRecapitulatif({ prix: recap.prix, email: recap.email, acces: recap.acces }, message);
+    return;
+  }
+  // Revue du 19/11 : panne, réponse illisible ou sans adresse de Stripe (aucun code du serveur) : le
+  // jeton a peut-être déjà servi. Un nouveau récapitulatif est demandé tout de suite, montré avec un
+  // message, et un nouveau clic attendu (jamais un clic de plus sur un jeton déjà servi).
+  if (!data || typeof data.code !== 'string' || !data.code) {
+    recapEnCours = null;
+    await demanderRecapitulatif({ prix: recap.prix, email: recap.email, acces: recap.acces }, TEXTE_ERREUR_RECAP);
+    return;
+  }
+  btn.disabled = false;
+  btn.innerHTML = '<span>' + TEXTE_COMMANDER + '</span>';
+  document.getElementById('modifier-btn').disabled = false;
+  annoncer('');
+  if (data && data.code === 'cgv_requises') {
+    demanderCaseCgv(message);
+    return;
+  }
+  if (data && data.code === 'approbation_requise') {
+    demanderCaseApprobation(message);
+    return;
+  }
+  if (data && data.code === 'acces_immediat_requis') {
+    afficherFormulaire(true);
+    demanderCaseAcces(message);
+    return;
+  }
+  montrerAlerteRecap(message);
+  document.getElementById('recap-alerte').focus();
+}
+
+// Retour au formulaire, tel qu'il était : le récapitulatif affiché ne sert plus.
+// [direct] : retour décidé par la page (refus, panne), pas par le bouton Retour.
+function afficherFormulaire(direct) {
+  recapEnCours = null;
+  document.getElementById('recapitulatif').hidden = true;
+  document.getElementById('commande-formulaire').hidden = false;
+  const btn = document.getElementById('buy-btn');
+  btn.disabled = !selectedPriceId;
+  btn.innerHTML = '<span>' + TEXTE_VERIFIER + '</span>';
+  majBoutonAcces();
+  if (direct && recapDansHistorique) {
+    try { window.history.replaceState(null, '', window.location.pathname + window.location.search); } catch (_) {}
+    recapDansHistorique = false;
+  }
+}
+
+// « Modifier ma commande » : comme le bouton Retour du navigateur.
+function modifierCommande() {
+  if (document.getElementById('modifier-btn').disabled) return;
+  if (recapDansHistorique) {
+    try {
+      window.history.back();
+      return;
+    } catch (_) {}
+  }
+  afficherFormulaire(true);
+  document.getElementById('buy-btn').focus();
+}
+
+function showError(msg) {
+  const el = document.getElementById('error');
+  el.textContent = msg;
+  el.style.display = 'block';
+}
+function hideError() {
+  document.getElementById('error').style.display = 'none';
+}
+
+// Les pixels publicitaires ne sont chargés qu'après consentement marketing.
+// Or quand ce consentement vient de localStorage, cookies.js le restaure sans
+// émettre le moindre event : au DOMContentLoaded, window.ttq pouvait donc
+// encore être undefined et la conversion TikTok partait dans le vide.
+// On passe donc par la file d'attente de cookies.js, qui exécute tout de suite
+// si le marketing est déjà accordé et met en attente sinon. window.linceyaConsent
+// peut lui-même arriver après nous (scripts en defer) : on le sonde brièvement.
+function onMarketingConsent(fn) {
+  var fired = false;
+  function run() {
+    if (fired) return;   // la file peut être rejouée : on ne track qu'une fois
+    fired = true;
+    try { fn(); } catch (_) {}
+  }
+  var tries = 0;
+  (function waitForApi() {
+    if (window.linceyaConsent && window.linceyaConsent.onConsent) {
+      window.linceyaConsent.onConsent('marketing', run);
+    } else if (++tries <= 20) {
+      setTimeout(waitForApi, 100);   // 2 s max, puis on renonce
+    }
+  })();
+}
+
+// Conversion tracking sur la page de retour Stripe.
+// Le palier vient de ?plan=, ajouté au success_url juste avant le départ vers
+// Stripe : on connaît donc le montant réellement encaissé. L'ancien code
+// envoyait 9,99 € en dur, ce qui remontait un achat annuel dix fois trop bas
+// et un Élite quatre fois et demie trop bas.
+function trackPurchase() {
+  // `plan` est une API ajoutee en meme temps que ce bloc. Si un navigateur
+  // sert un analytics.js anterieur alors que ce HTML est deja a jour (fenetre
+  // de deploiement, revalidation ratee, proxy), l appel leverait et le
+  // `catch` plus bas avalerait l achat en silence : on perdrait la conversion
+  // ENTIERE la ou l ancien code remontait au moins un montant faux. On prefere
+  // alors une conversion comptee sans montant a une conversion invisible.
+  if (!window.linceyaTrack) return;
+  // Mois gratuit (repère `essai=1` posé par le serveur) : rien n'est encaissé.
+  // Jamais d'achat ni de montant : seulement « essai commencé », sans valeur.
+  // Le premier vrai paiement, un mois plus tard, n'est compté que par le
+  // serveur (MOIS_GRATUIT_PROPOSITION.md, 2.5 et R13).
+  const essaiRetour = new URLSearchParams(window.location.search).get('essai') === '1';
+  if (typeof window.linceyaTrack.plan !== 'function') {
+    try {
+      window.linceyaTrack.event(essaiRetour ? 'trial_start' : 'purchase', { currency: 'EUR' });
+    } catch (_) {}
+    return;
+  }
+  if (essaiRetour) {
+    try {
+      const info = window.linceyaTrack.plan(new URLSearchParams(window.location.search).get('plan'));
+      const key = 'linceya_purchase_tracked';
+      let txnId = null;
+      try { txnId = sessionStorage.getItem(key); } catch (_) {}
+      if (txnId) return;
+      txnId = 'web-essai-' + Date.now() + '-' + Math.random().toString(36).slice(2, 10);
+      window.linceyaTrack.event('trial_start', { transaction_id: txnId, currency: 'EUR', plan: info.key });
+      try { sessionStorage.setItem(key, txnId); } catch (_) {}
+      // Un analytics.js d'avant le mois gratuit ne connaît pas 'trial' : il
+      // en ferait un départ vers le paiement AVEC le prix. Rien dans ce cas.
+      if (window.linceyaTrack.trialConversion === true) {
+        onMarketingConsent(function() {
+          window.linceyaTrack.adConversion('trial', info, txnId);
+        });
+      }
+    } catch (_) {}
+    return;
+  }
+  try {
+    // Les montants et libellés vivent dans analytics.js (linceyaTrack.plan) :
+    // une seule table pour les trois langues, pas un prix recopié par page.
+    const info = window.linceyaTrack.plan(
+      new URLSearchParams(window.location.search).get('plan')
+    );
+
+    // Déduplication. Un rafraîchissement, un retour arrière ou une URL de
+    // succès partagée rejouait l'achat à chaque affichage. Garde-fou local
+    // pour la durée de l'onglet + transaction_id pour que GA4 déduplique
+    // aussi de son côté.
+    // L'identifiant est tiré au sort puis mémorisé : Stripe ne renvoie aucun
+    // identifiant de session dans l'URL de retour, et une clé déduite du seul
+    // plan serait commune à tous les acheteurs du même palier — GA4 les
+    // fusionnerait alors en un seul achat et effacerait du chiffre d'affaires.
+    // Cle UNIQUE, volontairement pas indexee sur le palier : une URL de
+    // succes rejouee sans ?plan= retombe sur le mensuel et aurait donc sa
+    // propre cle, ce qui laissait recompter un achat annuel a 9,99 €. On ne
+    // peut acheter qu une fois par session de toute facon.
+    const key = 'linceya_purchase_tracked';
+    let txnId = null;
+    try { txnId = sessionStorage.getItem(key); } catch (_) {}
+    if (txnId) return;   // déjà compté dans cet onglet
+    txnId = 'web-' + Date.now() + '-' + Math.random().toString(36).slice(2, 10);
+
+    // Schéma e-commerce GA4 : item_id / item_name / price / quantity. Avec
+    // id / name, la valeur était enregistrée mais l'article n'apparaissait
+    // pas dans les rapports Monétisation.
+    window.linceyaTrack.event('purchase', {
+      transaction_id: txnId,
+      currency: 'EUR',
+      value: info.value,
+      items: [{
+        item_id: info.contentId,
+        item_name: info.label,
+        price: info.value,
+        quantity: 1
+      }]
+    });
+
+    // Verrou pose APRES l envoi, jamais avant : si l emission echouait
+    // (facade en erreur, gtag remplace par une extension), une cle deja
+    // ecrite aurait rendu cet achat definitivement irrecuperable pour
+    // l onglet, rechargement compris.
+    try { sessionStorage.setItem(key, txnId); } catch (_) {}
+
+    // Régies pub : on attend le consentement marketing plutôt que de tester
+    // les SDK à un instant où ils n'existent pas encore.
+    //
+    // La diffusion vit dans analytics.js et non ici. Cette page décrivait
+    // auparavant la même vente en deux dialectes, et les trois checkout.html
+    // en faisaient autant : ajouter une régie imposait de rouvrir les trois
+    // fichiers et d'y répéter le même montant. Désormais une seule ligne, et
+    // chaque régie absente reste simplement muette.
+    onMarketingConsent(function() {
+      window.linceyaTrack.adConversion('purchase', info, txnId);
+    });
+  } catch (_) {}
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  const caseAcces = document.getElementById('acces-immediat');
+  if (caseAcces) {
+    caseAcces.addEventListener('change', () => {
+      majBoutonAcces();
+      if (caseAcces.checked) hideError();
+    });
+  }
+  const caseCgv = document.getElementById('cgv-acceptees');
+  if (caseCgv) {
+    caseCgv.addEventListener('change', () => {
+      majBoutonCommande();
+      if (caseCgv.checked) montrerErreurCgv('');
+    });
+  }
+  const caseApprobation = document.getElementById('approbation-specifique');
+  if (caseApprobation) {
+    caseApprobation.addEventListener('change', () => {
+      majBoutonCommande();
+      if (caseApprobation.checked) montrerErreurApprobation('');
+    });
+  }
+  // Un récapitulatif ne survit pas à un rechargement : la page repart du formulaire.
+  if (window.location.hash === '#recapitulatif') {
+    try { window.history.replaceState(null, '', window.location.pathname + window.location.search); } catch (_) {}
+  }
+  // Bouton Retour du navigateur sur le récapitulatif : « Modifica il tuo ordine ».
+  window.addEventListener('popstate', () => {
+    recapDansHistorique = false;
+    if (!document.getElementById('recapitulatif').hidden) {
+      afficherFormulaire(false);
+      document.getElementById('buy-btn').focus();
+    }
+  });
+  // Retour depuis Stripe par le bouton Retour (page gardée en mémoire) : le bouton
+  // redevient utilisable (le jeton a servi : un nouveau clic donne un nouveau récapitulatif).
+  window.addEventListener('pageshow', (e) => {
+    if (!e || !e.persisted || !recapEnCours) return;
+    const btn = document.getElementById('commande-btn');
+    btn.disabled = false;
+    btn.innerHTML = '<span>' + TEXTE_COMMANDER + '</span>';
+    document.getElementById('modifier-btn').disabled = false;
+    annoncer('');
+  });
+  renderPackages();
+  // Si l'URL contient ?success=1, afficher le block de succès et masquer
+  // le bloc pricing qui n'a plus d'utilité post-paiement (sinon il reste
+  // visible sous le "BENVENUTO" sur mobile, confus pour l'user).
+  if (new URLSearchParams(window.location.search).get('success') === '1') {
+    document.getElementById('packages').style.display = 'none';
+    document.getElementById('success').style.display = 'block';
+    document.getElementById('checkout-info').style.display = 'none';
+    const cadreSucces = document.getElementById('checkout-info').parentNode;
+    if (cadreSucces && cadreSucces.classList) cadreSucces.classList.add('checkout-succes');
+
+    // essai=1 : posé par le serveur quand la session commence par le mois
+    // gratuit. Aucune date ici (D13) : elle est dans l'e-mail de confirmation.
+    const connuRetour = new URLSearchParams(window.location.search).get('known') === '1';
+    if (new URLSearchParams(window.location.search).get('essai') === '1') {
+      const subEl = document.getElementById('success-sub');
+      if (subEl) subEl.innerHTML = '<strong>Il tuo mese gratuito è iniziato.</strong> '
+        + "La sua data di fine è nell'email di conferma: il tuo primo pagamento avverrà quel giorno, salvo disdetta prima. "
+        + (connuRetour
+          ? "Accedi semplicemente all'app con questo indirizzo: non devi fare altro."
+          : "Se hai già un account Linceya con questo indirizzo, accedi semplicemente all'app: non devi fare altro. Altrimenti, riceverai un codice di attivazione di 6 cifre: scarica l'app, tocca «I have an activation code» nella schermata di accesso (per ora l'app è in inglese) e inseriscilo.");
+      const contratEl = document.getElementById('success-contrat');
+      if (contratEl) contratEl.innerHTML = 'Ti inviamo via email la conferma del tuo abbonamento, con le tue condizioni di vendita. '
+        + 'Per non pagare nulla, disdici prima della fine del mese gratuito: <a href="https://linceya.com/it/cancel-subscription.html">Disdici il tuo contratto</a>. '
+        + 'Hai anche 14 giorni per recedere dal contratto: <a href="https://linceya.com/it/withdraw.html">Recedere dal contratto qui</a>.';
+    } else
+    // known=1 : le serveur a confirme qu un compte existe pour cette
+    // adresse. Aucun code d activation ne sera envoye — inutile d en
+    // faire attendre un.
+    if (connuRetour) {
+      const subEl = document.getElementById('success-sub');
+      if (subEl) subEl.innerHTML = "<strong>Il tuo abbonamento è attivo.</strong> Accedi semplicemente all'app con questo indirizzo: non devi fare altro.";
+    }
+
+    trackPurchase();
+  }
+
+  // Scroll l'input email au-dessus du clavier iOS quand on le focus.
+  // Sans ça, le clavier mobile recouvre l'input et l'user ne voit pas
+  // ce qu'il tape. Délai 300ms = temps que le clavier ait fini son
+  // animation d'apparition sinon le scroll est annulé.
+  var emailInput = document.getElementById('checkout-email');
+  if (emailInput) {
+    emailInput.addEventListener('focus', function() {
+      setTimeout(function() {
+        emailInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }, 300);
+    });
+  }
+});
+</script>
+
+<script src="/cookies.js" defer></script>
+<script src="/analytics.js" defer></script>
+</body>
+</html>

@@ -15,6 +15,7 @@
 
     URL attendue : https://linceya.com/activate?email=X&code=Y
                    (où X = email du paiement Stripe, Y = code à 6 chiffres)
+                   + &lang=en|es|it depuis le lot IT4 (absent : la page en français)
 
     Comportement :
     1. À l'ouverture (sur mobile), on tente automatiquement d'ouvrir le scheme
@@ -371,6 +372,59 @@
       var params = new URLSearchParams(window.location.search);
       var email = (params.get('email') || '').trim();
       var code = (params.get('code') || '').trim();
+
+      // ── Langue (lot IT4, décision Q4 de Max du 22/12) ──────────────────
+      // Le mail du code (stripe-webhook, mail_activation.ts) est écrit dans la
+      // langue de la commande et ajoute `&lang=en|es|it` au lien ; absent, ou
+      // `fr` : la page française, telle quelle (le HTML ci-dessus n'est pas
+      // touché). Textes de confiance, posés comme sur welcome-premium.html.
+      // Le bouton de l'app est cité dans la langue où l'APP s'affiche : elle
+      // n'a pas d'italien avant R7, un Italien la voit en anglais.
+      var I18N = {
+        en: {
+          titre: 'Activate your Linceya Elite account',
+          eyebrow: '// Welcome',
+          h1: 'Linceya <span class="gold">Elite</span>',
+          subtitle: 'Your Elite subscription has started.<br/>Here is your activation code.',
+          erreur: 'Invalid activation link. Make sure you tapped the button in your email.',
+          libelleCode: 'Activation code',
+          bouton: 'Open in the app →',
+          aide: '<strong>App not opening?</strong><br/>Download Linceya, open the app, tap <em>“I have an activation code”</em> and enter the code above.'
+        },
+        es: {
+          titre: 'Activa tu cuenta Linceya Élite',
+          eyebrow: '// Bienvenida',
+          h1: 'Linceya <span class="gold">Élite</span>',
+          subtitle: 'Tu suscripción Élite ha empezado.<br/>Este es tu código de activación.',
+          erreur: 'Enlace de activación no válido. Comprueba que has pulsado el botón de tu correo.',
+          libelleCode: 'Código de activación',
+          bouton: 'Abrir en la app →',
+          aide: '<strong>¿La app no se abre?</strong><br/>Descarga Linceya, abre la app, pulsa <em>«Tengo un código de activación»</em> e introduce el código de arriba.'
+        },
+        it: {
+          titre: 'Attiva il tuo account Linceya Elite',
+          eyebrow: '// Benvenuto',
+          h1: 'Linceya <span class="gold">Elite</span>',
+          subtitle: 'Il tuo abbonamento Elite è iniziato.<br/>Ecco il tuo codice di attivazione.',
+          erreur: "Link di attivazione non valido. Verifica di aver toccato il pulsante della tua email.",
+          libelleCode: 'Codice di attivazione',
+          bouton: "Apri nell'app →",
+          aide: "<strong>L'app non si apre?</strong><br/>Scarica Linceya, apri l'app, tocca <em>«I have an activation code»</em> (per ora l'app è in inglese) e inserisci il codice qui sopra."
+        }
+      };
+      var langue = (params.get('lang') || '').trim().toLowerCase();
+      var t = I18N.hasOwnProperty(langue) ? I18N[langue] : null;
+      if (t) {
+        document.documentElement.lang = langue;
+        document.title = t.titre;
+        document.querySelector('.eyebrow').textContent = t.eyebrow;
+        document.querySelector('h1').innerHTML = t.h1;
+        document.querySelector('.subtitle').innerHTML = t.subtitle;
+        document.getElementById('error-block').textContent = t.erreur;
+        document.querySelector('.code-label').textContent = t.libelleCode;
+        document.getElementById('open-app').textContent = t.bouton;
+        document.querySelector('.help').innerHTML = t.aide;
+      }
 
       var codeDisplay = document.getElementById('code-display');
       var errorBlock = document.getElementById('error-block');
