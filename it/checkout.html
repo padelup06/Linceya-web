@@ -503,7 +503,7 @@ footer {
             <div class="hint" id="acces-immediat-aide">Questa casella è necessaria per abbonarti online: Elite si attiva appena il tuo pagamento è accettato.</div>
           </div>
           <button class="buy-btn" id="buy-btn" type="button" disabled aria-disabled="true" onclick="handlePurchase()"><span>Verifica il tuo ordine →</span></button>
-        <div class="paywall-moyens">Metodi di pagamento: carta di credito o di debito (Apple&nbsp;Pay, Google&nbsp;Pay e Link inclusi), Klarna e Amazon&nbsp;Pay.<span id="moyens-essai"></span></div>
+        <div class="paywall-moyens">Metodi di pagamento: carta di credito, di debito o prepagata (Apple&nbsp;Pay, Google&nbsp;Pay e Link inclusi), Klarna e Amazon&nbsp;Pay.<span id="moyens-essai"></span></div>
         <div class="paywall-terms">
           Si applicano le <a href="https://linceya.com/it/terms-of-sale.html" target="_blank" rel="noopener noreferrer">condizioni generali di vendita</a>: le accetterai nel riepilogo del tuo ordine, al passaggio successivo. Potrai recedere dal contratto entro 14 giorni: <a href="https://linceya.com/it/withdraw.html" target="_blank" rel="noopener noreferrer">Recedere dal contratto qui</a>.
           <span id="paywall-renouvellement">Il tuo abbonamento si rinnova automaticamente, ogni mese o ogni anno a seconda del piano. Puoi disdirlo in qualsiasi momento: l'accesso resta attivo fino alla fine del periodo pagato.</span>
@@ -662,7 +662,7 @@ const TEXTE_CASE_ESSAI = "Chiedo che il mio abbonamento inizi subito, prima dell
 // la carte (create-stripe-checkout, `payment_method_types: ["card"]`). La
 // ligne des moyens de paiement le dit dès que la page annonce le mois gratuit,
 // ou que le serveur le donne (L221-14 : moyens dits dès le début de la commande).
-const TEXTE_MOYENS_ESSAI = ' Con il mese gratuito: solo carta di credito o di debito (Apple Pay e Google Pay inclusi).';
+const TEXTE_MOYENS_ESSAI = ' Con il mese gratuito: solo carta di credito, di debito o prepagata (Apple Pay e Google Pay inclusi).';
 // L'aide de la case d'accès immédiat avec le mois gratuit (revue du 19/11 : l'Elite s'ouvre quand la
 // carte est enregistrée, pas au clic sur notre bouton).
 const TEXTE_AIDE_ESSAI = "Questa casella è necessaria per abbonarti online: con il mese gratuito, Elite si attiva appena la tua carta è registrata.";
