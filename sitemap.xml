@@ -52,34 +52,49 @@
 
   <url>
     <loc>https://linceya.com/blog/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/" />
   </url>
 
   <url>
     <loc>https://linceya.com/en/blog/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/" />
   </url>
 
   <url>
     <loc>https://linceya.com/es/blog/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/" />
   </url>
 
@@ -139,6 +154,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-coach-app-analyze-your-game.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/aplicacion-coach-de-padel-analiza-juego-profesional.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/application-coach-padel-analyser-son-jeu.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/app-coach-di-padel-analizzare-il-tuo-gioco-come-un-pro.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/application-coach-padel-analyser-son-jeu.html" />
   </url>
 
@@ -150,6 +166,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/ball-in-corner-angle-padel-rule.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/bote-en-el-angulo-padel-regla.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/balle-dans-langle-padel-regle.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/palla-nell-angolo-nel-padel-cosa-dice-davvero-il-regolamento.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/balle-dans-langle-padel-regle.html" />
   </url>
 
@@ -161,6 +178,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-coach-do-you-need-one.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/entrenador-de-padel-necesitas-uno-para-mejorar.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/coach-de-padel-faut-il-vraiment-pour-progresser.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/maestro-di-padel-ne-hai-davvero-bisogno-per-migliorare.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/coach-de-padel-faut-il-vraiment-pour-progresser.html" />
   </url>
 
@@ -172,6 +190,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-much-does-padel-coach-cost.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuanto-cuesta-entrenador-padel-precios-alternativas.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-coute-coach-padel-tarifs-alternatives.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanto-costa-un-maestro-di-padel-tariffe-e-alternative.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-coute-coach-padel-tarifs-alternatives.html" />
   </url>
 
@@ -183,6 +202,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-much-does-padel-cost.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuanto-cuesta-padel-precio-hora-pala-pista-licencia.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-coute-padel-prix-heure-raquette-terrain-licence.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanto-costa-il-padel-prezzo-all-ora-racchetta-campo.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-coute-padel-prix-heure-raquette-terrain-licence.html" />
   </url>
 
@@ -194,6 +214,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-many-calories-does-padel-burn.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuantas-calorias-se-queman-jugando-al-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-de-calories-brule-t-on-en-jouant-au-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quante-calorie-si-bruciano-giocando-a-padel.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-de-calories-brule-t-on-en-jouant-au-padel.html" />
   </url>
 
@@ -205,6 +226,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-many-players-on-a-padel-court.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuantos-jugadores-hay-en-una-pista-de-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-de-joueurs-terrain-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanti-giocatori-ci-sono-in-un-campo-da-padel-la-risposta.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-de-joueurs-terrain-padel.html" />
   </url>
 
@@ -216,6 +238,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-many-bounces-are-allowed-in-padel.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuantos-botes-se-permiten-en-el-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-de-rebonds-autorises-au-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanti-rimbalzi-sono-consentiti-nel-padel-la-regola-spiegata.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-de-rebonds-autorises-au-padel.html" />
   </url>
 
@@ -227,6 +250,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-many-sets-to-win-a-padel-match.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuantos-sets-ganar-partido-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-de-sets-pour-gagner-un-match-de-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanti-set-servono-per-vincere-una-partita-di-padel.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-de-sets-pour-gagner-un-match-de-padel.html" />
   </url>
 
@@ -238,6 +262,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-play-padel-well-complete-guide-improve.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-jugar-bien-al-padel-guia-completa.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-bien-jouer-au-padel-guide-complet.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-giocare-bene-a-padel-la-guida-per-migliorare.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-bien-jouer-au-padel-guide-complet.html" />
   </url>
 
@@ -249,6 +274,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-choose-a-padel-racket.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-elegir-una-pala-de-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-choisir-raquette-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-scegliere-la-racchetta-da-padel-la-guida-completa.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-choisir-raquette-padel.html" />
   </url>
 
@@ -260,6 +286,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-keep-score-in-padel-scoring-system-explained.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-se-cuentan-los-puntos-en-el-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-compter-les-points-au-padel-score.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-si-contano-i-punti-nel-padel-il-sistema-di-punteggio.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-compter-les-points-au-padel-score.html" />
   </url>
 
@@ -271,6 +298,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-be-more-consistent-in-padel.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/errores-no-forzados-padel-como-reducirlos.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-faire-moins-de-fautes-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-fare-meno-errori-a-padel-il-metodo.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-faire-moins-de-fautes-padel.html" />
   </url>
 
@@ -282,6 +310,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-read-and-anticipate-your-opponent-s-shots-in-padel.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-leer-y-anticipar-los-golpes-de-tu-rival-en-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-lire-et-anticiper-les-coups-de-son-adversaire-au-pad.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-leggere-e-anticipare-i-colpi-dell-avversario-a-padel.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-lire-et-anticiper-les-coups-de-son-adversaire-au-pad.html" />
   </url>
 
@@ -293,6 +322,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-improve-at-padel-10-concrete-tips.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-mejorar-en-el-padel-10-claves.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-progresser-au-padel-10-leviers-concrets.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-migliorare-a-padel-10-leve-concrete-e-misurabili.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-progresser-au-padel-10-leviers-concrets.html" />
   </url>
 
@@ -304,6 +334,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-hold-a-padel-racket-essential-grips.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-agarrar-la-pala-de-padel-empunaduras-esenciales.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-tenir-sa-raquette-de-padel-prises-essentielles.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-impugnare-la-racchetta-da-padel-le-impugnature.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-tenir-sa-raquette-de-padel-prises-essentielles.html" />
   </url>
 
@@ -315,6 +346,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/best-padel-rackets-2025-tested-compared.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/comparativa-palas-padel-2025-mejores-modelos.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comparatif-raquettes-padel-2025-meilleurs-modeles.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/confronto-racchette-da-padel-2025-i-migliori-modelli.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comparatif-raquettes-padel-2025-meilleurs-modeles.html" />
   </url>
 
@@ -326,6 +358,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-long-does-a-padel-match-last-on-average.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuanto-dura-de-media-un-partido-de-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/duree-match-padel-moyenne.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanto-dura-in-media-una-partita-di-padel.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/duree-match-padel-moyenne.html" />
   </url>
 
@@ -337,6 +370,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-equipment-buying-guide-2025.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/equipamiento-padel-guia-compra-2025.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/equipement-padel-guide-achat-2025.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/attrezzatura-padel-2025-racchetta-palline-scarpe.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/equipement-padel-guide-achat-2025.html" />
   </url>
 
@@ -348,6 +382,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/history-of-padel-origins-expansion-global-success.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/historia-del-padel-origenes-expansion-exito-mundial.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/histoire-du-padel-origines-expansion-succes-mondial.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/la-storia-del-padel-origini-espansione-e-successo-mondiale.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/histoire-du-padel-origines-expansion-succes-mondial.html" />
   </url>
 
@@ -359,6 +394,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/best-padel-racket-brands-2025.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/mejores-marcas-palas-padel-2025.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/marques-raquette-padel-2025.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/marchi-di-racchette-da-padel-da-preferire-nel-2025.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/marques-raquette-padel-2025.html" />
   </url>
 
@@ -370,6 +406,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/why-is-padel-almost-never-played-as-singles.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/por-que-el-padel-no-se-juega-individual.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-double-pourquoi-jamais-simple.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-in-doppio-perche-il-singolo-non-esiste-quasi.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-double-pourquoi-jamais-simple.html" />
   </url>
 
@@ -381,6 +418,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/playing-padel-in-the-rain-risks-adjustments.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/jugar-al-padel-bajo-la-lluvia-riesgos-adaptaciones.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-sous-la-pluie-risques-adaptations.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-sotto-la-pioggia-si-puo-giocare-rischi-e-adattamenti.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-sous-la-pluie-risques-adaptations.html" />
   </url>
 
@@ -392,6 +430,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-pickleball-differences-similarities.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-pickleball-diferencias-similitudes-cual-elegir.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-pickleball-differences-lequel-choisir.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-pickleball-differenze-e-quale-scegliere-nel-2026.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-pickleball-differences-lequel-choisir.html" />
   </url>
 
@@ -403,6 +442,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-squash-rules-intensity-accessibility.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-squash-reglas-intensidad-accesibilidad.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-squash-regles-intensite-accessibilite.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-squash-regole-intensita-e-accessibilita-a-confronto.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-squash-regles-intensite-accessibilite.html" />
   </url>
 
@@ -414,6 +454,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-tennis-which-burns-more-calories.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-tenis-cual-quema-mas-calorias.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-tennis-calories.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-tennis-quale-brucia-piu-calorie.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-tennis-calories.html" />
   </url>
 
@@ -425,6 +466,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-tennis-which-sport-should-you-choose.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-tenis-que-deporte-elegir.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-tennis-quel-sport-choisir-selon-profil.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-tennis-quale-sport-scegliere-in-base-al-tuo-profilo.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-tennis-quel-sport-choisir-selon-profil.html" />
   </url>
 
@@ -436,6 +478,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-tennis-squash-pickleball-differences.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-tenis-squash-pickleball-diferencias.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-tennis-squash-pickleball-differences.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-tennis-squash-pickleball-le-differenze.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-tennis-squash-pickleball-differences.html" />
   </url>
 
@@ -447,6 +490,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-positioning-where-to-stand-court-phase-of-play.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/colocacion-en-padel-donde-posicionarse-segun-fase-de-juego.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/placement-padel-positionnement-phases-de-jeu.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/posizionamento-padel-dove-stare-in-campo.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/placement-padel-positionnement-phases-de-jeu.html" />
   </url>
 
@@ -458,6 +502,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/why-is-padel-so-expensive-breaking-down-the-costs.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/por-que-el-padel-es-tan-caro-analisis-costes.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/pourquoi-le-padel-est-il-si-cher-decryptage-des-couts.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/perche-il-padel-costa-cosi-tanto-analisi-dei-costi.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/pourquoi-le-padel-est-il-si-cher-decryptage-des-couts.html" />
   </url>
 
@@ -469,6 +514,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/why-is-padel-called-padel-origin-of-the-name.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/por-que-el-padel-se-llama-asi-origen-del-nombre.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/pourquoi-padel-sappelle-ainsi-origine-du-nom.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/perche-il-padel-si-chiama-cosi-l-origine-del-nome.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/pourquoi-padel-sappelle-ainsi-origine-du-nom.html" />
   </url>
 
@@ -480,6 +526,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/why-is-padel-so-popular.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/por-que-el-padel-tiene-tanto-exito.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/pourquoi-padel-succes-boom-mondial.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/perche-il-padel-ha-cosi-tanto-successo-il-boom-mondiale.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/pourquoi-padel-succes-boom-mondial.html" />
   </url>
 
@@ -491,6 +538,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/cost-of-an-hour-of-padel-in-france.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/precio-hora-padel-francia.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/prix-heure-padel-france.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/prezzo-di-un-ora-di-padel-in-francia-cosa-aspettarsi.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/prix-heure-padel-france.html" />
   </url>
 
@@ -502,6 +550,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-racket-price-how-much-to-invest.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/precio-pala-padel-cuanto-invertir-segun-nivel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/prix-raquette-padel-combien-investir-niveau.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/prezzo-racchetta-padel-quanto-investire.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/prix-raquette-padel-combien-investir-niveau.html" />
   </url>
 
@@ -513,6 +562,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-training-plan-by-level.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/plan-entrenamiento-padel-segun-nivel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/programme-entrainement-padel-plan-par-niveau.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/programma-allenamento-padel-piano-per-livello.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/programme-entrainement-padel-plan-par-niveau.html" />
   </url>
 
@@ -524,6 +574,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-improve-at-padel-without-a-coach.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-mejorar-en-padel-sin-entrenador.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/progresser-padel-sans-coach-methode-complete.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/migliorare-a-padel-senza-maestro-il-metodo-completo.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/progresser-padel-sans-coach-methode-complete.html" />
   </url>
 
@@ -535,6 +586,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/when-to-replace-padel-racket-grip-balls.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuando-cambiar-pala-grip-bolas-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quand-changer-raquette-grip-balle-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quando-cambiare-racchetta-grip-o-palline-nel-padel.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quand-changer-raquette-grip-balle-padel.html" />
   </url>
 
@@ -546,6 +598,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/when-and-where-was-padel-invented.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuando-y-donde-se-creo-el-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quand-et-ou-le-padel-a-t-il-ete-cree.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quando-e-dove-e-stato-creato-il-padel-la-storia-completa.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quand-et-ou-le-padel-a-t-il-ete-cree.html" />
   </url>
 
@@ -557,6 +610,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/when-to-move-to-the-net-in-padel.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuando-subir-a-la-red-en-padel-timing-perfecto.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quand-monter-au-filet-padel-timing.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quando-salire-a-rete-nel-padel-il-timing-perfetto.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quand-monter-au-filet-padel-timing.html" />
   </url>
 
@@ -568,6 +622,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/when-did-padel-arrive-in-france.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuando-llego-el-padel-a-francia.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quand-padel-arrive-france.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quando-e-arrivato-il-padel-in-francia-storia-e-boom.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quand-padel-arrive-france.html" />
   </url>
 
@@ -579,6 +634,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/whats-my-real-padel-level-elo-ranking.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-nivel-de-padel-tengo-realmente-ranking-elo.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quel-niveau-padel-classement-elo.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/che-livello-di-padel-ho-davvero-capire-la-classifica-elo.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quel-niveau-padel-classement-elo.html" />
   </url>
 
@@ -590,6 +646,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/best-padel-racket-for-beginners.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-pala-de-padel-para-principiante.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quelle-raquette-de-padel-pour-un-debutant.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quale-racchetta-padel-per-principianti.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quelle-raquette-de-padel-pour-un-debutant.html" />
   </url>
 
@@ -601,6 +658,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/best-padel-racket-for-intermediate-level.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-pala-de-padel-para-nivel-intermedio.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quelle-raquette-padel-niveau-intermediaire.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quale-racchetta-da-padel-scegliere-per-un-livello-intermedio.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quelle-raquette-padel-niveau-intermediaire.html" />
   </url>
 
@@ -612,6 +670,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/which-padel-balls-to-choose-comparison-and-criteria.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-bolas-de-padel-elegir-comparativa-criterios.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quelles-balles-de-padel-choisir-comparatif-criteres.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quali-palline-da-padel-scegliere-confronto-e-criteri.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quelles-balles-de-padel-choisir-comparatif-criteres.html" />
   </url>
 
@@ -623,6 +682,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/what-padel-shoes-to-choose-guide-surface-playing-style.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-zapatillas-de-padel-elegir-segun-pista-y-juego.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quelles-chaussures-padel-choisir-guide-surface-jeu.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quali-scarpe-da-padel-scegliere-guida-a-superficie-e-stile.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quelles-chaussures-padel-choisir-guide-surface-jeu.html" />
   </url>
 
@@ -634,6 +694,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/what-muscles-does-padel-work.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-musculos-se-trabajan-en-el-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quels-muscles-travaille-t-on-au-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quali-muscoli-lavorano-nel-padel-la-guida-completa.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quels-muscles-travaille-t-on-au-padel.html" />
   </url>
 
@@ -645,6 +706,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-rules-explained-simply-beginners-guide.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/reglas-del-padel-explicadas-forma-sencilla.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/regles-du-padel-expliquees-simplement.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/regole-del-padel-spiegate-semplicemente.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/regles-du-padel-expliquees-simplement.html" />
   </url>
 
@@ -656,6 +718,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/ball-in-corner-angle-padel-rule.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/bote-en-el-angulo-padel-regla.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/balle-dans-langle-padel-regle.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/palla-nell-angolo-nel-padel-cosa-dice-davvero-il-regolamento.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/balle-dans-langle-padel-regle.html" />
   </url>
 
@@ -667,6 +730,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/best-padel-racket-brands-2025.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/mejores-marcas-palas-padel-2025.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/marques-raquette-padel-2025.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/marchi-di-racchette-da-padel-da-preferire-nel-2025.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/marques-raquette-padel-2025.html" />
   </url>
 
@@ -678,6 +742,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/best-padel-racket-for-beginners.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-pala-de-padel-para-principiante.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quelle-raquette-de-padel-pour-un-debutant.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quale-racchetta-padel-per-principianti.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quelle-raquette-de-padel-pour-un-debutant.html" />
   </url>
 
@@ -689,6 +754,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/best-padel-racket-for-intermediate-level.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-pala-de-padel-para-nivel-intermedio.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quelle-raquette-padel-niveau-intermediaire.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quale-racchetta-da-padel-scegliere-per-un-livello-intermedio.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quelle-raquette-padel-niveau-intermediaire.html" />
   </url>
 
@@ -700,6 +766,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/best-padel-rackets-2025-tested-compared.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/comparativa-palas-padel-2025-mejores-modelos.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comparatif-raquettes-padel-2025-meilleurs-modeles.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/confronto-racchette-da-padel-2025-i-migliori-modelli.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comparatif-raquettes-padel-2025-meilleurs-modeles.html" />
   </url>
 
@@ -711,6 +778,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/cost-of-an-hour-of-padel-in-france.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/precio-hora-padel-francia.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/prix-heure-padel-france.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/prezzo-di-un-ora-di-padel-in-francia-cosa-aspettarsi.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/prix-heure-padel-france.html" />
   </url>
 
@@ -722,6 +790,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/history-of-padel-origins-expansion-global-success.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/historia-del-padel-origenes-expansion-exito-mundial.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/histoire-du-padel-origines-expansion-succes-mondial.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/la-storia-del-padel-origini-espansione-e-successo-mondiale.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/histoire-du-padel-origines-expansion-succes-mondial.html" />
   </url>
 
@@ -733,6 +802,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-long-does-a-padel-match-last-on-average.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuanto-dura-de-media-un-partido-de-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/duree-match-padel-moyenne.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanto-dura-in-media-una-partita-di-padel.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/duree-match-padel-moyenne.html" />
   </url>
 
@@ -744,6 +814,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-many-bounces-are-allowed-in-padel.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuantos-botes-se-permiten-en-el-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-de-rebonds-autorises-au-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanti-rimbalzi-sono-consentiti-nel-padel-la-regola-spiegata.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-de-rebonds-autorises-au-padel.html" />
   </url>
 
@@ -755,6 +826,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-many-calories-does-padel-burn.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuantas-calorias-se-queman-jugando-al-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-de-calories-brule-t-on-en-jouant-au-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quante-calorie-si-bruciano-giocando-a-padel.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-de-calories-brule-t-on-en-jouant-au-padel.html" />
   </url>
 
@@ -766,6 +838,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-many-players-on-a-padel-court.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuantos-jugadores-hay-en-una-pista-de-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-de-joueurs-terrain-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanti-giocatori-ci-sono-in-un-campo-da-padel-la-risposta.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-de-joueurs-terrain-padel.html" />
   </url>
 
@@ -777,6 +850,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-many-sets-to-win-a-padel-match.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuantos-sets-ganar-partido-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-de-sets-pour-gagner-un-match-de-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanti-set-servono-per-vincere-una-partita-di-padel.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-de-sets-pour-gagner-un-match-de-padel.html" />
   </url>
 
@@ -788,6 +862,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-much-does-padel-coach-cost.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuanto-cuesta-entrenador-padel-precios-alternativas.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-coute-coach-padel-tarifs-alternatives.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanto-costa-un-maestro-di-padel-tariffe-e-alternative.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-coute-coach-padel-tarifs-alternatives.html" />
   </url>
 
@@ -799,6 +874,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-much-does-padel-cost.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuanto-cuesta-padel-precio-hora-pala-pista-licencia.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-coute-padel-prix-heure-raquette-terrain-licence.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanto-costa-il-padel-prezzo-all-ora-racchetta-campo.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-coute-padel-prix-heure-raquette-terrain-licence.html" />
   </url>
 
@@ -810,6 +886,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-be-more-consistent-in-padel.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/errores-no-forzados-padel-como-reducirlos.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-faire-moins-de-fautes-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-fare-meno-errori-a-padel-il-metodo.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-faire-moins-de-fautes-padel.html" />
   </url>
 
@@ -821,6 +898,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-choose-a-padel-racket.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-elegir-una-pala-de-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-choisir-raquette-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-scegliere-la-racchetta-da-padel-la-guida-completa.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-choisir-raquette-padel.html" />
   </url>
 
@@ -832,6 +910,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-hold-a-padel-racket-essential-grips.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-agarrar-la-pala-de-padel-empunaduras-esenciales.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-tenir-sa-raquette-de-padel-prises-essentielles.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-impugnare-la-racchetta-da-padel-le-impugnature.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-tenir-sa-raquette-de-padel-prises-essentielles.html" />
   </url>
 
@@ -843,6 +922,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-improve-at-padel-10-concrete-tips.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-mejorar-en-el-padel-10-claves.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-progresser-au-padel-10-leviers-concrets.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-migliorare-a-padel-10-leve-concrete-e-misurabili.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-progresser-au-padel-10-leviers-concrets.html" />
   </url>
 
@@ -854,6 +934,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-improve-at-padel-without-a-coach.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-mejorar-en-padel-sin-entrenador.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/progresser-padel-sans-coach-methode-complete.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/migliorare-a-padel-senza-maestro-il-metodo-completo.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/progresser-padel-sans-coach-methode-complete.html" />
   </url>
 
@@ -865,6 +946,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-keep-score-in-padel-scoring-system-explained.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-se-cuentan-los-puntos-en-el-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-compter-les-points-au-padel-score.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-si-contano-i-punti-nel-padel-il-sistema-di-punteggio.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-compter-les-points-au-padel-score.html" />
   </url>
 
@@ -876,6 +958,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-play-padel-well-complete-guide-improve.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-jugar-bien-al-padel-guia-completa.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-bien-jouer-au-padel-guide-complet.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-giocare-bene-a-padel-la-guida-per-migliorare.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-bien-jouer-au-padel-guide-complet.html" />
   </url>
 
@@ -887,6 +970,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-read-and-anticipate-your-opponent-s-shots-in-padel.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-leer-y-anticipar-los-golpes-de-tu-rival-en-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-lire-et-anticiper-les-coups-de-son-adversaire-au-pad.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-leggere-e-anticipare-i-colpi-dell-avversario-a-padel.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-lire-et-anticiper-les-coups-de-son-adversaire-au-pad.html" />
   </url>
 
@@ -898,6 +982,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-coach-app-analyze-your-game.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/aplicacion-coach-de-padel-analiza-juego-profesional.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/application-coach-padel-analyser-son-jeu.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/app-coach-di-padel-analizzare-il-tuo-gioco-come-un-pro.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/application-coach-padel-analyser-son-jeu.html" />
   </url>
 
@@ -909,6 +994,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-coach-do-you-need-one.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/entrenador-de-padel-necesitas-uno-para-mejorar.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/coach-de-padel-faut-il-vraiment-pour-progresser.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/maestro-di-padel-ne-hai-davvero-bisogno-per-migliorare.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/coach-de-padel-faut-il-vraiment-pour-progresser.html" />
   </url>
 
@@ -920,6 +1006,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-equipment-buying-guide-2025.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/equipamiento-padel-guia-compra-2025.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/equipement-padel-guide-achat-2025.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/attrezzatura-padel-2025-racchetta-palline-scarpe.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/equipement-padel-guide-achat-2025.html" />
   </url>
 
@@ -931,6 +1018,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-positioning-where-to-stand-court-phase-of-play.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/colocacion-en-padel-donde-posicionarse-segun-fase-de-juego.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/placement-padel-positionnement-phases-de-jeu.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/posizionamento-padel-dove-stare-in-campo.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/placement-padel-positionnement-phases-de-jeu.html" />
   </url>
 
@@ -942,6 +1030,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-racket-price-how-much-to-invest.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/precio-pala-padel-cuanto-invertir-segun-nivel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/prix-raquette-padel-combien-investir-niveau.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/prezzo-racchetta-padel-quanto-investire.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/prix-raquette-padel-combien-investir-niveau.html" />
   </url>
 
@@ -953,6 +1042,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-rules-explained-simply-beginners-guide.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/reglas-del-padel-explicadas-forma-sencilla.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/regles-du-padel-expliquees-simplement.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/regole-del-padel-spiegate-semplicemente.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/regles-du-padel-expliquees-simplement.html" />
   </url>
 
@@ -964,6 +1054,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-training-plan-by-level.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/plan-entrenamiento-padel-segun-nivel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/programme-entrainement-padel-plan-par-niveau.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/programma-allenamento-padel-piano-per-livello.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/programme-entrainement-padel-plan-par-niveau.html" />
   </url>
 
@@ -975,6 +1066,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-pickleball-differences-similarities.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-pickleball-diferencias-similitudes-cual-elegir.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-pickleball-differences-lequel-choisir.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-pickleball-differenze-e-quale-scegliere-nel-2026.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-pickleball-differences-lequel-choisir.html" />
   </url>
 
@@ -986,6 +1078,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-squash-rules-intensity-accessibility.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-squash-reglas-intensidad-accesibilidad.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-squash-regles-intensite-accessibilite.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-squash-regole-intensita-e-accessibilita-a-confronto.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-squash-regles-intensite-accessibilite.html" />
   </url>
 
@@ -997,6 +1090,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-tennis-squash-pickleball-differences.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-tenis-squash-pickleball-diferencias.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-tennis-squash-pickleball-differences.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-tennis-squash-pickleball-le-differenze.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-tennis-squash-pickleball-differences.html" />
   </url>
 
@@ -1008,6 +1102,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-tennis-which-burns-more-calories.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-tenis-cual-quema-mas-calorias.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-tennis-calories.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-tennis-quale-brucia-piu-calorie.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-tennis-calories.html" />
   </url>
 
@@ -1019,6 +1114,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-tennis-which-sport-should-you-choose.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-tenis-que-deporte-elegir.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-tennis-quel-sport-choisir-selon-profil.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-tennis-quale-sport-scegliere-in-base-al-tuo-profilo.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-tennis-quel-sport-choisir-selon-profil.html" />
   </url>
 
@@ -1030,6 +1126,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/playing-padel-in-the-rain-risks-adjustments.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/jugar-al-padel-bajo-la-lluvia-riesgos-adaptaciones.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-sous-la-pluie-risques-adaptations.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-sotto-la-pioggia-si-puo-giocare-rischi-e-adattamenti.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-sous-la-pluie-risques-adaptations.html" />
   </url>
 
@@ -1041,6 +1138,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/what-muscles-does-padel-work.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-musculos-se-trabajan-en-el-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quels-muscles-travaille-t-on-au-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quali-muscoli-lavorano-nel-padel-la-guida-completa.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quels-muscles-travaille-t-on-au-padel.html" />
   </url>
 
@@ -1052,6 +1150,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/what-padel-shoes-to-choose-guide-surface-playing-style.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-zapatillas-de-padel-elegir-segun-pista-y-juego.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quelles-chaussures-padel-choisir-guide-surface-jeu.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quali-scarpe-da-padel-scegliere-guida-a-superficie-e-stile.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quelles-chaussures-padel-choisir-guide-surface-jeu.html" />
   </url>
 
@@ -1063,6 +1162,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/whats-my-real-padel-level-elo-ranking.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-nivel-de-padel-tengo-realmente-ranking-elo.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quel-niveau-padel-classement-elo.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/che-livello-di-padel-ho-davvero-capire-la-classifica-elo.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quel-niveau-padel-classement-elo.html" />
   </url>
 
@@ -1074,6 +1174,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/when-and-where-was-padel-invented.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuando-y-donde-se-creo-el-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quand-et-ou-le-padel-a-t-il-ete-cree.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quando-e-dove-e-stato-creato-il-padel-la-storia-completa.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quand-et-ou-le-padel-a-t-il-ete-cree.html" />
   </url>
 
@@ -1085,6 +1186,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/when-did-padel-arrive-in-france.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuando-llego-el-padel-a-francia.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quand-padel-arrive-france.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quando-e-arrivato-il-padel-in-francia-storia-e-boom.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quand-padel-arrive-france.html" />
   </url>
 
@@ -1096,6 +1198,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/when-to-move-to-the-net-in-padel.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuando-subir-a-la-red-en-padel-timing-perfecto.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quand-monter-au-filet-padel-timing.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quando-salire-a-rete-nel-padel-il-timing-perfetto.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quand-monter-au-filet-padel-timing.html" />
   </url>
 
@@ -1107,6 +1210,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/when-to-replace-padel-racket-grip-balls.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuando-cambiar-pala-grip-bolas-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quand-changer-raquette-grip-balle-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quando-cambiare-racchetta-grip-o-palline-nel-padel.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quand-changer-raquette-grip-balle-padel.html" />
   </url>
 
@@ -1118,6 +1222,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/which-padel-balls-to-choose-comparison-and-criteria.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-bolas-de-padel-elegir-comparativa-criterios.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quelles-balles-de-padel-choisir-comparatif-criteres.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quali-palline-da-padel-scegliere-confronto-e-criteri.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quelles-balles-de-padel-choisir-comparatif-criteres.html" />
   </url>
 
@@ -1129,6 +1234,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/why-is-padel-almost-never-played-as-singles.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/por-que-el-padel-no-se-juega-individual.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-double-pourquoi-jamais-simple.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-in-doppio-perche-il-singolo-non-esiste-quasi.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-double-pourquoi-jamais-simple.html" />
   </url>
 
@@ -1140,6 +1246,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/why-is-padel-called-padel-origin-of-the-name.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/por-que-el-padel-se-llama-asi-origen-del-nombre.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/pourquoi-padel-sappelle-ainsi-origine-du-nom.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/perche-il-padel-si-chiama-cosi-l-origine-del-nome.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/pourquoi-padel-sappelle-ainsi-origine-du-nom.html" />
   </url>
 
@@ -1151,6 +1258,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/why-is-padel-so-expensive-breaking-down-the-costs.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/por-que-el-padel-es-tan-caro-analisis-costes.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/pourquoi-le-padel-est-il-si-cher-decryptage-des-couts.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/perche-il-padel-costa-cosi-tanto-analisi-dei-costi.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/pourquoi-le-padel-est-il-si-cher-decryptage-des-couts.html" />
   </url>
 
@@ -1162,6 +1270,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/why-is-padel-so-popular.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/por-que-el-padel-tiene-tanto-exito.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/pourquoi-padel-succes-boom-mondial.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/perche-il-padel-ha-cosi-tanto-successo-il-boom-mondiale.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/pourquoi-padel-succes-boom-mondial.html" />
   </url>
 
@@ -1173,6 +1282,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-coach-app-analyze-your-game.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/aplicacion-coach-de-padel-analiza-juego-profesional.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/application-coach-padel-analyser-son-jeu.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/app-coach-di-padel-analizzare-il-tuo-gioco-come-un-pro.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/application-coach-padel-analyser-son-jeu.html" />
   </url>
 
@@ -1184,6 +1294,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/ball-in-corner-angle-padel-rule.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/bote-en-el-angulo-padel-regla.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/balle-dans-langle-padel-regle.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/palla-nell-angolo-nel-padel-cosa-dice-davvero-il-regolamento.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/balle-dans-langle-padel-regle.html" />
   </url>
 
@@ -1195,6 +1306,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-positioning-where-to-stand-court-phase-of-play.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/colocacion-en-padel-donde-posicionarse-segun-fase-de-juego.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/placement-padel-positionnement-phases-de-jeu.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/posizionamento-padel-dove-stare-in-campo.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/placement-padel-positionnement-phases-de-jeu.html" />
   </url>
 
@@ -1206,6 +1318,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-hold-a-padel-racket-essential-grips.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-agarrar-la-pala-de-padel-empunaduras-esenciales.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-tenir-sa-raquette-de-padel-prises-essentielles.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-impugnare-la-racchetta-da-padel-le-impugnature.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-tenir-sa-raquette-de-padel-prises-essentielles.html" />
   </url>
 
@@ -1217,6 +1330,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-choose-a-padel-racket.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-elegir-una-pala-de-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-choisir-raquette-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-scegliere-la-racchetta-da-padel-la-guida-completa.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-choisir-raquette-padel.html" />
   </url>
 
@@ -1228,6 +1342,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-play-padel-well-complete-guide-improve.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-jugar-bien-al-padel-guia-completa.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-bien-jouer-au-padel-guide-complet.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-giocare-bene-a-padel-la-guida-per-migliorare.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-bien-jouer-au-padel-guide-complet.html" />
   </url>
 
@@ -1239,6 +1354,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-read-and-anticipate-your-opponent-s-shots-in-padel.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-leer-y-anticipar-los-golpes-de-tu-rival-en-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-lire-et-anticiper-les-coups-de-son-adversaire-au-pad.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-leggere-e-anticipare-i-colpi-dell-avversario-a-padel.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-lire-et-anticiper-les-coups-de-son-adversaire-au-pad.html" />
   </url>
 
@@ -1250,6 +1366,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-improve-at-padel-10-concrete-tips.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-mejorar-en-el-padel-10-claves.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-progresser-au-padel-10-leviers-concrets.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-migliorare-a-padel-10-leve-concrete-e-misurabili.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-progresser-au-padel-10-leviers-concrets.html" />
   </url>
 
@@ -1261,6 +1378,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-improve-at-padel-without-a-coach.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-mejorar-en-padel-sin-entrenador.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/progresser-padel-sans-coach-methode-complete.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/migliorare-a-padel-senza-maestro-il-metodo-completo.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/progresser-padel-sans-coach-methode-complete.html" />
   </url>
 
@@ -1272,6 +1390,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-keep-score-in-padel-scoring-system-explained.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-se-cuentan-los-puntos-en-el-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-compter-les-points-au-padel-score.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-si-contano-i-punti-nel-padel-il-sistema-di-punteggio.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-compter-les-points-au-padel-score.html" />
   </url>
 
@@ -1283,6 +1402,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/best-padel-rackets-2025-tested-compared.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/comparativa-palas-padel-2025-mejores-modelos.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comparatif-raquettes-padel-2025-meilleurs-modeles.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/confronto-racchette-da-padel-2025-i-migliori-modelli.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comparatif-raquettes-padel-2025-meilleurs-modeles.html" />
   </url>
 
@@ -1294,6 +1414,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/when-to-replace-padel-racket-grip-balls.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuando-cambiar-pala-grip-bolas-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quand-changer-raquette-grip-balle-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quando-cambiare-racchetta-grip-o-palline-nel-padel.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quand-changer-raquette-grip-balle-padel.html" />
   </url>
 
@@ -1305,6 +1426,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/when-did-padel-arrive-in-france.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuando-llego-el-padel-a-francia.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quand-padel-arrive-france.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quando-e-arrivato-il-padel-in-francia-storia-e-boom.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quand-padel-arrive-france.html" />
   </url>
 
@@ -1316,6 +1438,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/when-to-move-to-the-net-in-padel.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuando-subir-a-la-red-en-padel-timing-perfecto.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quand-monter-au-filet-padel-timing.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quando-salire-a-rete-nel-padel-il-timing-perfetto.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quand-monter-au-filet-padel-timing.html" />
   </url>
 
@@ -1327,6 +1450,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/when-and-where-was-padel-invented.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuando-y-donde-se-creo-el-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quand-et-ou-le-padel-a-t-il-ete-cree.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quando-e-dove-e-stato-creato-il-padel-la-storia-completa.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quand-et-ou-le-padel-a-t-il-ete-cree.html" />
   </url>
 
@@ -1338,6 +1462,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-many-calories-does-padel-burn.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuantas-calorias-se-queman-jugando-al-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-de-calories-brule-t-on-en-jouant-au-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quante-calorie-si-bruciano-giocando-a-padel.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-de-calories-brule-t-on-en-jouant-au-padel.html" />
   </url>
 
@@ -1349,6 +1474,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-much-does-padel-coach-cost.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuanto-cuesta-entrenador-padel-precios-alternativas.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-coute-coach-padel-tarifs-alternatives.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanto-costa-un-maestro-di-padel-tariffe-e-alternative.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-coute-coach-padel-tarifs-alternatives.html" />
   </url>
 
@@ -1360,6 +1486,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-much-does-padel-cost.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuanto-cuesta-padel-precio-hora-pala-pista-licencia.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-coute-padel-prix-heure-raquette-terrain-licence.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanto-costa-il-padel-prezzo-all-ora-racchetta-campo.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-coute-padel-prix-heure-raquette-terrain-licence.html" />
   </url>
 
@@ -1371,6 +1498,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-long-does-a-padel-match-last-on-average.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuanto-dura-de-media-un-partido-de-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/duree-match-padel-moyenne.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanto-dura-in-media-una-partita-di-padel.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/duree-match-padel-moyenne.html" />
   </url>
 
@@ -1382,6 +1510,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-many-bounces-are-allowed-in-padel.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuantos-botes-se-permiten-en-el-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-de-rebonds-autorises-au-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanti-rimbalzi-sono-consentiti-nel-padel-la-regola-spiegata.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-de-rebonds-autorises-au-padel.html" />
   </url>
 
@@ -1393,6 +1522,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-many-players-on-a-padel-court.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuantos-jugadores-hay-en-una-pista-de-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-de-joueurs-terrain-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanti-giocatori-ci-sono-in-un-campo-da-padel-la-risposta.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-de-joueurs-terrain-padel.html" />
   </url>
 
@@ -1404,6 +1534,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-many-sets-to-win-a-padel-match.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuantos-sets-ganar-partido-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-de-sets-pour-gagner-un-match-de-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanti-set-servono-per-vincere-una-partita-di-padel.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-de-sets-pour-gagner-un-match-de-padel.html" />
   </url>
 
@@ -1415,6 +1546,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-coach-do-you-need-one.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/entrenador-de-padel-necesitas-uno-para-mejorar.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/coach-de-padel-faut-il-vraiment-pour-progresser.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/maestro-di-padel-ne-hai-davvero-bisogno-per-migliorare.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/coach-de-padel-faut-il-vraiment-pour-progresser.html" />
   </url>
 
@@ -1426,6 +1558,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-equipment-buying-guide-2025.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/equipamiento-padel-guia-compra-2025.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/equipement-padel-guide-achat-2025.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/attrezzatura-padel-2025-racchetta-palline-scarpe.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/equipement-padel-guide-achat-2025.html" />
   </url>
 
@@ -1437,6 +1570,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-be-more-consistent-in-padel.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/errores-no-forzados-padel-como-reducirlos.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-faire-moins-de-fautes-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-fare-meno-errori-a-padel-il-metodo.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-faire-moins-de-fautes-padel.html" />
   </url>
 
@@ -1448,6 +1582,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/history-of-padel-origins-expansion-global-success.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/historia-del-padel-origenes-expansion-exito-mundial.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/histoire-du-padel-origines-expansion-succes-mondial.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/la-storia-del-padel-origini-espansione-e-successo-mondiale.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/histoire-du-padel-origines-expansion-succes-mondial.html" />
   </url>
 
@@ -1459,6 +1594,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/playing-padel-in-the-rain-risks-adjustments.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/jugar-al-padel-bajo-la-lluvia-riesgos-adaptaciones.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-sous-la-pluie-risques-adaptations.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-sotto-la-pioggia-si-puo-giocare-rischi-e-adattamenti.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-sous-la-pluie-risques-adaptations.html" />
   </url>
 
@@ -1470,6 +1606,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/best-padel-racket-brands-2025.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/mejores-marcas-palas-padel-2025.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/marques-raquette-padel-2025.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/marchi-di-racchette-da-padel-da-preferire-nel-2025.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/marques-raquette-padel-2025.html" />
   </url>
 
@@ -1481,6 +1618,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-pickleball-differences-similarities.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-pickleball-diferencias-similitudes-cual-elegir.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-pickleball-differences-lequel-choisir.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-pickleball-differenze-e-quale-scegliere-nel-2026.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-pickleball-differences-lequel-choisir.html" />
   </url>
 
@@ -1492,6 +1630,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-squash-rules-intensity-accessibility.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-squash-reglas-intensidad-accesibilidad.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-squash-regles-intensite-accessibilite.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-squash-regole-intensita-e-accessibilita-a-confronto.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-squash-regles-intensite-accessibilite.html" />
   </url>
 
@@ -1503,6 +1642,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-tennis-which-burns-more-calories.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-tenis-cual-quema-mas-calorias.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-tennis-calories.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-tennis-quale-brucia-piu-calorie.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-tennis-calories.html" />
   </url>
 
@@ -1514,6 +1654,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-tennis-which-sport-should-you-choose.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-tenis-que-deporte-elegir.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-tennis-quel-sport-choisir-selon-profil.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-tennis-quale-sport-scegliere-in-base-al-tuo-profilo.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-tennis-quel-sport-choisir-selon-profil.html" />
   </url>
 
@@ -1525,6 +1666,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-tennis-squash-pickleball-differences.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-tenis-squash-pickleball-diferencias.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-tennis-squash-pickleball-differences.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-tennis-squash-pickleball-le-differenze.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-tennis-squash-pickleball-differences.html" />
   </url>
 
@@ -1536,6 +1678,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-training-plan-by-level.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/plan-entrenamiento-padel-segun-nivel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/programme-entrainement-padel-plan-par-niveau.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/programma-allenamento-padel-piano-per-livello.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/programme-entrainement-padel-plan-par-niveau.html" />
   </url>
 
@@ -1547,6 +1690,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/why-is-padel-so-expensive-breaking-down-the-costs.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/por-que-el-padel-es-tan-caro-analisis-costes.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/pourquoi-le-padel-est-il-si-cher-decryptage-des-couts.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/perche-il-padel-costa-cosi-tanto-analisi-dei-costi.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/pourquoi-le-padel-est-il-si-cher-decryptage-des-couts.html" />
   </url>
 
@@ -1558,6 +1702,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/why-is-padel-almost-never-played-as-singles.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/por-que-el-padel-no-se-juega-individual.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-double-pourquoi-jamais-simple.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-in-doppio-perche-il-singolo-non-esiste-quasi.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-double-pourquoi-jamais-simple.html" />
   </url>
 
@@ -1569,6 +1714,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/why-is-padel-called-padel-origin-of-the-name.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/por-que-el-padel-se-llama-asi-origen-del-nombre.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/pourquoi-padel-sappelle-ainsi-origine-du-nom.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/perche-il-padel-si-chiama-cosi-l-origine-del-nome.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/pourquoi-padel-sappelle-ainsi-origine-du-nom.html" />
   </url>
 
@@ -1580,6 +1726,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/why-is-padel-so-popular.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/por-que-el-padel-tiene-tanto-exito.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/pourquoi-padel-succes-boom-mondial.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/perche-il-padel-ha-cosi-tanto-successo-il-boom-mondiale.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/pourquoi-padel-succes-boom-mondial.html" />
   </url>
 
@@ -1591,6 +1738,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/cost-of-an-hour-of-padel-in-france.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/precio-hora-padel-francia.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/prix-heure-padel-france.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/prezzo-di-un-ora-di-padel-in-francia-cosa-aspettarsi.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/prix-heure-padel-france.html" />
   </url>
 
@@ -1602,6 +1750,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-racket-price-how-much-to-invest.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/precio-pala-padel-cuanto-invertir-segun-nivel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/prix-raquette-padel-combien-investir-niveau.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/prezzo-racchetta-padel-quanto-investire.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/prix-raquette-padel-combien-investir-niveau.html" />
   </url>
 
@@ -1613,6 +1762,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/which-padel-balls-to-choose-comparison-and-criteria.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-bolas-de-padel-elegir-comparativa-criterios.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quelles-balles-de-padel-choisir-comparatif-criteres.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quali-palline-da-padel-scegliere-confronto-e-criteri.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quelles-balles-de-padel-choisir-comparatif-criteres.html" />
   </url>
 
@@ -1624,6 +1774,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/what-muscles-does-padel-work.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-musculos-se-trabajan-en-el-padel.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quels-muscles-travaille-t-on-au-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quali-muscoli-lavorano-nel-padel-la-guida-completa.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quels-muscles-travaille-t-on-au-padel.html" />
   </url>
 
@@ -1635,6 +1786,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/whats-my-real-padel-level-elo-ranking.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-nivel-de-padel-tengo-realmente-ranking-elo.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quel-niveau-padel-classement-elo.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/che-livello-di-padel-ho-davvero-capire-la-classifica-elo.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quel-niveau-padel-classement-elo.html" />
   </url>
 
@@ -1646,6 +1798,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/best-padel-racket-for-intermediate-level.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-pala-de-padel-para-nivel-intermedio.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quelle-raquette-padel-niveau-intermediaire.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quale-racchetta-da-padel-scegliere-per-un-livello-intermedio.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quelle-raquette-padel-niveau-intermediaire.html" />
   </url>
 
@@ -1657,6 +1810,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/best-padel-racket-for-beginners.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-pala-de-padel-para-principiante.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quelle-raquette-de-padel-pour-un-debutant.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quale-racchetta-padel-per-principianti.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quelle-raquette-de-padel-pour-un-debutant.html" />
   </url>
 
@@ -1668,6 +1822,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/what-padel-shoes-to-choose-guide-surface-playing-style.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-zapatillas-de-padel-elegir-segun-pista-y-juego.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quelles-chaussures-padel-choisir-guide-surface-jeu.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quali-scarpe-da-padel-scegliere-guida-a-superficie-e-stile.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quelles-chaussures-padel-choisir-guide-surface-jeu.html" />
   </url>
 
@@ -1679,6 +1834,571 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-rules-explained-simply-beginners-guide.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/reglas-del-padel-explicadas-forma-sencilla.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/regles-du-padel-expliquees-simplement.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/regole-del-padel-spiegate-semplicemente.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/regles-du-padel-expliquees-simplement.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/app-coach-di-padel-analizzare-il-tuo-gioco-come-un-pro.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-coach-app-analyze-your-game.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/aplicacion-coach-de-padel-analiza-juego-profesional.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/application-coach-padel-analyser-son-jeu.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/app-coach-di-padel-analizzare-il-tuo-gioco-come-un-pro.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/application-coach-padel-analyser-son-jeu.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/attrezzatura-padel-2025-racchetta-palline-scarpe.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-equipment-buying-guide-2025.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/equipamiento-padel-guia-compra-2025.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/equipement-padel-guide-achat-2025.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/attrezzatura-padel-2025-racchetta-palline-scarpe.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/equipement-padel-guide-achat-2025.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/che-livello-di-padel-ho-davvero-capire-la-classifica-elo.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/whats-my-real-padel-level-elo-ranking.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-nivel-de-padel-tengo-realmente-ranking-elo.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quel-niveau-padel-classement-elo.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/che-livello-di-padel-ho-davvero-capire-la-classifica-elo.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quel-niveau-padel-classement-elo.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/come-fare-meno-errori-a-padel-il-metodo.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-be-more-consistent-in-padel.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/errores-no-forzados-padel-como-reducirlos.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-faire-moins-de-fautes-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-fare-meno-errori-a-padel-il-metodo.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-faire-moins-de-fautes-padel.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/come-giocare-bene-a-padel-la-guida-per-migliorare.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-play-padel-well-complete-guide-improve.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-jugar-bien-al-padel-guia-completa.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-bien-jouer-au-padel-guide-complet.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-giocare-bene-a-padel-la-guida-per-migliorare.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-bien-jouer-au-padel-guide-complet.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/come-impugnare-la-racchetta-da-padel-le-impugnature.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-hold-a-padel-racket-essential-grips.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-agarrar-la-pala-de-padel-empunaduras-esenciales.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-tenir-sa-raquette-de-padel-prises-essentielles.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-impugnare-la-racchetta-da-padel-le-impugnature.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-tenir-sa-raquette-de-padel-prises-essentielles.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/come-leggere-e-anticipare-i-colpi-dell-avversario-a-padel.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-read-and-anticipate-your-opponent-s-shots-in-padel.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-leer-y-anticipar-los-golpes-de-tu-rival-en-padel.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-lire-et-anticiper-les-coups-de-son-adversaire-au-pad.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-leggere-e-anticipare-i-colpi-dell-avversario-a-padel.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-lire-et-anticiper-les-coups-de-son-adversaire-au-pad.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/come-migliorare-a-padel-10-leve-concrete-e-misurabili.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-improve-at-padel-10-concrete-tips.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-mejorar-en-el-padel-10-claves.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-progresser-au-padel-10-leviers-concrets.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-migliorare-a-padel-10-leve-concrete-e-misurabili.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-progresser-au-padel-10-leviers-concrets.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/come-scegliere-la-racchetta-da-padel-la-guida-completa.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-choose-a-padel-racket.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-elegir-una-pala-de-padel.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-choisir-raquette-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-scegliere-la-racchetta-da-padel-la-guida-completa.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-choisir-raquette-padel.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/come-si-contano-i-punti-nel-padel-il-sistema-di-punteggio.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-keep-score-in-padel-scoring-system-explained.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-se-cuentan-los-puntos-en-el-padel.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comment-compter-les-points-au-padel-score.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/come-si-contano-i-punti-nel-padel-il-sistema-di-punteggio.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comment-compter-les-points-au-padel-score.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/confronto-racchette-da-padel-2025-i-migliori-modelli.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/best-padel-rackets-2025-tested-compared.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/comparativa-palas-padel-2025-mejores-modelos.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/comparatif-raquettes-padel-2025-meilleurs-modeles.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/confronto-racchette-da-padel-2025-i-migliori-modelli.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/comparatif-raquettes-padel-2025-meilleurs-modeles.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/la-storia-del-padel-origini-espansione-e-successo-mondiale.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/history-of-padel-origins-expansion-global-success.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/historia-del-padel-origenes-expansion-exito-mundial.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/histoire-du-padel-origines-expansion-succes-mondial.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/la-storia-del-padel-origini-espansione-e-successo-mondiale.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/histoire-du-padel-origines-expansion-succes-mondial.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/maestro-di-padel-ne-hai-davvero-bisogno-per-migliorare.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-coach-do-you-need-one.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/entrenador-de-padel-necesitas-uno-para-mejorar.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/coach-de-padel-faut-il-vraiment-pour-progresser.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/maestro-di-padel-ne-hai-davvero-bisogno-per-migliorare.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/coach-de-padel-faut-il-vraiment-pour-progresser.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/marchi-di-racchette-da-padel-da-preferire-nel-2025.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/best-padel-racket-brands-2025.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/mejores-marcas-palas-padel-2025.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/marques-raquette-padel-2025.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/marchi-di-racchette-da-padel-da-preferire-nel-2025.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/marques-raquette-padel-2025.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/migliorare-a-padel-senza-maestro-il-metodo-completo.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-to-improve-at-padel-without-a-coach.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/como-mejorar-en-padel-sin-entrenador.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/progresser-padel-sans-coach-methode-complete.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/migliorare-a-padel-senza-maestro-il-metodo-completo.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/progresser-padel-sans-coach-methode-complete.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/padel-in-doppio-perche-il-singolo-non-esiste-quasi.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/why-is-padel-almost-never-played-as-singles.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/por-que-el-padel-no-se-juega-individual.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-double-pourquoi-jamais-simple.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-in-doppio-perche-il-singolo-non-esiste-quasi.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-double-pourquoi-jamais-simple.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/padel-sotto-la-pioggia-si-puo-giocare-rischi-e-adattamenti.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/playing-padel-in-the-rain-risks-adjustments.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/jugar-al-padel-bajo-la-lluvia-riesgos-adaptaciones.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-sous-la-pluie-risques-adaptations.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-sotto-la-pioggia-si-puo-giocare-rischi-e-adattamenti.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-sous-la-pluie-risques-adaptations.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/padel-vs-pickleball-differenze-e-quale-scegliere-nel-2026.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-pickleball-differences-similarities.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-pickleball-diferencias-similitudes-cual-elegir.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-pickleball-differences-lequel-choisir.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-pickleball-differenze-e-quale-scegliere-nel-2026.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-pickleball-differences-lequel-choisir.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/padel-vs-squash-regole-intensita-e-accessibilita-a-confronto.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-squash-rules-intensity-accessibility.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-squash-reglas-intensidad-accesibilidad.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-squash-regles-intensite-accessibilite.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-squash-regole-intensita-e-accessibilita-a-confronto.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-squash-regles-intensite-accessibilite.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/padel-vs-tennis-quale-brucia-piu-calorie.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-tennis-which-burns-more-calories.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-tenis-cual-quema-mas-calorias.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-tennis-calories.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-tennis-quale-brucia-piu-calorie.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-tennis-calories.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/padel-vs-tennis-quale-sport-scegliere-in-base-al-tuo-profilo.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-tennis-which-sport-should-you-choose.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-tenis-que-deporte-elegir.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-tennis-quel-sport-choisir-selon-profil.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-tennis-quale-sport-scegliere-in-base-al-tuo-profilo.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-tennis-quel-sport-choisir-selon-profil.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/padel-vs-tennis-squash-pickleball-le-differenze.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-vs-tennis-squash-pickleball-differences.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/padel-vs-tenis-squash-pickleball-diferencias.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/padel-vs-tennis-squash-pickleball-differences.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/padel-vs-tennis-squash-pickleball-le-differenze.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/padel-vs-tennis-squash-pickleball-differences.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/palla-nell-angolo-nel-padel-cosa-dice-davvero-il-regolamento.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/ball-in-corner-angle-padel-rule.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/bote-en-el-angulo-padel-regla.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/balle-dans-langle-padel-regle.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/palla-nell-angolo-nel-padel-cosa-dice-davvero-il-regolamento.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/balle-dans-langle-padel-regle.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/perche-il-padel-costa-cosi-tanto-analisi-dei-costi.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/why-is-padel-so-expensive-breaking-down-the-costs.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/por-que-el-padel-es-tan-caro-analisis-costes.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/pourquoi-le-padel-est-il-si-cher-decryptage-des-couts.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/perche-il-padel-costa-cosi-tanto-analisi-dei-costi.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/pourquoi-le-padel-est-il-si-cher-decryptage-des-couts.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/perche-il-padel-ha-cosi-tanto-successo-il-boom-mondiale.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/why-is-padel-so-popular.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/por-que-el-padel-tiene-tanto-exito.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/pourquoi-padel-succes-boom-mondial.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/perche-il-padel-ha-cosi-tanto-successo-il-boom-mondiale.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/pourquoi-padel-succes-boom-mondial.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/perche-il-padel-si-chiama-cosi-l-origine-del-nome.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/why-is-padel-called-padel-origin-of-the-name.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/por-que-el-padel-se-llama-asi-origen-del-nombre.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/pourquoi-padel-sappelle-ainsi-origine-du-nom.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/perche-il-padel-si-chiama-cosi-l-origine-del-nome.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/pourquoi-padel-sappelle-ainsi-origine-du-nom.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/posizionamento-padel-dove-stare-in-campo.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-positioning-where-to-stand-court-phase-of-play.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/colocacion-en-padel-donde-posicionarse-segun-fase-de-juego.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/placement-padel-positionnement-phases-de-jeu.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/posizionamento-padel-dove-stare-in-campo.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/placement-padel-positionnement-phases-de-jeu.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/prezzo-di-un-ora-di-padel-in-francia-cosa-aspettarsi.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/cost-of-an-hour-of-padel-in-france.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/precio-hora-padel-francia.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/prix-heure-padel-france.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/prezzo-di-un-ora-di-padel-in-francia-cosa-aspettarsi.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/prix-heure-padel-france.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/prezzo-racchetta-padel-quanto-investire.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-racket-price-how-much-to-invest.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/precio-pala-padel-cuanto-invertir-segun-nivel.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/prix-raquette-padel-combien-investir-niveau.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/prezzo-racchetta-padel-quanto-investire.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/prix-raquette-padel-combien-investir-niveau.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/programma-allenamento-padel-piano-per-livello.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-training-plan-by-level.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/plan-entrenamiento-padel-segun-nivel.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/programme-entrainement-padel-plan-par-niveau.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/programma-allenamento-padel-piano-per-livello.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/programme-entrainement-padel-plan-par-niveau.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/quale-racchetta-da-padel-scegliere-per-un-livello-intermedio.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/best-padel-racket-for-intermediate-level.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-pala-de-padel-para-nivel-intermedio.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quelle-raquette-padel-niveau-intermediaire.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quale-racchetta-da-padel-scegliere-per-un-livello-intermedio.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quelle-raquette-padel-niveau-intermediaire.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/quale-racchetta-padel-per-principianti.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/best-padel-racket-for-beginners.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-pala-de-padel-para-principiante.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quelle-raquette-de-padel-pour-un-debutant.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quale-racchetta-padel-per-principianti.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quelle-raquette-de-padel-pour-un-debutant.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/quali-muscoli-lavorano-nel-padel-la-guida-completa.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/what-muscles-does-padel-work.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-musculos-se-trabajan-en-el-padel.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quels-muscles-travaille-t-on-au-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quali-muscoli-lavorano-nel-padel-la-guida-completa.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quels-muscles-travaille-t-on-au-padel.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/quali-palline-da-padel-scegliere-confronto-e-criteri.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/which-padel-balls-to-choose-comparison-and-criteria.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-bolas-de-padel-elegir-comparativa-criterios.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quelles-balles-de-padel-choisir-comparatif-criteres.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quali-palline-da-padel-scegliere-confronto-e-criteri.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quelles-balles-de-padel-choisir-comparatif-criteres.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/quali-scarpe-da-padel-scegliere-guida-a-superficie-e-stile.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/what-padel-shoes-to-choose-guide-surface-playing-style.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/que-zapatillas-de-padel-elegir-segun-pista-y-juego.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quelles-chaussures-padel-choisir-guide-surface-jeu.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quali-scarpe-da-padel-scegliere-guida-a-superficie-e-stile.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quelles-chaussures-padel-choisir-guide-surface-jeu.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/quando-cambiare-racchetta-grip-o-palline-nel-padel.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/when-to-replace-padel-racket-grip-balls.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuando-cambiar-pala-grip-bolas-padel.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quand-changer-raquette-grip-balle-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quando-cambiare-racchetta-grip-o-palline-nel-padel.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quand-changer-raquette-grip-balle-padel.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/quando-e-arrivato-il-padel-in-francia-storia-e-boom.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/when-did-padel-arrive-in-france.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuando-llego-el-padel-a-francia.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quand-padel-arrive-france.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quando-e-arrivato-il-padel-in-francia-storia-e-boom.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quand-padel-arrive-france.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/quando-e-dove-e-stato-creato-il-padel-la-storia-completa.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/when-and-where-was-padel-invented.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuando-y-donde-se-creo-el-padel.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quand-et-ou-le-padel-a-t-il-ete-cree.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quando-e-dove-e-stato-creato-il-padel-la-storia-completa.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quand-et-ou-le-padel-a-t-il-ete-cree.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/quando-salire-a-rete-nel-padel-il-timing-perfetto.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/when-to-move-to-the-net-in-padel.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuando-subir-a-la-red-en-padel-timing-perfecto.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/quand-monter-au-filet-padel-timing.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quando-salire-a-rete-nel-padel-il-timing-perfetto.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/quand-monter-au-filet-padel-timing.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/quante-calorie-si-bruciano-giocando-a-padel.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-many-calories-does-padel-burn.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuantas-calorias-se-queman-jugando-al-padel.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-de-calories-brule-t-on-en-jouant-au-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quante-calorie-si-bruciano-giocando-a-padel.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-de-calories-brule-t-on-en-jouant-au-padel.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/quanti-giocatori-ci-sono-in-un-campo-da-padel-la-risposta.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-many-players-on-a-padel-court.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuantos-jugadores-hay-en-una-pista-de-padel.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-de-joueurs-terrain-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanti-giocatori-ci-sono-in-un-campo-da-padel-la-risposta.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-de-joueurs-terrain-padel.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/quanti-rimbalzi-sono-consentiti-nel-padel-la-regola-spiegata.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-many-bounces-are-allowed-in-padel.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuantos-botes-se-permiten-en-el-padel.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-de-rebonds-autorises-au-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanti-rimbalzi-sono-consentiti-nel-padel-la-regola-spiegata.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-de-rebonds-autorises-au-padel.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/quanti-set-servono-per-vincere-una-partita-di-padel.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-many-sets-to-win-a-padel-match.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuantos-sets-ganar-partido-padel.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-de-sets-pour-gagner-un-match-de-padel.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanti-set-servono-per-vincere-una-partita-di-padel.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-de-sets-pour-gagner-un-match-de-padel.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/quanto-costa-il-padel-prezzo-all-ora-racchetta-campo.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-much-does-padel-cost.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuanto-cuesta-padel-precio-hora-pala-pista-licencia.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-coute-padel-prix-heure-raquette-terrain-licence.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanto-costa-il-padel-prezzo-all-ora-racchetta-campo.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-coute-padel-prix-heure-raquette-terrain-licence.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/quanto-costa-un-maestro-di-padel-tariffe-e-alternative.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-much-does-padel-coach-cost.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuanto-cuesta-entrenador-padel-precios-alternativas.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/combien-coute-coach-padel-tarifs-alternatives.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanto-costa-un-maestro-di-padel-tariffe-e-alternative.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/combien-coute-coach-padel-tarifs-alternatives.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/quanto-dura-in-media-una-partita-di-padel.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/how-long-does-a-padel-match-last-on-average.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/cuanto-dura-de-media-un-partido-de-padel.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/duree-match-padel-moyenne.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/quanto-dura-in-media-una-partita-di-padel.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/duree-match-padel-moyenne.html" />
+  </url>
+
+  <url>
+    <loc>https://linceya.com/it/blog/regole-del-padel-spiegate-semplicemente.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linceya.com/en/blog/padel-rules-explained-simply-beginners-guide.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://linceya.com/es/blog/reglas-del-padel-explicadas-forma-sencilla.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linceya.com/blog/regles-du-padel-expliquees-simplement.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://linceya.com/it/blog/regole-del-padel-spiegate-semplicemente.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linceya.com/blog/regles-du-padel-expliquees-simplement.html" />
   </url>
 
