@@ -282,57 +282,6 @@
   </div>
 
   <script>
-    // Langue de la page : celle du navigateur (fr, en, es, it), sinon le
-    // français, le texte du HTML (lot IT1, 22/12/2026). L'e-mail qui mène ici
-    // est encore en français seul. Ne touche qu'au texte : le code, le lien
-    // et la mesure restent ceux du script suivant.
-    (function () {
-      var T = {
-        en: {
-          doc: 'Activate your Linceya Elite account',
-          eyebrow: '// Welcome',
-          subtitle: 'Your Elite subscription has started.<br/>Here is your activation code.',
-          erreur: 'Invalid activation link. Make sure you tapped the button in your email.',
-          code: 'Activation code',
-          ouvrir: 'Open in the app →',
-          aide: "<strong>The app doesn't open?</strong><br/>Download Linceya, open the app, tap <em>“I have an activation code”</em> and enter the code above."
-        },
-        es: {
-          doc: 'Activa tu cuenta Linceya Elite',
-          eyebrow: '// Bienvenido',
-          subtitle: 'Tu suscripción Elite ha comenzado.<br/>Aquí tienes tu código de activación.',
-          erreur: 'Enlace de activación no válido. Comprueba que has pulsado el botón de tu correo.',
-          code: 'Código de activación',
-          ouvrir: 'Abrir en la app →',
-          aide: '<strong>¿La app no se abre?</strong><br/>Descarga Linceya, abre la app, toca <em>«Tengo un código de activación»</em> e introduce el código de arriba.'
-        },
-        it: {
-          doc: 'Attiva il tuo account Linceya Elite',
-          eyebrow: '// Ti diamo il benvenuto',
-          subtitle: 'Il tuo abbonamento Elite è iniziato.<br/>Ecco il tuo codice di attivazione.',
-          erreur: 'Link di attivazione non valido. Controlla di aver toccato il pulsante della tua email.',
-          code: 'Codice di attivazione',
-          ouvrir: "Apri nell'app →",
-          aide: "<strong>L'app non si apre?</strong><br/>Scarica Linceya, apri l'app, tocca <em>«I have an activation code»</em> (l'app non è ancora in italiano) e inserisci il codice qui sopra."
-        }
-      };
-      try {
-        var lg = String(navigator.language || '').slice(0, 2).toLowerCase();
-        var t = T[lg];
-        if (!t) return;
-        document.documentElement.lang = lg;
-        document.title = t.doc;
-        document.getElementById('t-eyebrow').textContent = t.eyebrow;
-        document.getElementById('t-subtitle').innerHTML = t.subtitle;
-        document.getElementById('error-block').textContent = t.erreur;
-        document.getElementById('t-code').textContent = t.code;
-        document.getElementById('open-app').textContent = t.ouvrir;
-        document.getElementById('t-aide').innerHTML = t.aide;
-      } catch (e) {}
-    })();
-  </script>
-
-  <script>
     (function () {
       // ── Mesure ────────────────────────────────────────────────────────
       // analytics.js est chargé en `defer` : il ne s'exécute qu'APRÈS ce
@@ -373,11 +322,14 @@
       var email = (params.get('email') || '').trim();
       var code = (params.get('code') || '').trim();
 
-      // ── Langue (lot IT4, décision Q4 de Max du 22/12) ──────────────────
+      // ── Langue (lot IT4, décision Q4 de Max du 22/12 ; un seul script de
+      // langue depuis le 23/12) ─────────────────────────────────────────────
       // Le mail du code (stripe-webhook, mail_activation.ts) est écrit dans la
-      // langue de la commande et ajoute `&lang=en|es|it` au lien ; absent, ou
-      // `fr` : la page française, telle quelle (le HTML ci-dessus n'est pas
-      // touché). Textes de confiance, posés comme sur welcome-premium.html.
+      // langue de la commande et ajoute `&lang=en|es|it` au lien ; `fr` : la
+      // page française, telle quelle (le HTML ci-dessus n'est pas touché).
+      // Sans `&lang=` (mail français, ou mail d'avant le lot IT4, en français
+      // pour tous) : la langue du navigateur, sinon le français (lot IT1).
+      // Textes de confiance, posés comme sur welcome-premium.html.
       // Le bouton de l'app est cité dans la langue où l'APP s'affiche : elle
       // n'a pas d'italien avant R7, un Italien la voit en anglais.
       var I18N = {
@@ -393,7 +345,7 @@
         },
         es: {
           titre: 'Activa tu cuenta Linceya Élite',
-          eyebrow: '// Bienvenida',
+          eyebrow: '// Bienvenido',
           h1: 'Linceya <span class="gold">Élite</span>',
           subtitle: 'Tu suscripción Élite ha empezado.<br/>Este es tu código de activación.',
           erreur: 'Enlace de activación no válido. Comprueba que has pulsado el botón de tu correo.',
@@ -403,7 +355,7 @@
         },
         it: {
           titre: 'Attiva il tuo account Linceya Elite',
-          eyebrow: '// Benvenuto',
+          eyebrow: '// Ti diamo il benvenuto',
           h1: 'Linceya <span class="gold">Elite</span>',
           subtitle: 'Il tuo abbonamento Elite è iniziato.<br/>Ecco il tuo codice di attivazione.',
           erreur: "Link di attivazione non valido. Verifica di aver toccato il pulsante nella tua email.",
@@ -413,6 +365,13 @@
         }
       };
       var langue = (params.get('lang') || '').trim().toLowerCase();
+      if (!langue) {
+        try {
+          langue = String(navigator.language || '').slice(0, 2).toLowerCase();
+        } catch (e) {
+          langue = '';
+        }
+      }
       var t = I18N.hasOwnProperty(langue) ? I18N[langue] : null;
       if (t) {
         document.documentElement.lang = langue;

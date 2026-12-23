@@ -197,7 +197,7 @@
     var b = document.createElement('div');
     b.className = 'lcc-banner';
     b.setAttribute('role', 'dialog');
-    b.setAttribute('aria-label', 'Préférences cookies');
+    b.setAttribute('aria-label', t.modalTitle);
     b.innerHTML = bannerHTML;
     document.body.appendChild(b);
     return b;
