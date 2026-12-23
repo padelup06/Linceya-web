@@ -35,13 +35,13 @@
     var lng = (navigator.language || navigator.userLanguage || 'fr').toLowerCase();
     if (lng.indexOf('en') === 0) {
       localStorage.setItem('lng_seen', '1');
-      location.replace('/en/checkout.html');
+      location.replace('/en/checkout.html' + location.search);
     } else if (lng.indexOf('es') === 0) {
       localStorage.setItem('lng_seen', '1');
-      location.replace('/es/checkout.html');
+      location.replace('/es/checkout.html' + location.search);
     } else if (lng.indexOf('it') === 0) {
       localStorage.setItem('lng_seen', '1');
-      location.replace('/it/checkout.html');
+      location.replace('/it/checkout.html' + location.search);
     } else {
       localStorage.setItem('lng_seen', '1');
     }
